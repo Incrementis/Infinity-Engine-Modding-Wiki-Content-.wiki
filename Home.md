@@ -9,3 +9,6 @@ TODO!
 ## Items
 
 ## Arrays(?!)
+
+## Game files(?!)
+### dialog.tlk(?!)
