@@ -9,6 +9,11 @@ TODO!
 ## Items
 
 ## Arrays(?!)
+### Pseudo Dynamic Arrays(?!)
+#### Create(?!)
+#### Set(?!)
+#### Get(?!)
+#### Cleanup(?!)
 
 ## Game files(?!)
 ### dialog.tlk(?!)
