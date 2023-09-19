@@ -26,5 +26,8 @@ TODO: Put here an image of the specs
 |3               |TODO              |
 |etc.            |TODO              |
 
+##### Explanation of Results
+NOTE: No need to go thorugh WeiDU source code. Personal thoughts are enough!
+
 ## Game files(?!)
 ### dialog.tlk(?!)
