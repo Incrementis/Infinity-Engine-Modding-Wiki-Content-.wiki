@@ -14,10 +14,17 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 #### Set(?!)
 #### Get(?!)
 #### Cleanup(?!)
-#### Benchmark(?!)
+#### Rudimentary Benchmark(?!)
 
 ##### System Specs
-TODO: Put here an image of the specs
+
+* WeiDU version 24900
+* **Operating System:** Microsoft Windows 11 Home
+* **Systemname:**  7CORE
+* **Systemmanufacturer:** Acer
+* **Processor:** 12th Gen Intel(R) Core(TM) i7-12700F, 2100 MHz, 12 Cores, 12 logical processors
+* **RAM:** 16,0 GB
+
 
 |Time in min     | Number of Entries|
 |----------------|------------------|
