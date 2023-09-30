@@ -19,12 +19,12 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 ##### System Specs
 TODO: Put here an image of the specs
 
-|Time = ID * 5min| Number of Entries|
+|Time in min     | Number of Entries|
 |----------------|------------------|
-|1               |TODO              |
-|2               |TODO              |
-|3               |TODO              |
-|etc.            |TODO              |
+|TODO            |1000              |
+|TODO            |2000              |
+|TODO            |3000              |
+|etc.            |etc.              |
 
 ##### Explanation of the results
 NOTE: No need to go thorugh WeiDU source code. Personal thoughts are enough!
