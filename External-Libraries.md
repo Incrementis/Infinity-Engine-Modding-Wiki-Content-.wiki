@@ -18,7 +18,7 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 
 ##### System Specs
 
-* WeiDU version 24900
+* **WeiDU:** Version 24900
 * **Operating System:** Microsoft Windows 11 Home
 * **Systemname:**  7CORE
 * **Systemmanufacturer:** Acer
