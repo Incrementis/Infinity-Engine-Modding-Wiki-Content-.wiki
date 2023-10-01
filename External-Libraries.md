@@ -26,7 +26,7 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 * **RAM:** 16,0 GB
 
 ##### DYN_ARRAY_CREATE
-|Time stopwatch  | Number of Entries|Time .DEBUG |
+|Time Stopwatch  | Number of Entries|Time .DEBUG |
 |----------------|------------------|-------------
 |0.00 sec        |1,000             |0.016 sec   |
 |0.22 sec        |2,000             |0.047 sec   |
@@ -44,7 +44,7 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 
 The following results are outdated but may be historically relevant(This table may eventually be deleted).
 
-|Time stopwatch  | Number of Entries|Time .DEBUG |
+|Time Stopwatch  | Number of Entries|Time .DEBUG |
 |----------------|------------------|-------------
 |5.64 sec        |1,000             |0.078 sec|
 |11.30 sec       |2,000             |0.172 sec|
