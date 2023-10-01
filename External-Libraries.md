@@ -28,17 +28,17 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 ##### DYN_ARRAY_CREATE
 |Time stopwatch  | Number of Entries|Time .DEBUG |
 |----------------|------------------|-------------
-|       |1,000             ||
-|       |2,000             ||
-|       |3,000             ||
-|       |10,000             ||
-|       |20,000             ||
-|       |30,000             ||
-|       |40,000             ||
-|       |50,000             ||
-|       |60,000             ||
-|       |70,000            ||
-|       |80,000            ||
+|0.00 sec        |1,000             |0.016 sec   |
+|0.22 sec        |2,000             |0.047 sec   |
+|0.35 sec        |3,000             |0.031 sec   |
+|1.26 sec        |10,000            |No Data     |
+|4.02 sec        |20,000            |1.203 sec   |
+|8.53 sec        |30,000            |5.391 sec   |
+|15.28 sec       |40,000            |8.672 sec   |
+|22.43 sec       |50,000            |11.641 sec  |
+|34.59 sec       |60,000            |16.750 sec  |
+|45.69 sec       |70,000            |20.234 sec  |
+|2 min 40 sec    |140,000           |80.984 sec  |
 
 
 
