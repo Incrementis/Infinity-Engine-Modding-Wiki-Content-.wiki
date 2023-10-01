@@ -25,7 +25,7 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 * **Processor:** 12th Gen Intel(R) Core(TM) i7-12700F, 2100 MHz, 12 Cores, 12 logical processors
 * **RAM:** 16,0 GB
 
-**DYN_ARRAY_CREATE**
+##### DYN_ARRAY_CREATE
 |Time stopwatch  | Number of Entries|Time .DEBUG |
 |----------------|------------------|-------------
 |5.64 sec        |1,000             |0.078 sec|
@@ -40,7 +40,7 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 |1 min 8.07 sec  |10,000            |3.688 sec|
 |3 min 12.32 sec |20,000            |16.016 sec|
 
-**DYN_ARRAY_CREATE**
+
 
 The following results are outdated but may be historically relevant(This table may eventually be deleted).
 
