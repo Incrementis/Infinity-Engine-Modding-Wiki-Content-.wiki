@@ -46,19 +46,19 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 ##### DYN_ARRAY_SET_VALUES
 This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CREATE** and filling it with values ​​using **DYN_ARRAY_SET_VALUES**.
 
-|Time Stopwatch  | Number of Entries|Time .DEBUG |
-|----------------|------------------|-------------
-|0.21 sec        |1,000             |0.000 sec   |
-|0.24 sec        |2,000             |0.016 sec   |
-|0.34 sec        |3,000             |0.219 sec   |
-|4.53 sec        |10,000            |2.266 sec   |
-|16.32 sec       |20,000            |6.438 sec   |
-|37.75 sec       |30,000            |15.875 sec  |
-|1 min 05.8 sec  |40,000            |26.563 sec  |
-|1 min 37.76 sec |50,000            | NO DATA    |
-|2 min 19.49 sec |60,000            |57.172 sec  |
-|3 min 03.00 sec |70,000            |79.094 sec  |
-|11 min 38.26 sec|140,000           |321.875 sec |
+|Time Stopwatch  | Number of Entries|Time .DEBUG | Recommended |
+|----------------|------------------|---------------------------
+|0.21 sec        |1,000             |0.000 sec   |ok           |
+|0.24 sec        |2,000             |0.016 sec   |ok           |
+|0.34 sec        |3,000             |0.219 sec   |ok           |
+|4.53 sec        |10,000            |2.266 sec   |ok           |
+|16.32 sec       |20,000            |6.438 sec   |ok           |
+|37.75 sec       |30,000            |15.875 sec  |critical     |
+|1 min 05.8 sec  |40,000            |26.563 sec  |not ok       |
+|1 min 37.76 sec |50,000            | NO DATA    |not ok       |
+|2 min 19.49 sec |60,000            |57.172 sec  |not ok       |
+|3 min 03.00 sec |70,000            |79.094 sec  |not ok       |
+|11 min 38.26 sec|140,000           |321.875 sec |not ok       |
 
 <br>
 
