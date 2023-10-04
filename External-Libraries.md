@@ -46,8 +46,8 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 ##### DYN_ARRAY_SET_VALUES
 This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CREATE** and filling it with values ​​using **DYN_ARRAY_SET_VALUES**.
 
-|Time Stopwatch  | Number of Entries|Time .DEBUG | Recommended |
-|----------------|------------------|---------------------------
+|Time Stopwatch  | Number of Entries|Time .DEBUG |Recommended  |
+|----------------|------------------|------------|-------------|
 |0.21 sec        |1,000             |0.000 sec   |ok           |
 |0.24 sec        |2,000             |0.016 sec   |ok           |
 |0.34 sec        |3,000             |0.219 sec   |ok           |
