@@ -15,7 +15,7 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 #### Get(?!)
 #### Cleanup(?!)
 #### Rudimentary Benchmark
-
+Only the library version **AUTO_EVAL_STRINGS** was tested.
 ##### System Specs
 
 * **WeiDU:** Version 24900
