@@ -52,7 +52,7 @@ This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CRE
 |0.24 sec        |2,000             |0.016 sec   |ok           |
 |0.34 sec        |3,000             |0.219 sec   |ok           |
 |4.53 sec        |10,000            |2.266 sec   |ok           |
-|16.32 sec       |20,000            |6.438 sec   |ok           |
+|16.32 sec       |20,000            |6.438 sec   |ok(depends)  |
 |37.75 sec       |30,000            |15.875 sec  |critical     |
 |1 min 05.8 sec  |40,000            |26.563 sec  |not ok       |
 |1 min 37.76 sec |50,000            | NO DATA    |not ok       |
