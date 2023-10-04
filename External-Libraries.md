@@ -33,7 +33,7 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 |0.00 sec        |1,000             |0.016 sec   |
 |0.22 sec        |2,000             |0.047 sec   |
 |0.35 sec        |3,000             |0.031 sec   |
-|1.26 sec        |10,000            |No Data     |
+|1.26 sec        |10,000            |NO DATA     |
 |4.02 sec        |20,000            |1.203 sec   |
 |8.53 sec        |30,000            |5.391 sec   |
 |15.28 sec       |40,000            |8.672 sec   |
