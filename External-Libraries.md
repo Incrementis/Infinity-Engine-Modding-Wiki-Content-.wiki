@@ -26,6 +26,7 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 * **RAM:** 16,0 GB
 
 ##### DYN_ARRAY_CREATE
+.DEBUG is the file that WeiDU generates for each mod. When ACTION_TIME is used, WeiDU writes the specific process (chain of processes) to the <Modname>.DEBUG file.
 |Time Stopwatch  | Number of Entries|Time .DEBUG |
 |----------------|------------------|-------------
 |0.00 sec        |1,000             |0.016 sec   |
