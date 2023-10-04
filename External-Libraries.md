@@ -14,7 +14,7 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 #### Set(?!)
 #### Get(?!)
 #### Cleanup(?!)
-#### Rudimentary Benchmark(?!)
+#### Rudimentary Benchmark
 
 ##### System Specs
 
