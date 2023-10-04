@@ -60,7 +60,11 @@ This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CRE
 |3 min 03.00 sec |70,000            |79.094 sec  |
 |11 min 38.26 sec|140,000           |321.875 sec |
 
+<br>
 
+_**NOTE:**_
+
+There is a big time difference between **DYN_ARRAY_CREATE** and **DYN_ARRAY_SET_VALUES**. The time **DYN_ARRAY_CREATE** subtracted from the time of **DYN_ARRAY_SET_VALUES** gives the process time for **DYN_ARRAY_SET_VALUES**. 
 
 ##### Explanation of the results
 NOTE: No need to go thorugh WeiDU source code. Personal thoughts are enough!
