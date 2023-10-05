@@ -8,8 +8,21 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 
 ## Items
 
-## Arrays(?!)
-### Pseudo Dynamic Arrays(?!)
+## Arrays
+### Pseudo Dynamic Arrays(dynArrayFunctionalities.tph)
+This library is available for the following operating systems:
+* Windows (**tested**)
+* Mac OS (**not tested**)
+* Liunx (**not tested**)
+
+The reason for this is that an operating system-specific [WeiDU constant](https://weidu.org/~thebigg/README-WeiDU.html#constant) is used to write to files.
+
+**WNL** "\r\n" // Windows new line
+
+**MNL** "\r" // (pre-OSX) Macintosh new line
+
+**LNL** "\n" // Linux/Unix/OSX new line
+
 #### Create(?!)
 #### Set(?!)
 #### Get(?!)
