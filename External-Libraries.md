@@ -25,7 +25,7 @@ Only the library version **AUTO_EVAL_STRINGS** was tested.
 * **Processor:** 12th Gen Intel(R) Core(TM) i7-12700F, 2100 MHz, 12 Cores, 12 logical processors
 * **RAM:** 16,0 GB
 
-##### DYN_ARRAY_CREATE
+##### DYN_ARRAY_CREATE(outer version)
 **.DEBUG** is the file that WeiDU generates for each mod. When **ACTION_TIME** is used, WeiDU writes the specific process (chain of processes) to the **<Modname>.DEBUG** file.
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |
@@ -43,7 +43,7 @@ Only the library version **AUTO_EVAL_STRINGS** was tested.
 |2 min 40 sec    |140,000           |80.984 sec  |
 
 
-##### DYN_ARRAY_SET_VALUES
+##### DYN_ARRAY_SET_VALUES(outer version)
 This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CREATE** and filling it with values ​​using **DYN_ARRAY_SET_VALUES**.
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |Recommended  |
@@ -59,6 +59,29 @@ This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CRE
 |2 min 19.49 sec |60,000            |57.172 sec  |not ok       |
 |3 min 03.00 sec |70,000            |79.094 sec  |not ok       |
 |11 min 38.26 sec|140,000           |321.875 sec |not ok       |
+
+<br>
+
+_**NOTE:**_
+
+There is a big time difference between **DYN_ARRAY_CREATE** and **DYN_ARRAY_SET_VALUES**. The time **DYN_ARRAY_CREATE** subtracted from the time of **DYN_ARRAY_SET_VALUES** gives the process time for **DYN_ARRAY_SET_VALUES**. 
+
+##### DYN_ARRAY_SET_VALUES(patch version)
+This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CREATE** and filling it with values ​​using **DYN_ARRAY_SET_VALUES**.
+
+|Time Stopwatch  | Number of Entries|Time .DEBUG |Recommended  |
+|----------------|------------------|------------|-------------|
+|        |1,000             |   |ok           |
+|     |2,000             |   |ok           |
+|        |3,000             |  |ok           |
+|        |10,000            |   |ok           |
+|       |20,000            |   |ok(depends)  |
+|       |30,000            |  |critical     |
+|  |40,000            |  |not ok       |
+| |50,000            |     |not ok       |
+| |60,000            |  |not ok       |
+| |70,000            | |not ok       |
+||140,000           | |not ok       |
 
 <br>
 
