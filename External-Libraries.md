@@ -71,17 +71,17 @@ This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CRE
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |Recommended  |
 |----------------|------------------|------------|-------------|
-|        |1,000             |   |ok           |
-|     |2,000             |   |ok           |
-|        |3,000             |  |ok           |
-|        |10,000            |   |ok           |
-|       |20,000            |   |ok(depends)  |
-|       |30,000            |  |critical     |
-|  |40,000            |  |not ok       |
-| |50,000            |     |not ok       |
-| |60,000            |  |not ok       |
-| |70,000            | |not ok       |
-||140,000           | |not ok       |
+|0.25 sec        |1,000             |0.016 sec   |ok           |
+|0.54 sec        |2,000             |0.047 sec   |ok           |
+|0.60 sec        |3,000             |0.219 sec   |ok           |
+|4.14 sec        |10,000            |1.406 sec   |ok           |
+|14.68 sec       |20,000            |6.250 sec   |ok(depends)  |
+|34.88 sec       |30,000            |15.391 sec  |critical     |
+|59.35 sec       |40,000            |27.344 sec  |not ok       |
+|1 min 32.23 sec |50,000            |32.703 sec  |not ok       |
+|2 min 07.64 sec |60,000            |56.188 sec  |not ok       |
+|2 min 55.87 sec |70,000            |69.438 sec  |not ok       |
+|11 min 26.69 sec|140,000           |316.078 sec |not ok       |
 
 <br>
 
