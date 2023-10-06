@@ -62,7 +62,11 @@ TODO: Link to a codefile
 
 #### Cleanup(?!)
 #### Rudimentary Benchmark
-Only the library version **AUTO_EVAL_STRINGS** was tested.
+Only the library version **AUTO_EVAL_STRINGS** was tested, but there is a high probability that the results are also valid for the standard version.
+
+TODO: link to the library and point out that this version is not needed anymore as the default version also works with AUTO_EVAL_STRINGS 
+
+The results only serve as a superficial guide as to what number of array elements is recommended.
 ##### System Specs
 
 * **WeiDU:** Version 24900
