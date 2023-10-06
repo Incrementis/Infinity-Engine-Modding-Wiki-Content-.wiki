@@ -13,9 +13,9 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 This library offers the possibility to create arrays whose elements can be overwritten without the need to create the same array again. It allows access and change of the elements in an array both inside and outside patching
 
 It is available for the following operating systems:
-* Windows (**tested**)
-* Mac OS (**not tested**)
-* Liunx (**not tested**)
+* Windows (`tested`)
+* Mac OS (`not tested`)
+* Liunx (`not tested`)
 
 The reason for this is that an operating system-specific [WeiDU constant](https://weidu.org/~thebigg/README-WeiDU.html#constant) is used to write to files.
 
