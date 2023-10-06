@@ -10,7 +10,9 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 
 ## Arrays
 ### Pseudo Dynamic Arrays(dynArrayFunctionalities.tph)
-This library is available for the following operating systems:
+This library offers the possibility to create arrays whose elements can be overwritten without the need to create the same array again. It allows access and change of the elements in an array both inside and outside patching
+
+It is available for the following operating systems:
 * Windows (**tested**)
 * Mac OS (**not tested**)
 * Liunx (**not tested**)
@@ -29,9 +31,6 @@ Most variables regarding this library have a prefix `!_`, which has three purpos
 2. To decrease the chances of naming conflicts with other variables.
 3. To identify that it is a modvariable from mod-dev Incrementis.
 
-**Purpose: **
-
-This library offers the possibility to create arrays whose elements can be overwritten without the need to create the same array again. It allows access and change of the elements in an array both inside and outside patching
 
 #### Create(?!)
 #### Set(?!)
