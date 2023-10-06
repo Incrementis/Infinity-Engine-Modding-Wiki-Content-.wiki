@@ -9,7 +9,7 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 ## Items
 
 ## Arrays
-### Pseudo Dynamic Arrays(dynArrayFunctionalities.tph)
+### Pseudo Dynamic Arrays(dynArrayFunctionalities.tph -> TODO: Link to library)
 This library offers the possibility to create arrays whose elements can be overwritten without the need to create the same array again. It allows access and change of the elements in an array both inside and outside patching
 
 It is available for the following operating systems:
@@ -34,6 +34,7 @@ Most variables regarding this library have a prefix `!_`, which has three purpos
 
 #### Create(?!)
 #### Set(?!)
+#### Get(?!)
 #### DYN_ARRAY_CLEANUP
 **Purpose:** 
 Deletes all created dynamic array files for patch and outer version.
@@ -43,18 +44,22 @@ Copy the variable 1 to 1 to somewhere else where you need it
 and change its value before calling macro!
 This macro can not be used in patching.
 ```javascript
+// Macros variable
 OUTER_SPRINT ~!_deleteArray~ ~!_NULL~
 ```
 
 **Example:**
 ```javascript
+// Variable contains a random array name
+OUTER_SPRINT arrayName ~PDA~
+
+// Calls macros DYN_ARRAY_CLEANUP
 OUTER_SPRINT ~!_deleteArray~ ~%arrayName%~
 LAM DYN_ARRAY_CLEANUP
 ```
 
 TODO: Link to a codefile
 
-#### Get(?!)
 #### Cleanup(?!)
 #### Rudimentary Benchmark
 Only the library version **AUTO_EVAL_STRINGS** was tested.
@@ -62,7 +67,6 @@ Only the library version **AUTO_EVAL_STRINGS** was tested.
 
 * **WeiDU:** Version 24900
 * **Operating System:** Microsoft Windows 11 Home
-* **Systemname:**  7CORE
 * **Systemmanufacturer:** Acer
 * **Processor:** 12th Gen Intel(R) Core(TM) i7-12700F, 2100 MHz, 12 Cores, 12 logical processors
 * **RAM:** 16,0 GB
