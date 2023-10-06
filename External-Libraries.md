@@ -39,7 +39,7 @@ Only the library version **AUTO_EVAL_STRINGS** was tested.
 * **RAM:** 16,0 GB
 
 ##### DYN_ARRAY_CREATE(outer version)
-**.DEBUG** is the file that WeiDU generates for each mod. When **ACTION_TIME** is used, WeiDU writes the specific process (chain of processes) to the **<Modname>.DEBUG** file.
+**.DEBUG** is the file that WeiDU generates for each mod. When **ACTION_TIME** is used, WeiDU writes the specific process (chain of processes) to the **\<Modname\>.DEBUG** file.
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |
 |----------------|------------------|-------------
