@@ -23,8 +23,38 @@ The reason for this is that an operating system-specific [WeiDU constant](https:
 
 **LNL** "\n" // Linux/Unix/OSX new line
 
+Most variables regarding this library have a prefix `!_`, which has three purposes:
+
+1. To identify the variable as a library variable.
+2. To decrease the chances of naming conflicts with other variables.
+3. To identify that it is a modvariable from mod-dev Incrementis.
+
+**Purpose: **
+
+This library offers the possibility to create arrays whose elements can be overwritten without the need to create the same array again. It allows access and change of the elements in an array both inside and outside patching
+
 #### Create(?!)
 #### Set(?!)
+#### DYN_ARRAY_CLEANUP
+**Purpose:** 
+Deletes all created dynamic array files for patch and outer version.
+
+**Usage:**
+Copy the variable 1 to 1 to somewhere else where you need it 
+and change its value before calling macro!
+This macro can not be used in patching.
+```javascript
+OUTER_SPRINT ~!_deleteArray~ ~!_NULL~
+```
+
+**Example:**
+```javascript
+OUTER_SPRINT ~!_deleteArray~ ~%arrayName%~
+LAM DYN_ARRAY_CLEANUP
+```
+
+TODO: Link to a codefile
+
 #### Get(?!)
 #### Cleanup(?!)
 #### Rudimentary Benchmark
