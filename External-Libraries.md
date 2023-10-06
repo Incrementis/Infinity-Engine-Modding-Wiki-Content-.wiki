@@ -19,7 +19,7 @@ It is available for the following operating systems:
 
 The reason for this is that an operating system-specific [WeiDU constant](https://weidu.org/~thebigg/README-WeiDU.html#constant) is used to write to files.
 
-**WNL** `"\r\n"  Windows new line
+**WNL** `"\r\n"`  Windows new line
 
 **MNL** `"\r"`  (pre-OSX) Macintosh new line
 
