@@ -124,7 +124,8 @@ BEGIN
 	// All values collected
 	ACTION_IF(index = (numberOfElements - 1)) THEN
 	BEGIN
-                // To be on the safe side, initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+                // To be on the safe side, initilaizes all macros variables 
+                // and calls macros DYN_ARRAY_SET_VALUES
 		OUTER_SET 	~!_position~ =		index
 		OUTER_SET 	~!_maxSlots~ =		numberOfElements
 		OUTER_SET	~!_collected~=		1
@@ -151,7 +152,8 @@ BEGIN
 END
 
 // All values collected. To be on the safe side, 
-// initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+// initilaizes all macros variables 
+// and calls macros DYN_ARRAY_SET_VALUES
 OUTER_SET 	~!_position~ =		index
 OUTER_SET 	~!_maxSlots~ =		numberOfElements
 OUTER_SET	~!_collected~=		1
@@ -173,7 +175,8 @@ COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
 // ----------------
 FOR(index = 0; index < numberOfElements; ++index)
 BEGIN
-        // Initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+        // Initilaizes all macros variables 
+        // and calls macros DYN_ARRAY_SET_VALUES
 	SET 	~!_position~ =		index
 	SET 	~!_maxSlots~ =		numberOfElements
 	SET	~!_collected~=		0
@@ -184,7 +187,8 @@ BEGIN
 	// All values collected
 	PATCH_IF(index = (numberOfElements - 1)) THEN
 	BEGIN
-                // To be on the safe side, initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+                // To be on the safe side, initilaizes all macros variables 
+                // and calls macros DYN_ARRAY_SET_VALUES
 		SET 	~!_position~ =		index
 		SET 	~!_maxSlots~ =		numberOfElements
 		SET	~!_collected~=		1
@@ -215,7 +219,8 @@ BEGIN
 	LPM DYN_ARRAY_SET_VALUES
 END
 // All values collected
-// To be on the safe side, initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+// To be on the safe side, initilaizes all macros variables 
+// and calls macros DYN_ARRAY_SET_VALUES
 SET 	~!_position~ =		index
 SET 	~!_maxSlots~ =		numberOfElements
 SET	~!_collected~=		1
