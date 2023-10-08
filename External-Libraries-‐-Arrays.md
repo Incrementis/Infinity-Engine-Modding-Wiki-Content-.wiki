@@ -1,5 +1,4 @@
-# Arrays
-## Pseudo Dynamic Arrays(dynArrayFunctionalities.tph -> TODO: Link to library)
+# Pseudo Dynamic Arrays(dynArrayFunctionalities.tph -> TODO: Link to library)
 This library offers the possibility to create arrays whose elements can be overwritten without the need to create the same array again. It allows access and change of the elements in an array both inside and outside patching
 
 It is available for the following operating systems:
@@ -22,7 +21,7 @@ Most variables regarding this library have a prefix `!_`, which has three purpos
 3. To identify that it is a modvariable from mod-dev Incrementis.
 
 
-### DYN_ARRAY_CREATE
+## DYN_ARRAY_CREATE
 **Purpose:**
 Creates a dynamic array and patch dynamic array
 
@@ -56,7 +55,7 @@ LAM DYN_ARRAY_CREATE
 ```
 TODO: Link to a codefile
 
-### DYN_ARRAY_SET_VALUES
+## DYN_ARRAY_SET_VALUES
 **Purpose:**
 Replaces/sets values in a dynamic array.
 
@@ -221,7 +220,7 @@ LPM DYN_ARRAY_SET_VALUES
 
 TODO: Link to a codefile
 
-### Get an array value
+## Get an array value
 WeiDU already offers easy array access.
 
 **Example for a simple call:**
@@ -260,7 +259,7 @@ END
 ```
 TODO: Link to a codefile
 
-### DYN_ARRAY_CLEANUP
+## DYN_ARRAY_CLEANUP
 **Purpose:** 
 Deletes all created dynamic array files for patch and outer version.
 
@@ -289,13 +288,13 @@ LAM DYN_ARRAY_CLEANUP
 
 TODO: Link to a codefile
 
-### Rudimentary Benchmark
+## Rudimentary Benchmark
 Only the library version **AUTO_EVAL_STRINGS** was tested, but there is a high probability that the results are also valid for the standard version.
 
 TODO: link to the library and point out that this version is not needed anymore as the default version also works with AUTO_EVAL_STRINGS 
 
 The results only serve as a superficial guide as to what number of array elements is recommended.
-#### System Specs
+### System Specs
 
 * **WeiDU:** Version 24900
 * **Operating System:** Microsoft Windows 11 Home
@@ -303,7 +302,7 @@ The results only serve as a superficial guide as to what number of array element
 * **Processor:** 12th Gen Intel(R) Core(TM) i7-12700F, 2100 MHz, 12 Cores, 12 logical processors
 * **RAM:** 16,0 GB
 
-#### DYN_ARRAY_CREATE(outer version)
+### DYN_ARRAY_CREATE(outer version)
 **.DEBUG** is the file that WeiDU generates for each mod. When **ACTION_TIME** is used, WeiDU writes the specific process (chain of processes) to the **\<Modname\>.DEBUG** file.
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |
@@ -321,7 +320,7 @@ The results only serve as a superficial guide as to what number of array element
 |2 min 40 sec    |140,000           |80.984 sec  |
 
 
-#### DYN_ARRAY_SET_VALUES(outer version)
+### DYN_ARRAY_SET_VALUES(outer version)
 This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CREATE** and filling it with values ​​using **DYN_ARRAY_SET_VALUES**.
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |Recommended  |
@@ -344,7 +343,7 @@ _**NOTE:**_
 
 There is a big time difference between **DYN_ARRAY_CREATE** and **DYN_ARRAY_SET_VALUES**. The time **DYN_ARRAY_CREATE** subtracted from the time of **DYN_ARRAY_SET_VALUES** gives the process time for **DYN_ARRAY_SET_VALUES**. 
 
-#### DYN_ARRAY_SET_VALUES(patch version)
+### DYN_ARRAY_SET_VALUES(patch version)
 This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CREATE** and filling it with values ​​using **DYN_ARRAY_SET_VALUES**.
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |Recommended  |
