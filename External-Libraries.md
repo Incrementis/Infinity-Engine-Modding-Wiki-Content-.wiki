@@ -32,7 +32,40 @@ Most variables regarding this library have a prefix `!_`, which has three purpos
 3. To identify that it is a modvariable from mod-dev Incrementis.
 
 
-#### Create(?!)
+#### DYN_ARRAY_CREATE
+**Purpose:**
+Creates a dynamic array and patch dynamic array
+
+**Usage:**
+Copy these variables to another location and change their values before calling the macro.
+This macro can not be used in patching.
+
+**Parameters:**
+
+_!\_slotNumbers_  ->The desired number of elements that the array can hold
+
+_!\_setArrayName_ ->The array name which is needed for further "DYN_ARRAY" function arguments
+
+```javascript
+// Macros variable
+OUTER_SET 	~!_slotNumbers~  = 0
+OUTER_SPRINT 	~!_setArrayName~ ~!_NULL~
+```
+
+
+**Example:**
+```javascript
+// Variables for the macros variables
+OUTER_SET numberOfElements = 1000
+OUTER_SPRINT arrayName ~PDA~
+
+// Initilizes macros variables calls macros DYN_ARRAY_CREATE
+OUTER_SET 	~!_slotNumbers~  = ~%numberOfElements%~
+OUTER_SPRINT 	~!_setArrayName~ ~%arrayName%~
+LAM DYN_ARRAY_CREATE
+```
+TODO: Link to a codefile
+
 #### Set(?!)
 #### Get(?!)
 #### DYN_ARRAY_CLEANUP
@@ -47,6 +80,10 @@ This macro can not be used in patching.
 // Macros variable
 OUTER_SPRINT ~!_deleteArray~ ~!_NULL~
 ```
+
+**Parameters:**
+
+_!\_deleteArray_ -> The array name for which the files will be deleted
 
 **Example:**
 ```javascript
