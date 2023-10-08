@@ -42,9 +42,9 @@ This macro can not be used in patching.
 
 **Parameters:**
 
-_!\_slotNumbers_  ->The desired number of elements that the array can hold
+_!\_slotNumbers_  ➡️ The desired number of elements that the array can hold
 
-_!\_setArrayName_ ->The array name which is needed for further "DYN_ARRAY" function arguments
+_!\_setArrayName_ ➡️ The array name which is needed for further "DYN_ARRAY" function arguments
 
 ```javascript
 // Macros variable
@@ -59,14 +59,173 @@ OUTER_SPRINT 	~!_setArrayName~ ~!_NULL~
 OUTER_SET numberOfElements = 1000
 OUTER_SPRINT arrayName ~PDA~
 
-// Initilizes macros variables calls macros DYN_ARRAY_CREATE
+// Initilizes macros variables and calls macros DYN_ARRAY_CREATE
 OUTER_SET 	~!_slotNumbers~  = ~%numberOfElements%~
 OUTER_SPRINT 	~!_setArrayName~ ~%arrayName%~
 LAM DYN_ARRAY_CREATE
 ```
 TODO: Link to a codefile
 
-#### Set(?!)
+#### DYN_ARRAY_SET_VALUES
+**Purpose:**
+Replaces/sets values in a dynamic array.
+
+
+**Usage:**
+Copy the these variables to another location and change their values before calling the macro. It is important to note that this macro has a patch version.
+
+**Parameters:**
+
+!\_position		➡️ 	The array slot position/index in which the new value will be written
+
+!\_maxSlots		➡️ 	The highest value the argument for position/index is allowed to be.
+The maximum is in general the max number of elments the array can contain
+
+!\_collected		➡️ 	A flag that indicates whether or not the collection process is complete.
+0: Collection is complete.
+1: Collection is in progress.
+
+!\_useArrayName	        ➡️ 	The array name in which the array value is written
+
+!\_arrayValue		➡️ 	The value that is planned to be written to the array.
+
+```javascript
+// Outer macros variables
+OUTER_SET 	~!_position~ =		"-1"
+OUTER_SET 	~!_maxSlots~ =		"-1"
+OUTER_SET	~!_collected~=		"-1"
+OUTER_SPRINT 	~!_useArrayName~ 	~!_NULL~
+OUTER_SPRINT 	~!_arrayValue~		~!_NULL~
+```
+
+```javascript
+// Patch macros variables
+SET 	~!_position~ =		"-1"
+SET 	~!_maxSlots~ =		"-1"
+SET	~!_collected~=		"-1"
+SPRINT 	~!_useArrayName~ 	~!_NULL~
+SPRINT 	~!_arrayValue~		~!_NULL~
+```
+
+**Example(outer):**
+```javascript
+// SET ARRAY VALUES
+// ----------------
+OUTER_FOR(index = 0; index < numberOfElements; ++index)
+BEGIN
+        // Initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+	OUTER_SET 	~!_position~ =		index
+	OUTER_SET 	~!_maxSlots~ =		numberOfElements
+	OUTER_SET	~!_collected~=		0
+	OUTER_SPRINT 	~!_useArrayName~ 	~%arrayName%~
+	OUTER_SPRINT 	~!_arrayValue~		~!_NULL~
+	LAM DYN_ARRAY_SET_VALUES
+	
+	// All values collected
+	ACTION_IF(index = (numberOfElements - 1)) THEN
+	BEGIN
+                // To be on the safe side, initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+		OUTER_SET 	~!_position~ =		index
+		OUTER_SET 	~!_maxSlots~ =		numberOfElements
+		OUTER_SET	~!_collected~=		1
+		OUTER_SPRINT 	~!_useArrayName~ 	~%arrayName%~
+		OUTER_SPRINT 	~!_arrayValue~		~!_NULL~
+		LAM DYN_ARRAY_SET_VALUES
+	END
+END
+```
+
+This also works:
+```javascript
+// SET ARRAY VALUES
+// ----------------
+OUTER_FOR(index = 0; index < numberOfElements; ++index)
+BEGIN
+        // Initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+	OUTER_SET 	~!_position~ =		index
+	OUTER_SET 	~!_maxSlots~ =		numberOfElements
+	OUTER_SET	~!_collected~=		0
+	OUTER_SPRINT 	~!_useArrayName~ 	~%arrayName%~
+	OUTER_SPRINT 	~!_arrayValue~		~!_NULL~
+	LAM DYN_ARRAY_SET_VALUES
+END
+
+// All values collected. To be on the safe side, 
+// initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+OUTER_SET 	~!_position~ =		index
+OUTER_SET 	~!_maxSlots~ =		numberOfElements
+OUTER_SET	~!_collected~=		1
+OUTER_SPRINT 	~!_useArrayName~ 	~%arrayName%~
+OUTER_SPRINT 	~!_arrayValue~		~!_NULL~
+LAM DYN_ARRAY_SET_VALUES
+```
+
+TODO: Link to a codefile
+
+**Example(patch):**
+```javascript
+// Creates a dummy item file
+CREATE ~ITM~ ~Testfile~
+
+// Uses the dummy file for patching
+COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
+// SET ARRAY VALUES
+// ----------------
+FOR(index = 0; index < numberOfElements; ++index)
+BEGIN
+        // Initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+	SET 	~!_position~ =		index
+	SET 	~!_maxSlots~ =		numberOfElements
+	SET	~!_collected~=		0
+	SPRINT 	~!_useArrayName~ 	~%arrayName%~
+	SPRINT 	~!_arrayValue~		~!_NULL~
+	LPM DYN_ARRAY_SET_VALUES
+	
+	// All values collected
+	PATCH_IF(index = (numberOfElements - 1)) THEN
+	BEGIN
+                // To be on the safe side, initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+		SET 	~!_position~ =		index
+		SET 	~!_maxSlots~ =		numberOfElements
+		SET	~!_collected~=		1
+		SPRINT 	~!_useArrayName~ 	~%arrayName%~
+		SPRINT 	~!_arrayValue~		~!_NULL~
+		LPM DYN_ARRAY_SET_VALUES
+	END
+END
+```
+
+This also works:
+```javascript
+// Creates a dummy item file
+CREATE ~ITM~ ~Testfile~
+
+// Uses the dummy file for patching
+COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
+// SET ARRAY VALUES
+// ----------------
+FOR(index = 0; index < numberOfElements; ++index)
+BEGIN
+        // Initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+	SET 	~!_position~ =		index
+	SET 	~!_maxSlots~ =		numberOfElements
+	SET	~!_collected~=		0
+	SPRINT 	~!_useArrayName~ 	~%arrayName%~
+	SPRINT 	~!_arrayValue~		~!_NULL~
+	LPM DYN_ARRAY_SET_VALUES
+END
+// All values collected
+// To be on the safe side, initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+SET 	~!_position~ =		index
+SET 	~!_maxSlots~ =		numberOfElements
+SET	~!_collected~=		1
+SPRINT 	~!_useArrayName~ 	~%arrayName%~
+SPRINT 	~!_arrayValue~		~!_NULL~
+LPM DYN_ARRAY_SET_VALUES
+```
+
+TODO: Link to a codefile
+
 #### Get(?!)
 #### DYN_ARRAY_CLEANUP
 **Purpose:** 
@@ -83,21 +242,20 @@ OUTER_SPRINT ~!_deleteArray~ ~!_NULL~
 
 **Parameters:**
 
-_!\_deleteArray_ -> The array name for which the files will be deleted
+_!\_deleteArray_ ➡️  The array name for which the files will be deleted
 
 **Example:**
 ```javascript
 // Variable contains a random array name
 OUTER_SPRINT arrayName ~PDA~
 
-// Calls macros DYN_ARRAY_CLEANUP
+// Initializes macros variable and calls macros DYN_ARRAY_CLEANUP
 OUTER_SPRINT ~!_deleteArray~ ~%arrayName%~
 LAM DYN_ARRAY_CLEANUP
 ```
 
 TODO: Link to a codefile
 
-#### Cleanup(?!)
 #### Rudimentary Benchmark
 Only the library version **AUTO_EVAL_STRINGS** was tested, but there is a high probability that the results are also valid for the standard version.
 
