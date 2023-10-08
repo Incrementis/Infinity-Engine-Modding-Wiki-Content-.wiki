@@ -76,18 +76,18 @@ Copy the these variables to another location and change their values before call
 
 **Parameters:**
 
-!\_position		➡️ 	The array slot position/index in which the new value will be written
+_!\_position_		➡️ 	The array slot position/index in which the new value will be written
 
-!\_maxSlots		➡️ 	The highest value the argument for position/index is allowed to be.
+_!\_maxSlots_		➡️ 	The highest value the argument for position/index is allowed to be.
 The maximum is in general the max number of elments the array can contain
 
-!\_collected		➡️ 	A flag that indicates whether or not the collection process is complete.
+_!\_collected_		➡️ 	A flag that indicates whether or not the collection process is complete.
 0: Collection is complete.
 1: Collection is in progress.
 
-!\_useArrayName	        ➡️ 	The array name in which the array value is written
+_!\_useArrayName_       ➡️ 	The array name in which the array value is written
 
-!\_arrayValue		➡️ 	The value that is planned to be written to the array.
+_!\_arrayValue_	        ➡️ 	The value that is planned to be written to the array.
 
 ```javascript
 // Outer macros variables
@@ -231,7 +231,45 @@ LPM DYN_ARRAY_SET_VALUES
 
 TODO: Link to a codefile
 
-#### Get(?!)
+#### Get an array value
+WeiDU already offers easy array access.
+
+**Example for a simple call:**
+
+Be sure to use the correct data type when writing an array value to a variable.
+```javascript
+// Access to array outside of patching
+OUTER_SPRINT test0 $~%arrayName%~(0)
+PRINT ~%test0%~
+```
+```javascript
+// Access to array inside of patching
+SPRINT test0 $~%arrayName%~(0)
+PATCH_PRINT ~%test0%~
+```
+
+
+**Example of a loop call:**
+```javascript
+// Looping through an array outside of patching
+OUTER_FOR(index = 0; index < numberOfElements; ++index) 
+BEGIN
+	OUTER_TEXT_SPRINT test0 $~%arrayName%~(~%index%~)
+	PRINT ~%test0%~
+END
+```
+TODO: Link to a codefile
+
+```javascript
+// Looping through an array inside of patching
+FOR(index = 0; index < numberOfElements; ++index) 
+BEGIN
+	TEXT_SPRINT test0 $~%arrayName%~(~%index%~)
+	PRINT ~%test0%~
+END
+```
+TODO: Link to a codefile
+
 #### DYN_ARRAY_CLEANUP
 **Purpose:** 
 Deletes all created dynamic array files for patch and outer version.
