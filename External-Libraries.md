@@ -1,6 +1,5 @@
 # External libraries for WeiDU Mods
 
-TODO: Check if header can be structured differently as the font sizes are not "good"!
 
 ## Error
 
