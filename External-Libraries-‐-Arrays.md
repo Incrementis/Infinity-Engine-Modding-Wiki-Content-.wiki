@@ -83,6 +83,8 @@ _!\_useArrayName_       ➡️ 	The array name in which the array value is writt
 
 _!\_arrayValue_	        ➡️ 	The value that is planned to be written to the array.
 
+⚠️  `OUTER_SPRINT ~!_arrayValue~ ~!_NULL~` is for strings. If you want to set an integer for an array value, use e.g.  `OUTER_SET ~!_arrayValue~ = 0`
+
 ```javascript
 // Outer macros variables
 OUTER_SET 	~!_position~ =		"-1"
