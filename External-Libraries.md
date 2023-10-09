@@ -9,7 +9,9 @@ TODO: Check if header can be structured differently as the font sizes are not "g
 ## Items
 
 ## Arrays
-removed to here: https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-Arrays
+removed to here: 
+
+https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-Arrays
 
 ## Game files(?!)
 ### dialog.tlk(?!)
