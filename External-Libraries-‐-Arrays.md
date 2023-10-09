@@ -23,7 +23,12 @@ Most variables regarding this library have a prefix `!_`, which has three purpos
 
 ## DYN_ARRAY_CREATE
 **Purpose:**
-Creates a dynamic array and patch dynamic array
+Creates a dynamic array and patch dynamic array.
+
+The macros saves files in three locations:
+* `./weidu_external/workspace/`
+* `./weidu_external/%MOD_FOLDER%/temp/arrays/values/`
+* `./weidu_external/%MOD_FOLDER%/temp/arrays/`
 
 **Usage:**
 Copy these variables to another location and change their values before calling the macro.
