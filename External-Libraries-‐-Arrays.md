@@ -58,7 +58,7 @@ OUTER_SET 	~!_slotNumbers~  = ~%numberOfElements%~
 OUTER_SPRINT 	~!_setArrayName~ ~%arrayName%~
 LAM DYN_ARRAY_CREATE
 ```
-TODO: Link to a codefile
+🧭  TODO: Link to a codefile
 
 ## DYN_ARRAY_SET_VALUES
 **Purpose:**
@@ -158,7 +158,7 @@ OUTER_SPRINT 	~!_arrayValue~		~!_NULL~
 LAM DYN_ARRAY_SET_VALUES
 ```
 
-TODO: Link to a codefile
+🧭 TODO: Link to a codefile
 
 **Example(patch):**
 ```javascript
@@ -225,7 +225,7 @@ SPRINT 	~!_arrayValue~		~!_NULL~
 LPM DYN_ARRAY_SET_VALUES
 ```
 
-TODO: Link to a codefile
+🧭 TODO: Link to a codefile
 
 ## Get an array value
 WeiDU already offers easy array access.
@@ -254,7 +254,7 @@ BEGIN
 	PRINT ~%test0%~
 END
 ```
-TODO: Link to a codefile
+🧭 TODO: Link to a codefile
 
 ```javascript
 // Looping through an array inside of patching
@@ -264,7 +264,7 @@ BEGIN
 	PRINT ~%test0%~
 END
 ```
-TODO: Link to a codefile
+🧭 TODO: Link to a codefile
 
 ## DYN_ARRAY_CLEANUP
 **Purpose:** 
@@ -293,12 +293,12 @@ OUTER_SPRINT ~!_deleteArray~ ~%arrayName%~
 LAM DYN_ARRAY_CLEANUP
 ```
 
-TODO: Link to a codefile
+🧭 TODO: Link to a codefile
 
 ## Rudimentary Benchmark
 Only the library version **AUTO_EVAL_STRINGS** was tested, but there is a high probability that the results are also valid for the standard version.
 
-TODO: link to the library and point out that this version is not needed anymore as the default version also works with AUTO_EVAL_STRINGS 
+🧭 TODO: link to the library and point out that this version is not needed anymore as the default version also works with AUTO_EVAL_STRINGS 
 
 The results only serve as a superficial guide as to what number of array elements is recommended.
 ### System Specs
