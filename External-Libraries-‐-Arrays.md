@@ -346,7 +346,7 @@ This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CRE
 
 <br>
 
-🐌_**NOTE:**_
+🐌 _**NOTE:**_
 
 There is a big time difference between **DYN_ARRAY_CREATE** and **DYN_ARRAY_SET_VALUES**. The time **DYN_ARRAY_CREATE** subtracted from the time of **DYN_ARRAY_SET_VALUES** gives the process time for **DYN_ARRAY_SET_VALUES**. 
 
