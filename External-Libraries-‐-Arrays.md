@@ -63,7 +63,7 @@ TODO: Link to a codefile
 ## DYN_ARRAY_SET_VALUES
 **Purpose:**
 Replaces/sets values in a dynamic array.
-
+The values ​​can be string or integer values. This allows mixed data types within the array.
 
 **Usage:**
 Copy the these variables to another location and change their values before calling the macro. It is important to note that this macro has a patch version.
