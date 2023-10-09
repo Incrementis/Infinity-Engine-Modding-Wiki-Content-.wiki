@@ -232,7 +232,7 @@ WeiDU already offers easy array access.
 
 **Example for a simple call:**
 
-Be sure to use the correct data type when writing an array value to a variable.
+⚠️ Be sure to use the correct data type when writing an array value to a variable.
 ```javascript
 // Access to array outside of patching
 OUTER_SPRINT test0 $~%arrayName%~(0)
