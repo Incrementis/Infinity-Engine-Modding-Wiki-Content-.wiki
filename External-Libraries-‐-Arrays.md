@@ -36,17 +36,17 @@ The macros saves files in three locations:
 Copy these variables to another location and change their values before calling the macro.
 This macro can not be used in patching.
 
-**Parameters:**
-
-_!\_slotNumbers_  ➡️ The desired number of elements that the array can hold
-
-_!\_setArrayName_ ➡️ The array name which is needed for further "DYN_ARRAY" function arguments
-
 ```javascript
 // Macros variable
 OUTER_SET 	~!_slotNumbers~  = 0
 OUTER_SPRINT 	~!_setArrayName~ ~!_NULL~
 ```
+
+**Parameters:**
+
+_!\_slotNumbers_  ➡️ The desired number of elements that the array can hold
+
+_!\_setArrayName_ ➡️ The array name which is needed for further "DYN_ARRAY" function arguments
 
 
 **Example:**
@@ -70,20 +70,6 @@ The values ​​can be string or integer values. This allows mixed data types w
 **Usage:**
 Copy the these variables to another location and change their values before calling the macro. It is important to note that this macro has a patch version.
 
-**Parameters:**
-
-_!\_position_		➡️ 	The array slot position/index in which the new value will be written
-
-_!\_maxSlots_		➡️ 	The highest value the argument for position/index is allowed to be.
-The maximum is in general the max number of elments the array can contain
-
-_!\_collected_		➡️ 	A flag that indicates whether or not the collection process is complete.
-0: Collection is complete.
-1: Collection is in progress.
-
-_!\_useArrayName_       ➡️ 	The array name in which the array value is written
-
-_!\_arrayValue_	        ➡️ 	The value that is planned to be written to the array.
 
 ⚠️  `OUTER_SPRINT ~!_arrayValue~ ~!_NULL~` is for strings. If you want to set an integer for an array value, use e.g.  `OUTER_SET ~!_arrayValue~ = 0`
 
@@ -104,6 +90,23 @@ SET	~!_collected~=		"-1"
 SPRINT 	~!_useArrayName~ 	~!_NULL~
 SPRINT 	~!_arrayValue~		~!_NULL~
 ```
+
+
+**Parameters:**
+
+_!\_position_		➡️ 	The array slot position/index in which the new value will be written
+
+_!\_maxSlots_		➡️ 	The highest value the argument for position/index is allowed to be.
+The maximum is in general the max number of elments the array can contain
+
+_!\_collected_		➡️ 	A flag that indicates whether or not the collection process is complete.
+0: Collection is complete.
+1: Collection is in progress.
+
+_!\_useArrayName_       ➡️ 	The array name in which the array value is written
+
+_!\_arrayValue_	        ➡️ 	The value that is planned to be written to the array.
+
 
 **Example(outer):**
 ```javascript
