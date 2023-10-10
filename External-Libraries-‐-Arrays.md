@@ -1,10 +1,12 @@
-# Pseudo Dynamic Arrays(dynArrayFunctionalities.tph -> TODO: Link to library)
+# Pseudo Dynamic Arrays(dynArrayFunctionalities.tph)
+📚 The library can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities)
+
 This library offers the possibility to create arrays whose elements can be overwritten without the need to create the same array again. It allows access and change of the elements in an array both inside and outside patching
 
 It is available for the following operating systems:
-* Windows (`tested`)
-* Mac OS (`not tested`)
-* Liunx (`not tested`)
+* [Windows (`tested`)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities/windows%20version(tested))
+* [Mac OS (`not tested`)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities/mac%20version(not%20tested))
+* [Liunx (`not tested`)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities/linux%20version(not%20tested))
 
 The reason for this is that an operating system-specific [WeiDU constant](https://weidu.org/~thebigg/README-WeiDU.html#constant) is used to write to files.
 
@@ -58,7 +60,7 @@ OUTER_SET 	~!_slotNumbers~  = ~%numberOfElements%~
 OUTER_SPRINT 	~!_setArrayName~ ~%arrayName%~
 LAM DYN_ARRAY_CREATE
 ```
-🧭  TODO: Link to a codefile
+🧭  [Use this link ](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/benchmark/DYNarrays/windows%20version/create1DYNarray/code/arraytest.tp2)for a complete code example.
 
 ## DYN_ARRAY_SET_VALUES
 **Purpose:**
@@ -158,7 +160,7 @@ OUTER_SPRINT 	~!_arrayValue~		~!_NULL~
 LAM DYN_ARRAY_SET_VALUES
 ```
 
-🧭 TODO: Link to a codefile
+🧭 [Use this link ](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/benchmark/DYNarrays/windows%20version/setValues1DYNarray/code/arraytest.tp2)for a complete code example.
 
 **Example(patch):**
 ```javascript
@@ -225,7 +227,7 @@ SPRINT 	~!_arrayValue~		~!_NULL~
 LPM DYN_ARRAY_SET_VALUES
 ```
 
-🧭 TODO: Link to a codefile
+🧭 [Use this link ](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/benchmark/DYNarrays/windows%20version/setValues1DYNarrayPatch/code/arraytest.tp2)for a complete code example.
 
 ## Get an array value
 WeiDU already offers easy array access.
@@ -254,7 +256,7 @@ BEGIN
 	PRINT ~%test0%~
 END
 ```
-🧭 TODO: Link to a codefile
+🧭 [Use this link ](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/benchmark/DYNarrays/windows%20version/setValues1DYNarray/code/arraytest.tp2)for a complete code example.
 
 ```javascript
 // Looping through an array inside of patching
@@ -264,7 +266,7 @@ BEGIN
 	PRINT ~%test0%~
 END
 ```
-🧭 TODO: Link to a codefile
+🧭 [Use this link ](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/benchmark/DYNarrays/windows%20version/setValues1DYNarrayPatch/code/arraytest.tp2)for a complete code example.
 
 ## DYN_ARRAY_CLEANUP
 **Purpose:** 
@@ -293,12 +295,14 @@ OUTER_SPRINT ~!_deleteArray~ ~%arrayName%~
 LAM DYN_ARRAY_CLEANUP
 ```
 
-🧭 TODO: Link to a codefile
+🧭 [Use this link ](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/benchmark/DYNarrays/windows%20version/cleanup1DYNarray/code/arraytest.tp2)for a complete code example.
 
 ## Rudimentary Benchmark
-Only the library version **AUTO_EVAL_STRINGS** was tested, but there is a high probability that the results are also valid for the standard version.
+Only the library version [**AUTO_EVAL_STRINGS**](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities/windows%20version(tested)/AUTO_EVAL_STRINGS(outdated)) was tested, but there is a high probability that the results are also valid for the [standard version](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities).
 
-🧭 TODO: link to the library and point out that this version is not needed anymore as the default version also works with AUTO_EVAL_STRINGS 
+💀 DO **NOT** USE THE [**AUTO_EVAL_STRINGS**](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities/windows%20version(tested)/AUTO_EVAL_STRINGS(outdated)) library version!
+
+💀 DO **NOT** USE THE [**OUTDATED BENCHMARK**](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/benchmark/DYNarrays/windows%20version/create1DYNarray(outdated)/code) library version!
 
 The results only serve as a superficial guide as to what number of array elements is recommended.
 ### System Specs
