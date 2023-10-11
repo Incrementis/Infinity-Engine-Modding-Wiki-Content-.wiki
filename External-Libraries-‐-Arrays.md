@@ -68,7 +68,7 @@ Replaces/sets values in a dynamic array.
 The values ​​can be string or integer values. This allows mixed data types within the array.
 
 **Usage:**
-Copy the these variables to another location and change their values before calling the macro. It is important to note that this macro has a patch version.
+Copy these variables to another location and change their values before calling the macro. It is important to note that this macro has a patch version.
 
 
 ⚠️  `OUTER_SPRINT ~!_arrayValue~ ~!_NULL~` is for strings. If you want to set an integer for an array value, use e.g.  `OUTER_SET ~!_arrayValue~ = 0`
