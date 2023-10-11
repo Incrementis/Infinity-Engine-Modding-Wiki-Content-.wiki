@@ -240,11 +240,15 @@ WeiDU already offers easy array access.
 ⚠️ Be sure to use the correct data type when writing an array value to a variable.
 ```javascript
 // Access to array outside of patching
+OUTER_SPRINT arrayName ~PDA~
+
 OUTER_SPRINT test0 $~%arrayName%~(0)
 PRINT ~%test0%~
 ```
 ```javascript
 // Access to array inside of patching
+SPRINT arrayName ~PDA~
+
 SPRINT test0 $~%arrayName%~(0)
 PATCH_PRINT ~%test0%~
 ```
@@ -252,6 +256,8 @@ PATCH_PRINT ~%test0%~
 
 **Example of a loop call:**
 ```javascript
+OUTER_SPRINT arrayName ~PDA~
+
 // Looping through an array outside of patching
 OUTER_FOR(index = 0; index < numberOfElements; ++index) 
 BEGIN
@@ -262,6 +268,8 @@ END
 🧭 [Use this link ](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/benchmark/DYNarrays/windows%20version/setValues1DYNarray/code/arraytest.tp2)for a complete code example.
 
 ```javascript
+SPRINT arrayName ~PDA~
+
 // Looping through an array inside of patching
 FOR(index = 0; index < numberOfElements; ++index) 
 BEGIN
