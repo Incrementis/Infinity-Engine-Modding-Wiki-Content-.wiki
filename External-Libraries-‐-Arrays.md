@@ -100,8 +100,8 @@ _!\_maxSlots_		➡️ 	The highest value the argument for position/index is allo
 The maximum is in general the max number of elments the array can contain
 
 _!\_collected_		➡️ 	A flag that indicates whether or not the collection process is complete.
-0: Collection is complete.
-1: Collection is in progress.
+0: Collection is in progress.
+1: Collection is complete.
 
 _!\_useArrayName_       ➡️ 	The array name in which the array value is written
 
