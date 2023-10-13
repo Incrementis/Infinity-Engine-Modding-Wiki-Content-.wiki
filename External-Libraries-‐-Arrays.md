@@ -303,7 +303,7 @@ This specific macros in the code snippet is called outside of patching using **L
 In general, the macro call looks like this to write to an array: **LAM/LPM ~!_\<array name>\~**.
 
 ⚠️ All in all, it has the disadvantage that all values ​​have to be set manually, which means something like this won't work:
-```javacript
+```javascript
 // Variables
 OUTER_SPRINT arrayName ~PDA~
 OUTER_SET index = 10
