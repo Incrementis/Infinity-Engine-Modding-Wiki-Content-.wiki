@@ -232,14 +232,6 @@ LPM DYN_ARRAY_SET_VALUES
 
 🧭 [Use this link ](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/benchmark/DYNarrays/windows%20version/setValues1DYNarrayPatch/code/arraytest.tp2)for a complete code example.
 
-## TODO:Set a specific array value(?!)
-⚠️ This needs testing!!!
-
-While DYN_ARRAY_SET_VALUES is mainly designed for setting values within a loop, it is also possible to alter a specific array elment by directly accessing it(meaning setting values without the need of DYN_ARRAY_SET_VALUES ).
-
-⚠️ This is much easier done, but is also a bit risky. Furthermore, the access is not abstract, meaning you have to know in which array slot the new values is set.
-
-TODO: full functional Codeexample(if possible)!
 
 ## Get an array value
 WeiDU already offers easy array access.
@@ -287,6 +279,111 @@ BEGIN
 END
 ```
 🧭 [Use this link ](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/benchmark/DYNarrays/windows%20version/setValues1DYNarrayPatch/code/arraytest.tp2)for a complete code example.
+
+
+## Set array value without DYN_ARRAY_SET_VALUES 
+
+While **DYN_ARRAY_SET_VALUES** is primarily used to set values ​​within a loop, it is also possible to modify a specific array element by directly accessing it (i.e. setting values ​​without the need for **DYN_ARRAY_SET_VALUES**).
+
+This type of access is allowed inside and outside of patching.
+
+The setting is also done via a macro, e.g. something like this(A complete working code example can be found at the end of this section):
+
+```javascript
+OUTER_SPRINT PDA1 ~Hello World!~
+LAM ~!_PDA~
+```
+**OUTER_SPRINT PDA1** is an array slot variable. It works like this: **<string/integer>\<array name>\<position>\**. 
+
+In this case, we write a string value to the second array slot. The first position starts at 0, making 1 the second position.
+
+This specific macros in the code snippet is called outside of patching using **LAM**. 
+**LPM** is used for calling a macros inside patching. This call is needed to write into the array.
+
+In general, the macro call looks like this to write to an array: **LAM/LPM ~!_\<array name>\~**.
+
+⚠️ This all said. It comes with the downside that all the values have to be set manually, meaning something like this won't work:
+```javacript
+// Variables
+OUTER_SPRINT arrayName ~PDA~
+OUTER_SET index = 10
+// Abstract setting and call won't work!
+OUTER_SPRINT PDA~%index%~ ~Hello World!~
+LAM ~!_%arrayName%~
+```
+
+Here is a complete functional code example that can be copied and pasted into an empty .tp2 file:
+
+```javascript
+BACKUP ~./backup~
+AUTHOR ~YOU~
+VERSION ~v0.0.0~
+// --------------
+// Initialization
+// --------------
+ALWAYS 
+	// LIBRARY INCLUDES(Don't change these)
+	// ------------------------------------
+	INCLUDE ~%MOD_FOLDER%/lib/dynArrayFunctionalities.tph~
+	
+	// CREATING ITEM FILE(for testing patch version)
+	// ----------------------------------------------
+	CREATE ~ITM~ ~Testfile~	// "Weave to Dust"
+	
+END// End of "ALWAYS"
+
+
+BEGIN ~Pseudo-Dynamic-Array-Benchmark~
+
+// INIT VARIABLES
+// --------------
+OUTER_SET numberOfElements = 1000
+OUTER_SPRINT arrayName ~PDA~
+
+
+// CREATE ARRAY
+// ------------
+ACTION_TIME ~Pseudo-Dynamic-Array-Benchmark~ 
+BEGIN
+	OUTER_SET 		~!_slotNumbers~ 	= ~%numberOfElements%~
+	OUTER_SPRINT 	~!_setArrayName~	~%arrayName%~
+	LAM DYN_ARRAY_CREATE
+END
+
+
+// ACCESSING ARRAY(Outside of patching)
+// ------------------------------------
+OUTER_SPRINT PDA1 ~Hello World!~
+LAM ~!_PDA~
+
+OUTER_SPRINT test1 $~%arrayName%~(1)
+PRINT ~OUTER-STRING: %test1%~
+
+
+// ACCESSING SAME ARRAY(Inside of patching)
+//-----------------------------------------
+COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
+// ---PRINT
+SPRINT test1 $~%arrayName%~(1)
+PATCH_PRINT ~PATCH-STRING: %test1%~
+
+// Integer value
+SET PDA2 = 42
+LPM ~!_PDA~
+
+// ---PRINT
+SPRINT test2 $~%arrayName%~(2)
+PATCH_PRINT ~PATCH_INTEGER: %test2%~
+
+
+// What happens if we try to access a value that is not set?
+OUTER_SPRINT test3 $~%arrayName%~(0)
+// It will print a string. In this case: "PATCH_STRING: %PDA0%"
+PRINT ~PATCH_STRING: %test3%~ 
+
+```
+
+
 
 ## DYN_ARRAY_CLEANUP
 **Purpose:** 
