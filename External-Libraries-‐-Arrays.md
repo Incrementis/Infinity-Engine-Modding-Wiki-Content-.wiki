@@ -232,6 +232,15 @@ LPM DYN_ARRAY_SET_VALUES
 
 🧭 [Use this link ](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/benchmark/DYNarrays/windows%20version/setValues1DYNarrayPatch/code/arraytest.tp2)for a complete code example.
 
+## TODO:Set an specific array value(?!)
+⚠️ This needs Testing!!!
+
+While DYN_ARRAY_SET_VALUES is mainly designed for setting values within a loop, it is also possible to alter a specific array elment by directly accessing it.
+
+⚠️ This is much easier done, but is also a bit risky. Furthermore, the access is not abstract, meaning you have to know in which array slot the new values is set.
+
+TODO: full functional Codeexample(if possible)!
+
 ## Get an array value
 WeiDU already offers easy array access.
 
