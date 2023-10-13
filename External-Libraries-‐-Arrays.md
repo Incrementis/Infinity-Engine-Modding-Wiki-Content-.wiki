@@ -1,4 +1,4 @@
-# Pseudo Dynamic Arrays(dynArrayFunctionalities.tph)
+# Pseudo Dynamic Arrays
 📚 The library can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities)
 
 This library offers the possibility to create arrays whose elements can be overwritten without the need to create the same array again. It allows access and change of the elements in an array both inside and outside patching
