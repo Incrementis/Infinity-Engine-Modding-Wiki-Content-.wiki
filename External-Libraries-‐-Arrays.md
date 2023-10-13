@@ -293,7 +293,7 @@ The setting is also done via a macro, e.g. something like this(A complete workin
 OUTER_SPRINT PDA1 ~Hello World!~
 LAM ~!_PDA~
 ```
-**OUTER_SPRINT PDA1** is an array slot variable. It works like this: **<string/integer>\<array name>\<position>\**. 
+**OUTER_SPRINT PDA1** is an array slot variable. It works like this: **<string/integer>\<array name>\<position>**. 
 
 In this case, we write a string value to the second array slot. The first position starts at 0, making 1 the second position.
 
@@ -302,7 +302,7 @@ This specific macros in the code snippet is called outside of patching using **L
 
 In general, the macro call looks like this to write to an array: **LAM/LPM ~!_\<array name>\~**.
 
-⚠️ This all said. It comes with the downside that all the values have to be set manually, meaning something like this won't work:
+⚠️ All in all, it has the disadvantage that all values ​​have to be set manually, which means something like this won't work:
 ```javacript
 // Variables
 OUTER_SPRINT arrayName ~PDA~
