@@ -235,7 +235,7 @@ LPM DYN_ARRAY_SET_VALUES
 ## TODO:Set a specific array value(?!)
 ⚠️ This needs testing!!!
 
-While DYN_ARRAY_SET_VALUES is mainly designed for setting values within a loop, it is also possible to alter a specific array elment by directly accessing it.
+While DYN_ARRAY_SET_VALUES is mainly designed for setting values within a loop, it is also possible to alter a specific array elment by directly accessing it(meaning setting values without the need of DYN_ARRAY_SET_VALUES ).
 
 ⚠️ This is much easier done, but is also a bit risky. Furthermore, the access is not abstract, meaning you have to know in which array slot the new values is set.
 
