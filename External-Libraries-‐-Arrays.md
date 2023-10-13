@@ -345,8 +345,8 @@ OUTER_SPRINT arrayName ~PDA~
 // ------------
 ACTION_TIME ~Pseudo-Dynamic-Array-Benchmark~ 
 BEGIN
-	OUTER_SET 		~!_slotNumbers~ 	= ~%numberOfElements%~
-	OUTER_SPRINT 	~!_setArrayName~	~%arrayName%~
+	OUTER_SET 	~!_slotNumbers~  = ~%numberOfElements%~
+	OUTER_SPRINT 	~!_setArrayName~ ~%arrayName%~
 	LAM DYN_ARRAY_CREATE
 END
 
