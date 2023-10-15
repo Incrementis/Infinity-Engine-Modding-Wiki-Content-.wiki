@@ -156,7 +156,7 @@ END
 // All values collected. To be on the safe side, 
 // initilaizes all macros variables 
 // and calls macros DYN_ARRAY_SET_VALUES
-OUTER_SET 	~!_position~ =		index
+OUTER_SET 	~!_position~ =		index - 1
 OUTER_SET 	~!_maxSlots~ =		numberOfElements
 OUTER_SET	~!_collected~=		1
 OUTER_SPRINT 	~!_useArrayName~ 	~%arrayName%~
@@ -223,7 +223,7 @@ END
 // All values collected
 // To be on the safe side, initilaizes all macros variables 
 // and calls macros DYN_ARRAY_SET_VALUES
-SET 	~!_position~ =		index
+SET 	~!_position~ =		index - 1
 SET 	~!_maxSlots~ =		numberOfElements
 SET	~!_collected~=		1
 SPRINT 	~!_useArrayName~ 	~%arrayName%~
