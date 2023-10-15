@@ -329,7 +329,7 @@ ALWAYS
 	
 	// CREATING ITEM FILE(for testing patch version)
 	// ----------------------------------------------
-	CREATE ~ITM~ ~Testfile~	// "Weave to Dust"
+	CREATE ~ITM~ ~Testfile~
 	
 END// End of "ALWAYS"
 
