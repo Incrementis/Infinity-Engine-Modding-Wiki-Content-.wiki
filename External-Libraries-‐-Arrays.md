@@ -438,17 +438,17 @@ The results only serve as a superficial guide as to what number of array element
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |
 |----------------|------------------|-------------
-|0.00 sec        |1,000             |0.016 sec   |
-|0.22 sec        |2,000             |0.047 sec   |
-|0.35 sec        |3,000             |0.031 sec   |
+|0.00 sec        |1,000             |~0.016 sec~   |
+|0.22 sec        |2,000             |~0.047 sec~   |
+|0.35 sec        |3,000             |~0.031 sec~   |
 |1.26 sec        |10,000            |NO DATA     |
-|4.02 sec        |20,000            |1.203 sec   |
-|8.53 sec        |30,000            |5.391 sec   |
-|15.28 sec       |40,000            |8.672 sec   |
-|22.43 sec       |50,000            |11.641 sec  |
-|34.59 sec       |60,000            |16.750 sec  |
-|45.69 sec       |70,000            |20.234 sec  |
-|2 min 40 sec    |140,000           |80.984 sec  |
+|4.02 sec        |20,000            |~1.203 sec~   |
+|8.53 sec        |30,000            |~5.391 sec~   |
+|15.28 sec       |40,000            |~8.672 sec~   |
+|22.43 sec       |50,000            |~11.641 sec~  |
+|34.59 sec       |60,000            |~16.750 sec~  |
+|45.69 sec       |70,000            |~20.234 sec~  |
+|2 min 40 sec    |140,000           |~80.984 sec~  |
 
 
 ### DYN_ARRAY_SET_VALUES(outer version)
@@ -458,17 +458,17 @@ This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CRE
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |Recommended  |
 |----------------|------------------|------------|-------------|
-|0.21 sec        |1,000             |0.000 sec   |ok           |
-|0.24 sec        |2,000             |0.016 sec   |ok           |
-|0.34 sec        |3,000             |0.219 sec   |ok           |
-|4.53 sec        |10,000            |2.266 sec   |ok           |
-|16.32 sec       |20,000            |6.438 sec   |ok(depends)  |
-|37.75 sec       |30,000            |15.875 sec  |critical     |
-|1 min 05.8 sec  |40,000            |26.563 sec  |not ok       |
+|0.21 sec        |1,000             |~0.000 sec~   |ok           |
+|0.24 sec        |2,000             |~0.016 sec~   |ok           |
+|0.34 sec        |3,000             |~0.219 sec~   |ok           |
+|4.53 sec        |10,000            |~2.266 sec~   |ok           |
+|16.32 sec       |20,000            |~6.438 sec~   |ok(depends)  |
+|37.75 sec       |30,000            |~15.875 sec~  |critical     |
+|1 min 05.8 sec  |40,000            |~26.563 sec~  |not ok       |
 |1 min 37.76 sec |50,000            | NO DATA    |not ok       |
-|2 min 19.49 sec |60,000            |57.172 sec  |not ok       |
-|3 min 03.00 sec |70,000            |79.094 sec  |not ok       |
-|11 min 38.26 sec|140,000           |321.875 sec |not ok       |
+|2 min 19.49 sec |60,000            |~57.172 sec~  |not ok       |
+|3 min 03.00 sec |70,000            |~79.094 sec~  |not ok       |
+|11 min 38.26 sec|140,000           |~321.875 sec~ |not ok       |
 
 <br>
 
@@ -483,17 +483,17 @@ This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CRE
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |Recommended  |
 |----------------|------------------|------------|-------------|
-|0.25 sec        |1,000             |0.016 sec   |ok           |
-|0.54 sec        |2,000             |0.047 sec   |ok           |
-|0.60 sec        |3,000             |0.219 sec   |ok           |
-|4.14 sec        |10,000            |1.406 sec   |ok           |
-|14.68 sec       |20,000            |6.250 sec   |ok(depends)  |
-|34.88 sec       |30,000            |15.391 sec  |critical     |
-|59.35 sec       |40,000            |27.344 sec  |not ok       |
-|1 min 32.23 sec |50,000            |32.703 sec  |not ok       |
-|2 min 07.64 sec |60,000            |56.188 sec  |not ok       |
-|2 min 55.87 sec |70,000            |69.438 sec  |not ok       |
-|11 min 26.69 sec|140,000           |316.078 sec |not ok       |
+|0.25 sec        |1,000             |~0.016 sec~   |ok           |
+|0.54 sec        |2,000             |~0.047 sec~   |ok           |
+|0.60 sec        |3,000             |~0.219 sec~   |ok           |
+|4.14 sec        |10,000            |~1.406 sec~   |ok           |
+|14.68 sec       |20,000            |~6.250 sec~   |ok(depends)  |
+|34.88 sec       |30,000            |~15.391 sec~  |critical     |
+|59.35 sec       |40,000            |~27.344 sec~  |not ok       |
+|1 min 32.23 sec |50,000            |~32.703 sec~  |not ok       |
+|2 min 07.64 sec |60,000            |~56.188 sec~  |not ok       |
+|2 min 55.87 sec |70,000            |~69.438 sec~  |not ok       |
+|11 min 26.69 sec|140,000           |~316.078 sec~ |not ok       |
 
 <br>
 
