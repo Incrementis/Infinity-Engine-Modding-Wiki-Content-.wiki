@@ -434,6 +434,8 @@ The results only serve as a superficial guide as to what number of array element
 ### DYN_ARRAY_CREATE(outer version)
 **.DEBUG** is the file that WeiDU generates for each mod. When **ACTION_TIME** is used, WeiDU writes the specific process (chain of processes) to the **\<Modname\>.DEBUG** file.
 
+📓  The "_Time Stopwatch_" column is relevant because it indicates the time actually needed for processing.
+
 |Time Stopwatch  | Number of Entries|Time .DEBUG |
 |----------------|------------------|-------------
 |0.00 sec        |1,000             |0.016 sec   |
@@ -451,6 +453,8 @@ The results only serve as a superficial guide as to what number of array element
 
 ### DYN_ARRAY_SET_VALUES(outer version)
 This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CREATE** and filling it with values ​​using **DYN_ARRAY_SET_VALUES**.
+
+📓  The "_Time Stopwatch_" column is relevant because it indicates the time actually needed for processing.
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |Recommended  |
 |----------------|------------------|------------|-------------|
@@ -474,6 +478,8 @@ There is a big time difference between **DYN_ARRAY_CREATE** and **DYN_ARRAY_SET_
 
 ### DYN_ARRAY_SET_VALUES(patch version)
 This table is the result of creating a pseudodynamic array using **DYN_ARRAY_CREATE** and filling it with values ​​using **DYN_ARRAY_SET_VALUES**.
+
+📓  The "_Time Stopwatch_" column is relevant because it indicates the time actually needed for processing.
 
 |Time Stopwatch  | Number of Entries|Time .DEBUG |Recommended  |
 |----------------|------------------|------------|-------------|
