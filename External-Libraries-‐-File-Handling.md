@@ -51,7 +51,7 @@ INCLUDE ~./1~
 ```
 
 ### Warning
-⚠️ It is recommended not to use `./` within filename like `OUTER_SPRINT ~!_filename~ ~./1~`. Under certain circumstances, this can also lead to the file being written to the backup folder and an error during uninstallation. Please note that uninstalling in this simple example does not result in any noticeable errors. It seems to have been uninstalled correctly, but with an error message.
+⚠️ It is recommended not to use `./` within filename like `OUTER_SPRINT ~!_filename~ ~./1~`. Under certain circumstances, this can also lead to the file being written to the backup folder and an error during uninstallation. Please note that uninstalling in this simple example does not result in any noticeable behaviour. It seems to have been uninstalled correctly, but with an error message.
 For reproducibility, here is an example (note that the error occurs in combination with `APPEND_OUTER`):
 ```javascript
 // This will create a file without an extension in the game folder.
