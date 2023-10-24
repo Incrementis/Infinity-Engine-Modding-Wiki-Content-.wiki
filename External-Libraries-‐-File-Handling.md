@@ -50,7 +50,7 @@ APPEND_OUTER ~./1~ ~~~~~PRINT ~HELLO WOLRD!~ ~~~~~
 INCLUDE ~./1~
 ```
 
-### Don't Use...
+### Don't Use `./`
 ⚠️ It is recommended not to use `./` within filename like `OUTER_SPRINT ~!_filename~ ~./1~`. Under certain circumstances, this can also lead to the file being written to the backup folder and an error during uninstallation. It seems to have been uninstalled correctly, but with an error message.
 For reproducibility, here is an example (note that the error occurs in combination with `APPEND_OUTER`):
 ```javascript
