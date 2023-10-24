@@ -6,7 +6,7 @@ This library offers the possibility to create arrays whose elements can be overw
 It is available for the following operating systems:
 * [Windows (`tested`)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities/windows%20version(tested))
 * [Mac OS (`not tested`)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities/mac%20version(not%20tested))
-* [Liunx (`not tested`)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities/linux%20version(not%20tested))
+* [Linux (`not tested`)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/dynArrayFunctionalities/linux%20version(not%20tested))
 
 The reason for this is that an operating system-specific [WeiDU constant](https://weidu.org/~thebigg/README-WeiDU.html#constant) is used to write to files.
 
