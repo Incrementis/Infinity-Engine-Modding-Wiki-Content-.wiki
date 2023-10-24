@@ -1,7 +1,7 @@
 # File Handling
 📚 The library can be [found here.](#)
 
-This library is designed to handle files, including creating files. It has the potential to grow as the demand for more features increases.
+This library is designed to handle files, including creating files. It has the potential to grow as my personal demand for more features increases.
 
 The library has been **tested on Windows 11** and is likely to work on other operating systems, such as Linux and macOS. It may also work on older versions of Windows.
 
