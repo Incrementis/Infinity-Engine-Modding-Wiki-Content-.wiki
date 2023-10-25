@@ -1,4 +1,4 @@
-Welcome to the Infinity-Engine-Modding-Wiki-Content- wiki!
+Welcome to the Infinity-Engine-Modding-Wiki-Content!
 
 Check the sidebar (right) to see what themes are available. This repository contains various things about Infinity Engine modding (you're more or less in the broom closet).
 
