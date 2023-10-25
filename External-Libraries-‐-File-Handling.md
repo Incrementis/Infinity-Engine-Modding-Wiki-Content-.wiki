@@ -1,5 +1,5 @@
 # File Handling
-📚 The library can be [found here.](#)
+📚 The library can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
 
 This library is designed to handle files, including creating files. It has the potential to grow as my personal demand for more features increases.
 
@@ -15,7 +15,7 @@ Most variables regarding this library have a prefix `!_`, which has three purpos
 ⚠️ It is recommended to use the _"~"_ tildes as found in the code examples. Special characters such as _"!"_ must be within tildes.
 
 ## CREATE_FILE
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/createFile/fileHandlingTest.tp2) for a complete code example.
 
 **Purpose:** Creates a file on a defined location(NOTE: default location is the gamefolder)
 
