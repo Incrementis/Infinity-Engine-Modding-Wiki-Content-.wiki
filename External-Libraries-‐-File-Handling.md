@@ -31,7 +31,7 @@ OUTER_SPRINT ~!_filename~ ~!_NULL~
 
 **Parameters:**
 
-!_filename ➡️  The name of the file or the path including the file(e.g. "weidu_external/workspace/filename.tph")
+_!\_filename_ ➡️  The name of the file or the path including the file(e.g. "weidu_external/workspace/filename.tph")
 
 ### **Example 1: Creates a file without extension**
 ```javascript
