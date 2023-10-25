@@ -1,5 +1,5 @@
 # File Handling
-📚 The library can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
+📚 The library **fileHandling.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
 
 This library is designed to handle files, including creating files. It has the potential to grow as my personal demand for more features increases.
 
