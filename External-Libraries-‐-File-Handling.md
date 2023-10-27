@@ -22,7 +22,7 @@ Most variables regarding this library have a prefix `!_`, which has three purpos
 The macro saves file in one location:
 * `./weidu_external/workspace/!_temporaryFile.tph`
 
-**Usage:** Copy the variable 1 to 1 to somewhere else where you need it and change its value before before calling the macro. This macro can not be used in patching.
+**Usage:** Copy the variable 1 to 1 to somewhere else where you need it and change its value before calling the macro. This macro can not be used in patching.
 
 ```javascript
 // Macros variable
