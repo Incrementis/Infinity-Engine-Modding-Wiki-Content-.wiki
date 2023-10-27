@@ -61,6 +61,10 @@ PATCH_PRINT ~%max%~
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
+The macros saves files in two locations:
+* `./weidu_external/workspace/!_TemporaryResolveStrRef.tph`
+* `./weidu_external/%MOD_FOLDER%/temp/values/!_TemporaryResolveStrRef.tph`
+
 
 **Purpose:** like RESOLVE_STR_REF, but takes only string values to resolve text and soundfile names.
 
