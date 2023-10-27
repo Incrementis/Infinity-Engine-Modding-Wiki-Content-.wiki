@@ -18,7 +18,7 @@ Most variables regarding this library have a prefix `!_`, which has three purpos
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
-**Purpose:** Calculates the highest strref value in dialog.tlk by iteratively counting through the file.
+**Purpose:** Calculates the highest strref value in **dialog.tlk** by iteratively counting through the file.
 
 **Parameters:**
 
