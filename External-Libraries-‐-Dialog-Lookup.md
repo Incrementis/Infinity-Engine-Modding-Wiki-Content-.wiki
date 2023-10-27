@@ -35,7 +35,7 @@ END
 // Prints maximum number of strrefs in dialog.tlk
 PRINT ~%max%~
 ```
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/dialogTLKtest/highestStrRefByCntOuter/dialogTLKtest.tp2) for a complete code example.
 
 ### Example 2: Patch
 
@@ -55,7 +55,7 @@ END
 PATCH_PRINT ~%max%~
 
 ```
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/dialogTLKtest/highestStrRefByCntPatch/dialogTLKtest.tp2) for a complete code example.
 
 ## RESOLVE_STR_REF_WITH_STRINGS
 Since it's a dimorphic function, it can be used for outer and patching files.
@@ -87,7 +87,7 @@ END
 
 PRINT ~%refValue%~
 ```
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/dialogTLKtest/resStrRefwithStringsOuter/dialogTLKtest.tp2) for a complete code example.
 
 ### Example 2: Patch
 
@@ -111,7 +111,7 @@ END
 PATCH_PRINT ~%refValue%~
 
 ```
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/dialogTLKtest/resStrRefwithStringsPatch/dialogTLKtest.tp2) for a complete code example.
 
 ### Example 3: No sound file
 Setting the `sound` parameter to  `~~` is equivalent to calling [`RESOLVE_STR_REF`](https://weidu.org/~thebigg/README-WeiDU.html#RESOLVE_STR_REF) on the text, meaning that the text will be displayed without a sound file.
