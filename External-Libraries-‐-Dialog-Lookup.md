@@ -16,6 +16,7 @@ Most variables regarding this library have a prefix `!_`, which has three purpos
 
 ## HIGHEST_STR_REF_BY_COUNTING
 Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
 **Purpose:** Calculates the highest strref value in dialog.tlk by iteratively counting through the file.
 
@@ -55,3 +56,76 @@ PATCH_PRINT ~%max%~
 
 ```
 🧭 [Use this link](#) for a complete code example.
+
+## RESOLVE_STR_REF_WITH_STRINGS
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+
+**Purpose:** like RESOLVE_STR_REF, but takes only string values to resolve text and soundfile names.
+
+**Parameters:**
+
+_text_ ➡️ The Text found in dialog.tlk
+
+_sound_ ➡️ The name of the soundfile without ".wav" found in the dialog.tlk. Not more than 8 characters are allowed.
+
+_strRef_ ➡️ The string reference number which is found(Return value)
+
+
+### Example 1: Outer
+```javascript
+// This will add to a specific strref the text "Hello" 
+// and the sound file "World!.wav"
+LAF RESOLVE_STR_REF_WITH_STRINGS
+	STR_VAR
+		text = ~Hello~
+		sound = ~World!~
+	RET
+		refValue = strRef
+END
+
+PRINT ~%refValue%~
+```
+🧭 [Use this link](#) for a complete code example.
+
+### Example 2: Patch
+
+```javascript
+// Creates a dummy item file
+CREATE ~ITM~ ~Testfile~
+
+// Uses the dummy file for patching
+COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%
+
+// This will add to a specific strref the text "Hello" 
+// and the sound file "World!.wav"
+LPF RESOLVE_STR_REF_WITH_STRINGS
+	STR_VAR
+		text = ~Hello~
+		sound = ~World!~
+	RET
+		refValue = strRef
+END
+
+PATCH_PRINT ~%refValue%~
+
+```
+🧭 [Use this link](#) for a complete code example.
+
+### Example 3: No sound file
+Setting the `sound` parameter to  `~~` is equivalent to calling [`RESOLVE_STR_REF`](https://weidu.org/~thebigg/README-WeiDU.html#RESOLVE_STR_REF) on the text, meaning that the text will be displayed without a sound file.
+
+```javascript
+// This will add to a specific strref the text "Hello" 
+// and no sound file.
+LAF RESOLVE_STR_REF_WITH_STRINGS
+	STR_VAR
+		text = ~Hello~
+		sound = ~~
+	RET
+		refValue = strRef
+END
+
+PRINT ~%refValue%~
+```
