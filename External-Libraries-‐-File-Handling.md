@@ -25,7 +25,7 @@ The macro saves file in one location:
 **Usage:** Copy the variable 1 to 1 to somewhere else where you need it and change its value before calling the macro. This macro can not be used in patching.
 
 ```javascript
-// Macros variable
+// Macro variable
 OUTER_SPRINT ~!_filename~ ~!_NULL~
 ```
 
