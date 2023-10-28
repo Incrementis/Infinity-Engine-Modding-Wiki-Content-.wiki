@@ -6,7 +6,7 @@ This library is designed to handle files, including creating files. It has the p
 The library has been **tested on Windows 11** and is likely to work on other operating systems, such as Linux and macOS. It may also work on older versions of Windows.
 
 
-Most variables regarding this library have a prefix `!_`, which has three purposes:
+Many variables regarding this library have a prefix `!_`, which has three purposes:
 
 1. To identify the variable as a library variable.
 2. To decrease the chances of naming conflicts with other variables.
