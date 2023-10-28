@@ -66,7 +66,7 @@ The function saves files in two locations:
 * `./weidu_external/%MOD_FOLDER%/temp/values/!_TemporaryResolveStrRef.tph`
 
 
-**Purpose:** like RESOLVE_STR_REF, but takes only string values to resolve text and soundfile names.
+**Purpose:** Like RESOLVE_STR_REF, but takes only string values to resolve text and soundfile names.
 
 **Parameters:**
 
