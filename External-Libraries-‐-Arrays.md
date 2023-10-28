@@ -28,7 +28,7 @@ Most variables regarding this library have a prefix `!_`, which has three purpos
 **Purpose:**
 Creates a dynamic array and patch dynamic array.
 
-The macros saves files in three locations:
+The macro saves files in three locations:
 * `./weidu_external/workspace/`
 * `./weidu_external/%MOD_FOLDER%/temp/arrays/values/`
 * `./weidu_external/%MOD_FOLDER%/temp/arrays/`
@@ -38,7 +38,7 @@ Copy these variables to another location and change their values before calling 
 This macro can not be used in patching.
 
 ```javascript
-// Macros variable
+// Macro variable
 OUTER_SET 	~!_slotNumbers~  = 0
 OUTER_SPRINT 	~!_setArrayName~ ~!_NULL~
 ```
@@ -52,11 +52,11 @@ _!\_setArrayName_ ➡️ The array name which is needed for further "DYN_ARRAY" 
 
 **Example:**
 ```javascript
-// Variables for the macros variables
+// Variables for the macro variables
 OUTER_SET numberOfElements = 1000
 OUTER_SPRINT arrayName ~PDA~
 
-// Initilizes macros variables and calls macros DYN_ARRAY_CREATE
+// Initilizes macro variables and calls macro DYN_ARRAY_CREATE
 OUTER_SET 	~!_slotNumbers~  = ~%numberOfElements%~
 OUTER_SPRINT 	~!_setArrayName~ ~%arrayName%~
 LAM DYN_ARRAY_CREATE
@@ -75,7 +75,7 @@ Copy these variables to another location and change their values before calling 
 ⚠️  `OUTER_SPRINT ~!_arrayValue~ ~!_NULL~` is for strings. If you want to set an integer for an array value, use e.g.  `OUTER_SET ~!_arrayValue~ = 0`
 
 ```javascript
-// Outer macros variables
+// Outer macro variables
 OUTER_SET 	~!_position~ =		"-1"
 OUTER_SET 	~!_maxSlots~ =		"-1"
 OUTER_SET	~!_collected~=		"-1"
@@ -84,7 +84,7 @@ OUTER_SPRINT 	~!_arrayValue~		~!_NULL~
 ```
 
 ```javascript
-// Patch macros variables
+// Patch macro variables
 SET 	~!_position~ =		"-1"
 SET 	~!_maxSlots~ =		"-1"
 SET	~!_collected~=		"-1"
@@ -115,7 +115,7 @@ _!\_arrayValue_	        ➡️ 	The value that is planned to be written to the a
 // ----------------
 OUTER_FOR(index = 0; index < numberOfElements; ++index)
 BEGIN
-        // Initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+        // Initilaizes all macro variables and calls macros DYN_ARRAY_SET_VALUES
 	OUTER_SET 	~!_position~ =		index
 	OUTER_SET 	~!_maxSlots~ =		numberOfElements
 	OUTER_SET	~!_collected~=		0
@@ -154,8 +154,8 @@ BEGIN
 END
 
 // All values collected. To be on the safe side, 
-// initilaizes all macros variables 
-// and calls macros DYN_ARRAY_SET_VALUES
+// initilaizes all macro variables 
+// and calls macro DYN_ARRAY_SET_VALUES
 OUTER_SET 	~!_position~ =		index - 1
 OUTER_SET 	~!_maxSlots~ =		numberOfElements
 OUTER_SET	~!_collected~=		1
@@ -177,8 +177,8 @@ COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
 // ----------------
 FOR(index = 0; index < numberOfElements; ++index)
 BEGIN
-        // Initilaizes all macros variables 
-        // and calls macros DYN_ARRAY_SET_VALUES
+        // Initilaizes all macro variables 
+        // and calls macro DYN_ARRAY_SET_VALUES
 	SET 	~!_position~ =		index
 	SET 	~!_maxSlots~ =		numberOfElements
 	SET	~!_collected~=		0
@@ -189,8 +189,8 @@ BEGIN
 	// All values collected
 	PATCH_IF(index = (numberOfElements - 1)) THEN
 	BEGIN
-                // To be on the safe side, initilaizes all macros variables 
-                // and calls macros DYN_ARRAY_SET_VALUES
+                // To be on the safe side, initilaizes all macro variables 
+                // and calls macro DYN_ARRAY_SET_VALUES
 		SET 	~!_position~ =		index
 		SET 	~!_maxSlots~ =		numberOfElements
 		SET	~!_collected~=		1
@@ -212,7 +212,7 @@ COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
 // ----------------
 FOR(index = 0; index < numberOfElements; ++index)
 BEGIN
-        // Initilaizes all macros variables and calls macros DYN_ARRAY_SET_VALUES
+        // Initilaizes all macro variables and calls macro DYN_ARRAY_SET_VALUES
 	SET 	~!_position~ =		index
 	SET 	~!_maxSlots~ =		numberOfElements
 	SET	~!_collected~=		0
@@ -221,8 +221,8 @@ BEGIN
 	LPM DYN_ARRAY_SET_VALUES
 END
 // All values collected
-// To be on the safe side, initilaizes all macros variables 
-// and calls macros DYN_ARRAY_SET_VALUES
+// To be on the safe side, initilaizes all macro variables 
+// and calls macro DYN_ARRAY_SET_VALUES
 SET 	~!_position~ =		index - 1
 SET 	~!_maxSlots~ =		numberOfElements
 SET	~!_collected~=		1
@@ -408,7 +408,7 @@ _!\_deleteArray_ ➡️  The array name for which the files will be deleted
 // Variable contains a random array name
 OUTER_SPRINT arrayName ~PDA~
 
-// Initializes macros variable and calls macros DYN_ARRAY_CLEANUP
+// Initializes macro variable and calls macro DYN_ARRAY_CLEANUP
 OUTER_SPRINT ~!_deleteArray~ ~%arrayName%~
 LAM DYN_ARRAY_CLEANUP
 ```
