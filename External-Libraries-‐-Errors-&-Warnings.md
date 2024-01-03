@@ -9,3 +9,12 @@ The libraries have been **tested on Windows 11** and are likely to work on other
 * prefix "**WARN**" in "**WARN_\<function name>**" indicates that this is a warning function
 
 ## ERR_EVALUATE_FILE_EXISTANCE
+
+
+
+## ERR_EVALUATE_GAME_EXISTANCE
+
+
+## WARN_EVALUATE_FILE_EXISTANCE
+
+## WARN_EVALUATE_GAME_EXISTANCE
