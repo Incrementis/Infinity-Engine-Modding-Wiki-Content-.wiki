@@ -1,1 +1,11 @@
-TODO!
+# Errors and Warnings
+📚 The libraries **errors.tph** and **warnings.tph** can be [found here.](#)
+
+Those libraries are designed to handle warnings and errors of different kinds. It has the potential to grow as my personal demand for more features increases.
+
+The libraries have been **tested on Windows 11** and are likely to work on other operating systems, such as Linux and macOS. They may also work on older versions of Windows.
+
+* prefix "**ERR**" in "**ERR_\<function name>**" indicates that this is an error function
+* prefix "**WARN**" in "**WARN_\<function name>**" indicates that this is a warning function
+
+## ERR_EVALUATE_FILE_EXISTANCE
