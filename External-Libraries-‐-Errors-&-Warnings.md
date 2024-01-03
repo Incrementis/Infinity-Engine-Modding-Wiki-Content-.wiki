@@ -10,6 +10,14 @@ The libraries have been **tested on Windows 11** and are likely to work on other
 
 ## ERR_EVALUATE_FILE_EXISTANCE
 
+**Purpose:** Raises a warning if the specified file exists
+
+**Parameters:**
+
+file 	➡️ The name of the file to check for existence
+
+message	➡️ The warning message to display upon file existence
+
 
 
 ## ERR_EVALUATE_GAME_EXISTANCE
