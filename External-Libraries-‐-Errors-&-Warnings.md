@@ -9,6 +9,8 @@ The libraries have been **tested on Windows 11** and are likely to work on other
 * prefix "**WARN**" in "**WARN_\<function name>**" indicates that this is a warning function
 
 ## ERR_EVALUATE_FILE_EXISTANCE
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
 **Purpose:** Raises a warning if the specified file exists
 
