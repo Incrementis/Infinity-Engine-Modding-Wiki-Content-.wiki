@@ -16,14 +16,22 @@ To call this function outside of patching, use the keyword `LAF`. To call it ins
 
 **Parameters:**
 
-file 	➡️ The name of the file to check for existence
+_file_ 	➡️ The name of the file to check for existence
 
-message	➡️ The warning message to display upon file existence
+_message_ ➡️ The warning message to display upon file existence
 
 
 ## ERR_EVALUATE_GAME_EXISTANCE
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+**Purpose:** Raises an error if the specified WeiDU game short is detected and prevents further installation
+
+**Parameters:**
+
+_game_ 	➡️ The WeiDU game short identifier to check for installation
+
+_message_ ➡️ The error message to display if the specified game is detected
 
 
 ### Example 1: Outer
