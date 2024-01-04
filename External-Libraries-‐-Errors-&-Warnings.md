@@ -22,9 +22,11 @@ message	➡️ The warning message to display upon file existence
 
 
 
+🧭 [Use this link](#) for a complete code example.
 ## ERR_EVALUATE_GAME_EXISTANCE
 
-
+🧭 [Use this link](#) for a complete code example.
 ## WARN_EVALUATE_FILE_EXISTANCE
 
+🧭 [Use this link](#) for a complete code example.
 ## WARN_EVALUATE_GAME_EXISTANCE
