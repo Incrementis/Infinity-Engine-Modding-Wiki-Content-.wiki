@@ -64,6 +64,7 @@ OUTER_FOR (index = 0; VARIABLE_IS_SET $games_incompatible(~%index%~); ++index) B
 		END
 END
 ```
+"**OUTER_SPRINT**" allows the use of @integer values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
 
 🧭 [Use this link](#) for a complete code example.
 
@@ -117,6 +118,8 @@ FOR (index = 0; VARIABLE_IS_SET $games_incompatible(~%index%~); ++index) BEGIN
 END
 
 ```
+
+"**SPRINT**" allows the use of @integer values, e.g. `SPRINT error @2147483647` which can be used to raise an error in different languages.
 
 🧭 [Use this link](#) for a complete code example.
 
