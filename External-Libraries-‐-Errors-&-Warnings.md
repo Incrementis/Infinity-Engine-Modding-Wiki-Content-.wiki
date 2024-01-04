@@ -20,7 +20,103 @@ file 	➡️ The name of the file to check for existence
 
 message	➡️ The warning message to display upon file existence
 
+### Example 1: Outer
+```javascript
+// Creates an array with game shortcuts which are incompatible with mod
+ACTION_DEFINE_ARRAY games_incompatible
+BEGIN 
+	~bg2~
+ 	~tob~
+	~iwd2~
+	~pst~
+	~bg1~
+	~totsc~
+	~iwd1~
+	~how~
+	~totlm~
+	~tutu~
+	~tutu_totsc~
+	~bgt~
+	~ca~
+	~iwd_in_bg2~
+	~bgee~
+	~bg2ee~
+	~eet~
+	~iwdee~
+	~pstee~ 
+END
 
+// OUTSIDE OF PATCHING
+// -------------------
+OUTER_SPRINT error ~Hello World!~
+
+// Checks all game shortcuts
+OUTER_FOR (index = 0; VARIABLE_IS_SET $games_incompatible(~%index%~); ++index) BEGIN
+
+	// Gets specific game shortcut
+	OUTER_TEXT_SPRINT game $games_incompatible(~%index%~)
+
+	// Calls error 
+	LAF ERR_EVALUATE_GAME_EXISTANCE 
+		STR_VAR 
+			game 	= EVAL ~%game%~
+			message = EVAL ~%error%~
+		END
+END
+```
+
+🧭 [Use this link](#) for a complete code example.
+
+### Example 2: Patch
+
+```javascript
+// Creates an array with game shortcuts which are incompatible with mod
+ACTION_DEFINE_ARRAY games_incompatible
+BEGIN 
+	~bg2~
+ 	~tob~
+	~iwd2~
+	~pst~
+	~bg1~
+	~totsc~
+	~iwd1~
+	~how~
+	~totlm~
+	~tutu~
+	~tutu_totsc~
+	~bgt~
+	~ca~
+	~iwd_in_bg2~
+	~bgee~
+	~bg2ee~
+	~eet~
+	~iwdee~
+	~pstee~ 
+END
+
+
+// Creates a dummy item file
+CREATE ~ITM~ ~Testfile~
+
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
+SPRINT error ~Hello World!~
+
+FOR (index = 0; VARIABLE_IS_SET $games_incompatible(~%index%~); ++index) BEGIN
+
+	// Gets specific game shortcut
+	TEXT_SPRINT game $games_incompatible(~%index%~)
+
+	// Calls error 
+	LPF ERR_EVALUATE_GAME_EXISTANCE 
+		STR_VAR 
+			game 	= EVAL ~%game%~
+			message = EVAL ~%error%~
+		END
+END
+
+```
 
 🧭 [Use this link](#) for a complete code example.
 
