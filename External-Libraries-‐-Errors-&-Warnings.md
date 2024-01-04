@@ -49,7 +49,7 @@ OUTER_FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
 END
 ```
 
-"**OUTER_SPRINT**" allows the use of @integer values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
 
 
 ### Example 2: Patch
@@ -85,7 +85,7 @@ FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
 END
 ```
 
-"**SPRINT**" allows the use of @integer values, e.g. `SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**SPRINT**" allows the use of _@integer_ values, e.g. `SPRINT error @2147483647` which can be used to raise an error in different languages.
 
 
 ## ERR_EVALUATE_GAME_EXISTANCE
@@ -145,7 +145,7 @@ OUTER_FOR (index = 0; VARIABLE_IS_SET $games_incompatible(~%index%~); ++index) B
 		END
 END
 ```
-"**OUTER_SPRINT**" allows the use of @integer values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
 
 🧭 [Use this link](#) for a complete code example.
 
@@ -200,13 +200,86 @@ END
 
 ```
 
-"**SPRINT**" allows the use of @integer values, e.g. `SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**SPRINT**" allows the use of _@integer_ values, e.g. `SPRINT error @2147483647` which can be used to raise an error in different languages.
 
 🧭 [Use this link](#) for a complete code example.
 
 ## WARN_EVALUATE_FILE_EXISTANCE
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+**Purpose:** Raises a warning if the specified file exists
+
+**Parameters:**
+
+_file_ 	➡️ The name of the file to check for existence
+
+_message_ ➡️ The warning message to display upon file existence
+
+### Example 1: Outer
+
+```javascript
+// Creates a file array
+ACTION_DEFINE_ARRAY files 
+BEGIN 
+	~dlc/sod-dlc.zip~ 
+	~sod-dlc.zip~ 
+END
+
+// OUTSIDE OF PATCHING
+// -------------------
+OUTER_SPRINT warning ~Hello World!~
+
+// Checks all files
+OUTER_FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
+
+	// Gets specific file
+	OUTER_TEXT_SPRINT file $files(~%index%~)
+
+	// Calls warning 
+	LAF WARN_EVALUATE_FILE_EXISTANCE 
+		STR_VAR 
+			file 	= EVAL ~%file%~
+			message = EVAL ~%warning%~
+		END
+END
+```
+
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+
+🧭 [Use this link](#) for a complete code example.
+
+### Example 2: Patch
+
+```javascript
+// Creates a file array
+ACTION_DEFINE_ARRAY files 
+BEGIN 
+	~dlc/sod-dlc.zip~ 
+	~sod-dlc.zip~ 
+END
+
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
+SPRINT warning ~Hello World!~
+
+// Checks all files
+FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
+
+	// Gets specific file
+	TEXT_SPRINT file $files(~%index%~)
+
+	// Calls warning 
+	LPF WARN_EVALUATE_FILE_EXISTANCE 
+		STR_VAR 
+			file 	= EVAL ~%file%~
+			message = EVAL ~%warning%~
+		END
+END
+```
+
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
 
 🧭 [Use this link](#) for a complete code example.
 
