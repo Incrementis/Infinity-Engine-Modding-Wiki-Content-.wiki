@@ -387,3 +387,9 @@ END
 "**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
 
 🧭 [Use this link](#) for a complete code example.
+
+# List of @integer values
+This is not implemented in the library itself, but [this list](#) of error and warning messages shows what I use in my mods.
+It is intended for messages that make sense in different languages.
+Here you can find examples of a [warning tra file](#) and an [error tra file](#).
+The reason why I think this is valuable can be found [here](#).
