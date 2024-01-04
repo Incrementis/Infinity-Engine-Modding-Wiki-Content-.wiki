@@ -23,10 +23,21 @@ message	➡️ The warning message to display upon file existence
 
 
 🧭 [Use this link](#) for a complete code example.
+
 ## ERR_EVALUATE_GAME_EXISTANCE
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
 🧭 [Use this link](#) for a complete code example.
+
 ## WARN_EVALUATE_FILE_EXISTANCE
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
 🧭 [Use this link](#) for a complete code example.
+
 ## WARN_EVALUATE_GAME_EXISTANCE
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+🧭 [Use this link](#) for a complete code example.
