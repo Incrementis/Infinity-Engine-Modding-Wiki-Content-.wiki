@@ -20,6 +20,12 @@ file 	➡️ The name of the file to check for existence
 
 message	➡️ The warning message to display upon file existence
 
+
+## ERR_EVALUATE_GAME_EXISTANCE
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+
 ### Example 1: Outer
 ```javascript
 // Creates an array with game shortcuts which are incompatible with mod
@@ -120,12 +126,6 @@ END
 ```
 
 "**SPRINT**" allows the use of @integer values, e.g. `SPRINT error @2147483647` which can be used to raise an error in different languages.
-
-🧭 [Use this link](#) for a complete code example.
-
-## ERR_EVALUATE_GAME_EXISTANCE
-Since it's a dimorphic function, it can be used for outer and patching files.
-To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
 🧭 [Use this link](#) for a complete code example.
 
