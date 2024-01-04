@@ -287,4 +287,103 @@ END
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
+### Example 1: Outer
+
+```javascript
+// Creates an array with game shortcuts whose compatibilty with the mod is uncertain
+ACTION_DEFINE_ARRAY games_insecure_compatibility
+BEGIN 
+	~bg2~
+	~tob~
+	~iwd2~
+	~pst~
+	~bg1~
+	~totsc~
+	~iwd1~
+	~how~
+	~totlm~
+	~tutu~
+	~tutu_totsc~
+	~bgt~
+	~ca~
+	~iwd_in_bg2~
+	~bgee~
+	~bg2ee~
+	~eet~
+	~iwdee~
+	~pstee~
+END
+
+// OUTSIDE OF PATCHING
+// -------------------
+OUTER_SPRINT warning ~Hello World!~
+
+// Checks all game shortcuts
+OUTER_FOR (index = 0; VARIABLE_IS_SET $games_insecure_compatibility(~%index%~); ++index) BEGIN
+
+	// Gets specific game shortcut
+	OUTER_TEXT_SPRINT game $games_insecure_compatibility(~%index%~)
+
+	// Calls warning 
+	LAF WARN_EVALUATE_GAME_EXISTANCE 
+		STR_VAR 
+			game 	= EVAL ~%game%~
+			message = EVAL ~%warning%~
+		END
+END
+```
+
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+
+🧭 [Use this link](#) for a complete code example.
+
+### Example 2: Patch
+
+```javascript
+// Creates an array with game shortcuts whose compatibilty with the mod is uncertain
+ACTION_DEFINE_ARRAY games_insecure_compatibility
+BEGIN 
+	~bg2~
+	~tob~
+	~iwd2~
+	~pst~
+	~bg1~
+	~totsc~
+	~iwd1~
+	~how~
+	~totlm~
+	~tutu~
+	~tutu_totsc~
+	~bgt~
+	~ca~
+	~iwd_in_bg2~
+	~bgee~
+	~bg2ee~
+	~eet~
+	~iwdee~
+	~pstee~
+END
+
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
+SPRINT warning ~Hello World!~
+
+// Checks all game shortcuts
+FOR (index = 0; VARIABLE_IS_SET $games_insecure_compatibility(~%index%~); ++index) BEGIN
+
+	// Gets specific game shortcut
+	TEXT_SPRINT game $games_insecure_compatibility(~%index%~)
+
+	// Calls warning 
+	LPF WARN_EVALUATE_GAME_EXISTANCE 
+		STR_VAR 
+			game 	= EVAL ~%game%~
+			message = EVAL ~%warning%~
+		END
+END
+```
+
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+
 🧭 [Use this link](#) for a complete code example.
