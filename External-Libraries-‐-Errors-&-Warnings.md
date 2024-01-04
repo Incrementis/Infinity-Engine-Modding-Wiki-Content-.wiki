@@ -245,7 +245,7 @@ OUTER_FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
 END
 ```
 
-"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483644` which can be used to raise an error in different languages.
 
 🧭 [Use this link](#) for a complete code example.
 
@@ -279,7 +279,7 @@ FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
 END
 ```
 
-"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483644` which can be used to raise an error in different languages.
 
 🧭 [Use this link](#) for a complete code example.
 
@@ -333,7 +333,7 @@ OUTER_FOR (index = 0; VARIABLE_IS_SET $games_insecure_compatibility(~%index%~); 
 END
 ```
 
-"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483646` which can be used to raise an error in different languages.
 
 🧭 [Use this link](#) for a complete code example.
 
@@ -384,7 +384,7 @@ FOR (index = 0; VARIABLE_IS_SET $games_insecure_compatibility(~%index%~); ++inde
 END
 ```
 
-"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483646` which can be used to raise an error in different languages.
 
 🧭 [Use this link](#) for a complete code example.
 
