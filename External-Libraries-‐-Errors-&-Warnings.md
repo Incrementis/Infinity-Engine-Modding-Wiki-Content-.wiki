@@ -18,7 +18,7 @@ To call this function outside of patching, use the keyword `LAF`. To call it ins
 
 _file_ 	➡️ The name of the file to check for existence
 
-_message_ ➡️ The warning message to display upon file existence
+_message_ ➡️ The error message to display upon file existence
 
 ### Example 1: Outer
 
