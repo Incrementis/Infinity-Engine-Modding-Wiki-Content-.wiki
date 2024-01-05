@@ -1,5 +1,5 @@
 # Errors and Warnings
-📚 The libraries **errors.tph** and **warnings.tph** can be [found here.](#)
+📚 The libraries **errors.tph** and **warnings.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
 
 Those libraries are designed to handle warnings and errors of different kinds. It has the potential to grow as my personal demand for more features increases.
 
@@ -147,7 +147,7 @@ END
 ```
 "**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
 
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-games_incompatible.tp2) for a complete code example.
 
 ### Example 2: Patch
 
@@ -202,7 +202,7 @@ END
 
 "**SPRINT**" allows the use of _@integer_ values, e.g. `SPRINT error @2147483647` which can be used to raise an error in different languages.
 
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-games_incompatible.tp2) for a complete code example.
 
 ## WARN_EVALUATE_FILE_EXISTANCE
 Since it's a dimorphic function, it can be used for outer and patching files.
@@ -247,7 +247,7 @@ END
 
 "**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483644` which can be used to raise an warning in different languages.
 
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-files_existance.tp2) for a complete code example.
 
 ### Example 2: Patch
 
@@ -281,7 +281,7 @@ END
 
 "**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483644` which can be used to raise an warning in different languages.
 
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-files_existance.tp2) for a complete code example.
 
 ## WARN_EVALUATE_GAME_EXISTANCE
 Since it's a dimorphic function, it can be used for outer and patching files.
@@ -335,7 +335,7 @@ END
 
 "**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483646` which can be used to raise an warning in different languages.
 
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-games_insecure_compatibility.tp2) for a complete code example.
 
 ### Example 2: Patch
 
@@ -386,10 +386,10 @@ END
 
 "**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483646` which can be used to raise an warning in different languages.
 
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-games_insecure_compatibility.tp2) for a complete code example.
 
 # List of @integer values
-This is not implemented in the library itself, but [this list](#) of error and warning messages shows what I use in my mods.
+This is not implemented in the library itself, but [this list](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Error%20and%20Warning%20List/WeiDU_external_TRA_Errors_and_Warnings.pdf) of error and warning messages shows what I use in my mods.
 It is intended for messages that make sense in different languages.
-Here you can find examples of a [warning tra file](#) and an [error tra file](#).
-The reason why I think this is valuable can be found [here](#).
+Here you can find examples of a [warning tra file](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/en_US/!_warnings.tra) and an [error tra file](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/en_US/!_errors.tra).
+The reason why I think this is valuable can be found [here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Error%20and%20Warning%20List/WeiDU_external_TRA_Errors_and_Warnings.txt).
