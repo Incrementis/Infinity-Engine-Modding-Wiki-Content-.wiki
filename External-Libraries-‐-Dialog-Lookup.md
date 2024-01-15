@@ -16,7 +16,7 @@ Many variables regarding this library have a prefix `!_`, which has three purpos
 
 ## HIGHEST_STR_REF_BY_COUNTING(⚠️ Deprecated)
 
-Use [WeiDU'S NEXT_STRREF](https://weidu.org/~thebigg/README-WeiDU.html#NEXT_STRREF) instead!
+Use [WeiDU's NEXT_STRREF](https://weidu.org/~thebigg/README-WeiDU.html#NEXT_STRREF) instead!
 
 🛑 WARNING:
 
