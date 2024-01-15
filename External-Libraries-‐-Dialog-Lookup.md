@@ -14,7 +14,7 @@ Many variables regarding this library have a prefix `!_`, which has three purpos
 
 ⚠️ It is recommended to use the _"~"_ tildes as found in the code examples. Special characters such as _"!"_ must be within tildes.
 
-##🛑 HIGHEST_STR_REF_BY_COUNTING(Deprecated)
+## 🛑 HIGHEST_STR_REF_BY_COUNTING(Deprecated)
 
 Use [WeiDU's NEXT_STRREF](https://weidu.org/~thebigg/README-WeiDU.html#NEXT_STRREF) instead to determine the highest strref!
 
