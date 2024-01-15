@@ -14,7 +14,13 @@ Many variables regarding this library have a prefix `!_`, which has three purpos
 
 ⚠️ It is recommended to use the _"~"_ tildes as found in the code examples. Special characters such as _"!"_ must be within tildes.
 
-## HIGHEST_STR_REF_BY_COUNTING
+## HIGHEST_STR_REF_BY_COUNTING(⚠️ Deprecated)
+
+🛑 WARNING:
+
+This function only works correctly for the **en_US** installation of the Enhanced Edition games, as they only have a **dialog.tlk** file in the "_lang_" folder.
+For the other languages, e.g. **de_DE**(German) the "_lang_" game folder contains two **dialog.tlk** files. This causes the "**HIGHEST_STR_REF_BY_COUNTING**" function to return twice the strref value, which is an incorrect value.
+
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
