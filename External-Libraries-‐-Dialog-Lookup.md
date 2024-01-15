@@ -20,7 +20,7 @@ Use [WeiDU's NEXT_STRREF](https://weidu.org/~thebigg/README-WeiDU.html#NEXT_STRR
 
 ⚠️ WARNING:
 
-This function only works correctly for the **en_US** installation of the Enhanced Edition games, as they only have a **dialog.tlk** file in the "_lang_" folder.
+This function works correctly for the **en_US** installation of the Enhanced Edition games, as they only have a **dialog.tlk** file in the "_lang_" folder.
 For the other languages, e.g. **de_DE**(German) the "_lang_" game folder contains two **dialog.tlk** files. This causes the "**HIGHEST_STR_REF_BY_COUNTING**" function to return twice the strref value, which is an incorrect value.
 
 Since it's a dimorphic function, it can be used for outer and patching files.
