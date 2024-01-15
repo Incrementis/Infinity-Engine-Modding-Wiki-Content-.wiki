@@ -16,6 +16,8 @@ Many variables regarding this library have a prefix `!_`, which has three purpos
 
 ## HIGHEST_STR_REF_BY_COUNTING(⚠️ Deprecated)
 
+Use [WeiDU'S NEXT_STRREF](https://weidu.org/~thebigg/README-WeiDU.html#NEXT_STRREF) instead!
+
 🛑 WARNING:
 
 This function only works correctly for the **en_US** installation of the Enhanced Edition games, as they only have a **dialog.tlk** file in the "_lang_" folder.
