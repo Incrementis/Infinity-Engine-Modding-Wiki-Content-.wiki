@@ -126,7 +126,7 @@ PATCH_PRINT ~%refValue%~
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/dialogTLKtest/resStrRefwithStringsPatch/dialogTLKtest.tp2) for a complete code example.
 
 ### Example 3: No sound file
-Setting the `sound` parameter to  `~~` is equivalent to calling [`RESOLVE_STR_REF`](https://weidu.org/~thebigg/README-WeiDU.html#RESOLVE_STR_REF) on the text, meaning that the text will be displayed without a sound file.
+Setting the `sound` parameter to  `~~` is equivalent to calling [`RESOLVE_STR_REF`](https://weidu.org/~thebigg/README-WeiDU.html#RESOLVE_STR_REF) on the text, meaning that the text will be displayed/registered without a sound file.
 
 ```javascript
 // This will add to a specific strref the text "Hello" 
@@ -141,3 +141,36 @@ END
 
 PRINT ~%refValue%~
 ```
+
+## STR_SET_EVAL_WITH_STRINGS
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+The function saves files in two locations:
+* `./weidu_external/workspace/!_TemporaryStringSetEvaluate.tph`
+* `./weidu_external/%MOD_FOLDER%/temp/values/!_TemporaryStringSetEvaluate.tph`
+
+
+**Purpose:** Like STRING_SET_EVALUATE, but takes only string values to resolve text and soundfile names.
+
+**Parameters:**
+
+_text_ ➡️ The text that will be replaced at the strref position in dialog.tlk
+
+_sound_ ➡️ The name of the soundfile without e.g. ".wav" found in the dialog.tlk 
+
+_strRef_ ➡️ The stringref index value used as the position in dialog.tlk
+
+
+### Example 1: Outer
+```javascript
+TODO
+```
+🧭 [Use this link](#) for a complete code example.
+
+### Example 2: Patch
+
+```javascript
+TODO
+```
+🧭 [Use this link](#) for a complete code example.
