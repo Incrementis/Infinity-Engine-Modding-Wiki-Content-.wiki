@@ -142,7 +142,7 @@ END
 PRINT ~%refValue%~
 ```
 
-## RESOLVE_STR_REF_WITH_STRINGS
+## STR_SET_EVAL_WITH_STRINGS
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
