@@ -192,6 +192,9 @@ END
 ### Example 2: Patch
 
 ```javascript
+// Creates a dummy item file
+CREATE ~ITM~ ~Testfile~
+
 // PATCHING ITEM TESTFILE
 // ----------------------
 COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
