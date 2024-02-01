@@ -142,7 +142,7 @@ END
 PRINT ~%refValue%~
 ```
 
-## STR_SET_EVAL_WITH_STRINGS
+## RESOLVE_STR_REF_WITH_STRINGS
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
@@ -164,13 +164,56 @@ _strRef_ ➡️ The stringref index value used as the position in dialog.tlk
 
 ### Example 1: Outer
 ```javascript
-TODO
+// This will add to a specific strref the text "Become Ladder!" 
+// and the sound file "!_DEMBb.wav"
+LAF RESOLVE_STR_REF_WITH_STRINGS
+	STR_VAR
+		text = ~Become Ladder!~
+		sound = ~!_DEMBb~
+	RET
+		refValue = strRef
+END
+
+// Prints strref which of text "Becoming Leader!" and soundfile "!_DEMBb.wav"
+PRINT ~BEFORE(refValue):%refValue%~
+
+
+// Repairs the text in dalog.tlk
+LAF STR_SET_EVAL_WITH_STRINGS
+INT_VAR
+	strref 	= refValue
+STR_VAR
+	text 	= ~Becoming Leader!~
+	sound	= ~!_DEMBb~
+END
 ```
 🧭 [Use this link](#) for a complete code example.
 
 ### Example 2: Patch
 
 ```javascript
-TODO
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
+// This will add to a specific strref the text "Become Ladder!" 
+// and the sound file "!_DEMBb.wav"
+LPF RESOLVE_STR_REF_WITH_STRINGS
+	STR_VAR
+		text = ~Become Ladder!~
+		sound = ~!_DEMBb~
+	RET
+		refValue = strRef
+END
+// Prints strref which of text "Becoming Leader!" and soundfile "!_DEMBb.wav"
+PATCH_PRINT ~BEFORE(refValue):%refValue%~
+
+// Repairs the text in dalog.tlk
+LPF STR_SET_EVAL_WITH_STRINGS
+INT_VAR
+	strref 	= refValue
+STR_VAR
+	text 	= ~Becoming Leader!~
+	sound	= ~!_DEMBb~
+END
 ```
 🧭 [Use this link](#) for a complete code example.
