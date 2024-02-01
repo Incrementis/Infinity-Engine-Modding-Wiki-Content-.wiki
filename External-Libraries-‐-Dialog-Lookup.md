@@ -146,6 +146,8 @@ PRINT ~%refValue%~
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
+Since this feature modifies the entire **dialog.tlk** file at a specific location, it is highly recommended to use this feature responsibly. Otherwise, the text in the game may be corrupted.
+
 The function saves files in two locations:
 * `./weidu_external/workspace/!_TemporaryStringSetEvaluate.tph`
 * `./weidu_external/%MOD_FOLDER%/temp/values/!_TemporaryStringSetEvaluate.tph`
