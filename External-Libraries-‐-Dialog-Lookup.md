@@ -151,7 +151,7 @@ The function saves files in two locations:
 * `./weidu_external/%MOD_FOLDER%/temp/values/!_TemporaryStringSetEvaluate.tph`
 
 
-**Purpose:** Like STRING_SET_EVALUATE, but takes only string values to resolve text and soundfile names.
+**Purpose:** Like [STRING_SET_EVALUATE](https://weidu.org/~thebigg/README-WeiDU.html#STRING_SET_EVALUATE), but takes only string values to resolve text and soundfile names.
 
 **Parameters:**
 
