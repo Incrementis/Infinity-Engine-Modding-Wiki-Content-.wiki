@@ -187,7 +187,7 @@ STR_VAR
 	sound	= ~!_DEMBb~
 END
 ```
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/dialogTLKtest/strSetEvalWithStrOuter/dialogTLKtest.tp2) for a complete code example.
 
 ### Example 2: Patch
 
@@ -219,4 +219,4 @@ STR_VAR
 	sound	= ~!_DEMBb~
 END
 ```
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/dialogTLKtest/strSetEvalWithStrPatch/dialogTLKtest.tp2) for a complete code example.
