@@ -174,7 +174,7 @@ LAF RESOLVE_STR_REF_WITH_STRINGS
 		refValue = strRef
 END
 
-// Prints strref which of text "Becoming Leader!" and soundfile "!_DEMBb.wav"
+// Prints strref which of text "Become Ladder!" and soundfile "!_DEMBb.wav"
 PRINT ~BEFORE(refValue):%refValue%~
 
 
@@ -204,7 +204,7 @@ LPF RESOLVE_STR_REF_WITH_STRINGS
 	RET
 		refValue = strRef
 END
-// Prints strref which of text "Becoming Leader!" and soundfile "!_DEMBb.wav"
+// Prints strref which of text "Become Ladder!" and soundfile "!_DEMBb.wav"
 PATCH_PRINT ~BEFORE(refValue):%refValue%~
 
 // Repairs the text in dalog.tlk
