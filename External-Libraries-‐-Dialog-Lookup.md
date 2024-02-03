@@ -167,7 +167,7 @@ _strRef_ ➡️ The stringref index value used as the position in dialog.tlk
 ### Example 1: Outer
 ```javascript
 // This will add to a specific strref the text "Become Ladder!" 
-// and the sound file "!_DEMBb.wav"
+// and the sound file name "!_DEMBb.wav"
 LAF RESOLVE_STR_REF_WITH_STRINGS
 	STR_VAR
 		text = ~Become Ladder!~
@@ -201,7 +201,7 @@ CREATE ~ITM~ ~Testfile~
 // ----------------------
 COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
 // This will add to a specific strref the text "Become Ladder!" 
-// and the sound file "!_DEMBb.wav"
+// and the sound file name "!_DEMBb.wav"
 LPF RESOLVE_STR_REF_WITH_STRINGS
 	STR_VAR
 		text = ~Become Ladder!~
