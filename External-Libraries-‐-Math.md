@@ -56,7 +56,7 @@ PRINT ~Rounded up: %myResult%~
 ```
 Negative numbers as arguments have also been tested successfully.
 
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/math/DivisionRoundingOuter/setup-Math.tp2) for a complete code example.
 
 ### Example: Patch
 
@@ -101,4 +101,4 @@ PATCH_PRINT ~Rounded up: %myResult%~
 ```
 Negative numbers as arguments have also been tested successfully.
 
-🧭 [Use this link](#) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/math/DivisionRoundingPatch/setup-Math.tp2) for a complete code example.
