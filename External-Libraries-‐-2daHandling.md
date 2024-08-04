@@ -1,0 +1,8 @@
+# 2daHandling
+
+TODO!
+
+## ADD_ITEMTYPE_IN_2DA
+
+NEEDS TESTING!
+
