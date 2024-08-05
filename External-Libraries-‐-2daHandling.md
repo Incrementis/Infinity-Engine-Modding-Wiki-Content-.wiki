@@ -14,7 +14,7 @@ To call this function outside of patching, use the keyword `LAF`. To call it ins
 I've done some testing on the slot types in the inventory and the results are saved in a list. This might help to understand what number is needed for the _inventorySlotType_ parameter. The list can be [found here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Itemslot%20Types/Itemslot%20types.pdf). 
 
 **Purpose:** 
-Adds a calculated new item type into the itemtype.2DA
+Adds a calculated new item type into the _itemtype.2DA_
 
 **Parameters:**
 
