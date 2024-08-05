@@ -91,3 +91,6 @@ BUT_ONLY
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/2daHandling/AddItemTypeIn2daPatch/setup-2daHandling.tp2) for a complete code example.
 
+## Testing
+Testing whether the ITM file has the correct item type can be tested using Near Infinity (see image below as an example).
+![Testresult AddItemTypeIn2da with NI is missing!](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/2daHandling/Testresult%20AddItemTypeIn2da%20with%20NI.png)
