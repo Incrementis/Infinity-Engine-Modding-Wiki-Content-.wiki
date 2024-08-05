@@ -76,10 +76,10 @@ COPY_EXISTING ~Testfile.ITM~ override
 			INT_VAR
 				inventorySlotType 	= ~%MyInventorySlotType%~
 			STR_VAR
-				soundGrab			= EVAL ~%MySoundGrab%~
-				soundDrop			= EVAL ~%MySoundDrop%~
+				soundGrab		= EVAL ~%MySoundGrab%~
+				soundDrop		= EVAL ~%MySoundDrop%~
 			RET
-				myNewType 			= typeNumber
+				myNewType 		= typeNumber
 	END
 
 	PATCH_PRINT ~%myNewType%~
