@@ -1,8 +1,93 @@
 # 2daHandling
 
-TODO!
+📚 The library **2daHandling.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
+
+This library is designed to handle specific 2da type of files. It has the potential to grow as my personal demand for more features increases.
+
+The library has been **tested on Windows 11** and is likely to work on other operating systems, such as Linux and macOS. It may also work on older versions of Windows.
 
 ## ADD_ITEMTYPE_IN_2DA
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
-NEEDS TESTING!
+🔖 **Note:** 
+I've done some testing on the slot types in the inventory and the results are saved in a list. This might help to understand what number is needed for the _inventorySlotType_ parameter. The list can be [found here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Itemslot%20Types/Itemslot%20types.pdf). 
+
+**Purpose:** 
+Adds a calculated new item type into the itemtype.2DA
+
+**Parameters:**
+
+_inventorySlotType_ ➡️ Defines which slot type in inventory an item has.This is an integer value.
+
+_soundGrab_ ➡️ Defines the sound file name when the item is grabed. This has to be a string value with max 8 characters.No file extension is needed(e.g. "mySound" and not "mySound.wav").
+
+_soundDrop_ ➡️ Defines the sound file name when the item is dropped(released). This has to be a string value with max 8 characters. No file extension is needed(e.g. "mySound" and not "mySound.wav").
+
+_typeNumber_ ➡️ Returns a calculated value of the new type. This value is needed to reference the new item type to an item.
+
+
+### Example 1: Outer
+```javascript
+// Testvariables
+OUTER_SET MyInventorySlotType = 35
+OUTER_SPRINT MySoundGrab  ~GAM_40A~
+OUTER_SPRINT MySoundDrop  ~GAM_40B~
+
+// Writes a new item type into the itemtype.2da and returns the reference value.
+LAF ADD_ITEMTYPE_IN_2DA
+		INT_VAR
+			inventorySlotType 	= ~%MyInventorySlotType%~
+		STR_VAR
+			soundGrab		= EVAL ~%MySoundGrab%~
+			soundDrop		= EVAL ~%MySoundDrop%~
+		RET
+			myNewType 		= typeNumber
+END
+
+PRINT ~%myNewType%~
+
+
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ override
+// Writes the new item type into the newly created ITM file.
+WRITE_SHORT 0x001c	~%myNewType%~
+BUT_ONLY
+```
+
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/2daHandling/AddItemTypeIn2daOuter/setup-2daHandling.tp2) for a complete code example.
+
+
+
+### Example 2: Patch
+```javascript
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ override
+
+	// Testvariables
+	SET MyInventorySlotType = 35
+	SPRINT MySoundGrab  ~GAM_40A~
+	SPRINT MySoundDrop  ~GAM_40B~
+
+	// Writes a new item type into the itemtype.2da and returns the reference value.
+	LPF ADD_ITEMTYPE_IN_2DA
+			INT_VAR
+				inventorySlotType 	= ~%MyInventorySlotType%~
+			STR_VAR
+				soundGrab			= EVAL ~%MySoundGrab%~
+				soundDrop			= EVAL ~%MySoundDrop%~
+			RET
+				myNewType 			= typeNumber
+	END
+
+	PATCH_PRINT ~%myNewType%~
+
+	// Writes the new item type into the newly created ITM file.
+	WRITE_SHORT 0x001c	~%myNewType%~
+BUT_ONLY
+```
+
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/2daHandling/AddItemTypeIn2daPatch/setup-2daHandling.tp2) for a complete code example.
 
