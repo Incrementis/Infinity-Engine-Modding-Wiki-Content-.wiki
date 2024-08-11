@@ -12,7 +12,6 @@ To call this function outside of patching, use the keyword `LAF`. To call it ins
 
 🔖 **Note:** 
 I've done some testing on the slot types in the inventory and the results are saved in a list. This might help to understand what number is needed for the _inventorySlotType_ parameter. A list for **BG:EE**, **BG2:EE** and **IWD:EE** can be [found here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Itemslot%20Types/Itemslot%20types.pdf).
-
 **itemtype.2da** only exists for **BG(2)EE, IWDEE** and although it exists for **PSTEE**, the 2da list is unordered, so the method is not recommended for **PSTEE**. 
 
 **Purpose:** 
