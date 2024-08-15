@@ -57,6 +57,9 @@ BUT_ONLY
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/AddItemcategoryInIdsPatch/setup-IsdHandling.tp2) for a complete code example.
 
+## Testing
+Testing whether the itemcat.ids has the correct item type name and number can be tested using Near Infinity (see image below as an example).
+![Image is missing!](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/Testresult%20ADD_ITEMCATEGORY_IN_IDS%20with%20NI.png) 
 
 ## READ_ITEMCATEGORY_ID_FROM_IDS
 Since it's a dimorphic function, it can be used for outer and patching files.
@@ -74,7 +77,7 @@ _typeNumber_ ➡️ Returns reference number of the specific item type.
 
 ### Example 1: Outer
 ```javascript
-OUTER_SPRINT myCategoryName 	~PoTION~ // Case sensitive is ignored
+OUTER_SPRINT myCategoryName ~PoTION~ // Case sensitive is ignored
 
 // Reads from the itemcat.ids and returns the value od that specific category.
 LAF READ_ITEMCATEGORY_ID_FROM_IDS
@@ -88,9 +91,9 @@ PRINT ~myTypeNumber:%myTypeNumber%~
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/ReadItemcategoryIdFromIdsOuter/setup-IsdHandling.tp2) for a complete code example.
 
-### Example 1: Outer
+### Example 2: Outer
 ```javascript
-OUTER_SPRINT myCategoryName 	~PoTION~ // Case sensitive is ignored
+OUTER_SPRINT myCategoryName ~PoTION~ // Case sensitive is ignored
 
 // PATCHING ITEM TESTFILE
 // ----------------------
