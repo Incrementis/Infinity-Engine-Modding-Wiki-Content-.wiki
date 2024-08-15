@@ -56,3 +56,54 @@ COPY_EXISTING ~Testfile.ITM~ override
 BUT_ONLY
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/AddItemcategoryInIdsPatch/setup-IsdHandling.tp2) for a complete code example.
+
+
+## READ_ITEMCATEGORY_ID_FROM_IDS
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+**Purpose:**
+Reads a specific category ID from **itemcat.ids** file.
+
+**Parameters:**
+
+_categoryName_ ➡️ The item type/category name which is searched for.
+
+_typeNumber_ ➡️ Returns reference number of the specific item type.
+               	This value is needed to reference the new item type to an item.
+
+### Example 1: Outer
+```javascript
+OUTER_SPRINT myCategoryName 	~PoTION~ // Case sensitive is ignored
+
+// Reads from the itemcat.ids and returns the value od that specific category.
+LAF READ_ITEMCATEGORY_ID_FROM_IDS
+	STR_VAR
+		categoryName = EVAL ~%myCategoryName%~
+	RET
+		myTypeNumber = typeNumber
+END
+
+PRINT ~myTypeNumber:%myTypeNumber%~
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/ReadItemcategoryIdFromIdsOuter/setup-IsdHandling.tp2) for a complete code example.
+
+### Example 1: Outer
+```javascript
+OUTER_SPRINT myCategoryName 	~PoTION~ // Case sensitive is ignored
+
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ override
+	// Reads from the itemcat.ids and returns the value od that specific category.
+	LPF READ_ITEMCATEGORY_ID_FROM_IDS
+		STR_VAR
+			categoryName	= EVAL ~%myCategoryName%~
+		RET
+			myTypeNumber = typeNumber
+	END
+BUT_ONLY
+
+PRINT ~myTypeNumber:%myTypeNumber%~
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/ReadItemcategoryIdFromIdsPatch/setup-IsdHandling.tp2) for a complete code example.
