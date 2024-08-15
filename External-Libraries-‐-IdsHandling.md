@@ -35,3 +35,24 @@ LAF ~ADD_ITEMCATEGORY_IN_IDS~
 END
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/AddItemcategoryInIdsOuter/setup-IsdHandling.tp2) for a complete code example.
+
+### Example 2: Patch
+```javascript
+// Testvariables
+OUTER_SET myTypeNumber 		= 700
+OUTER_SPRINT myCategoryName 	~NCHAKU~ // E.g. Nunchaku
+
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ override
+	// Adds the value 700 and NCHAKU into itemcat.ids last row.
+	LPF ~ADD_ITEMCATEGORY_IN_IDS~
+		INT_VAR
+			typeNumber 	= ~%myTypeNumber%~
+		STR_VAR
+			categoryName	= EVAL ~%myCategoryName%~
+	END
+	
+BUT_ONLY
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/AddItemcategoryInIdsPatch/setup-IsdHandling.tp2) for a complete code example.
