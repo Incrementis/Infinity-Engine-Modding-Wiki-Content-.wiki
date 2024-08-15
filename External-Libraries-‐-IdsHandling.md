@@ -1,1 +1,37 @@
-# TODO
+# IdsHandling
+
+📚 The library **IdsHandling.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
+
+This library is designed to handle specific Ids type of files. It has the potential to grow as my personal demand for more features increases.
+
+The library has been **tested on Windows 11** and is likely to work on other operating systems, such as Linux and macOS. It may also work on older versions of Windows.
+
+## ADD_ITEMCATEGORY_IN_IDS
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+**Purpose:**
+Adds an item category to the **itemcat.ids** file. 
+This function is useful in conjunction with [ADD_ITEMTYPE_IN_2DA](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-2daHandling#add_itemtype_in_2da).
+
+**Parameters:**
+
+_typeNumber_ ➡️ The unique numerical identifier for the item category, corresponding to the item type number in **itemtype.2da**.
+
+_categoryName_ ➡️ The descriptive name of the item category (e.g., "_POTION_").
+
+### Example 1: Outer
+```javascript
+// Testvariables
+OUTER_SET myTypeNumber 		= 700
+OUTER_SPRINT myCategoryName 	~NCHAKU~ // E.g. Nunchaku
+
+// Adds the value 700 and NCHAKU into itemcat.ids last row.
+LAF ~ADD_ITEMCATEGORY_IN_IDS~
+	INT_VAR
+		typeNumber 	= ~%myTypeNumber%~
+	STR_VAR
+		categoryName	= EVAL ~%myCategoryName%~
+END
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/AddItemcategoryInIdsOuter/setup-IsdHandling.tp2) for a complete code example.
