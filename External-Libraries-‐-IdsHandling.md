@@ -91,7 +91,7 @@ PRINT ~myTypeNumber:%myTypeNumber%~
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/ReadItemcategoryIdFromIdsOuter/setup-IsdHandling.tp2) for a complete code example.
 
-### Example 2: Outer
+### Example 2: Patch
 ```javascript
 OUTER_SPRINT myCategoryName ~PoTION~ // Case sensitive is ignored
 
