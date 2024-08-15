@@ -57,7 +57,7 @@ BUT_ONLY
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/AddItemcategoryInIdsPatch/setup-IsdHandling.tp2) for a complete code example.
 
-## Testing
+### Testing
 Testing whether the itemcat.ids has the correct item type name and number can be tested using Near Infinity (see image below as an example).
 ![Image is missing!](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/Testresult%20ADD_ITEMCATEGORY_IN_IDS%20with%20NI.png) 
 
