@@ -10,6 +10,10 @@ The library has been **tested on Windows 11** and is likely to work on other ope
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
+🔖**NOTE:** _itemcat.ids_ only exists for BG(2)EE, IWDEE and PSTEE.The labels within the _itemcat.ids_ are hidden from players and are for internal game use only. They are specifically employed by the [`HasItemCategory(O:Object*,I:Itemtype*ITEMCAT,I:Equipped*BOOLEAN)`](https://gibberlings3.github.io/iesdp/scripting/triggers/bgeetriggers.htm#0x40E8) function, which is referenced in several SoD scripts. To maintain style uniformity, all existing labels are in uppercase.
+
+
+
 **Purpose:**
 Adds an item category to the **itemcat.ids** file. 
 This function is useful in conjunction with [ADD_ITEMTYPE_IN_2DA](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-2daHandling#add_itemtype_in_2da) as it adds a calculated new item type number into **itemtype.2da**. The generated item type number can then be used as an argument for the _typeNumber_ parameter.
