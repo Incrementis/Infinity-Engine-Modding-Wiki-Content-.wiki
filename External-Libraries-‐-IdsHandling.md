@@ -38,7 +38,7 @@ LAF ~ADD_ITEMCATEGORY_IN_IDS~
 		categoryName	= EVAL ~%myCategoryName%~
 END
 ```
-🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/AddItemcategoryInIdsOuter/setup-IsdHandling.tp2) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/AddItemcategoryInIdsOuter/setup-IdsHandling.tp2) for a complete code example.
 
 ### Example 2: Patch
 ```javascript
@@ -59,7 +59,7 @@ COPY_EXISTING ~Testfile.ITM~ override
 	
 BUT_ONLY
 ```
-🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/AddItemcategoryInIdsPatch/setup-IsdHandling.tp2) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/AddItemcategoryInIdsPatch/setup-IdsHandling.tp2) for a complete code example.
 
 ### Testing
 Testing whether the itemcat.ids has the correct item type name and number can be tested using Near Infinity (see image below as an example).
@@ -93,7 +93,7 @@ END
 
 PRINT ~myTypeNumber:%myTypeNumber%~
 ```
-🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/ReadItemcategoryIdFromIdsOuter/setup-IsdHandling.tp2) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/ReadItemcategoryIdFromIdsOuter/setup-IdsHandling.tp2) for a complete code example.
 
 ### Example 2: Patch
 ```javascript
@@ -113,4 +113,4 @@ BUT_ONLY
 
 PRINT ~myTypeNumber:%myTypeNumber%~
 ```
-🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/ReadItemcategoryIdFromIdsPatch/setup-IsdHandling.tp2) for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/IdsHandling/ReadItemcategoryIdFromIdsPatch/setup-IdsHandling.tp2) for a complete code example.
