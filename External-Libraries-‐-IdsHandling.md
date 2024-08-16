@@ -10,7 +10,7 @@ The library has been **tested on Windows 11** and is likely to work on other ope
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
-🔖**NOTE:** _itemcat.ids_ only exists for BG(2)EE, IWDEE and PSTEE.The labels within the _itemcat.ids_ are hidden from players and are for internal game use only. They are specifically employed by the [`HasItemCategory(O:Object*,I:Itemtype*ITEMCAT,I:Equipped*BOOLEAN)`](https://gibberlings3.github.io/iesdp/scripting/triggers/bgeetriggers.htm#0x40E8) function, which is referenced in several SoD scripts. To maintain style uniformity, all existing labels are in uppercase.
+🔖**NOTE:** _itemcat.ids_ only exists for BG(2)EE, IWDEE and PSTEE.The labels within the _itemcat.ids_ are hidden from players and are for internal game use only. They are specifically employed by the [`HasItemCategory(O:Object*,I:Itemtype*ITEMCAT,I:Equipped*BOOLEAN)`](https://gibberlings3.github.io/iesdp/scripting/triggers/bgeetriggers.htm#0x40E8) function, which is referenced in several SoD scripts. To maintain style uniformity, all existing labels are in uppercase. It also makes sense to use a modder-dev prefix to define a name so it can be easily identified.
 
 
 
