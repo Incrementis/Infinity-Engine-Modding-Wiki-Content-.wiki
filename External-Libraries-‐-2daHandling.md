@@ -96,3 +96,57 @@ BUT_ONLY
 ### Testing
 Testing whether the ITM file has the correct item type can be tested using Near Infinity (see image below as an example).
 ![Testresult AddItemTypeIn2da with NI is missing!](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/2daHandling/Testresult%20AddItemTypeIn2da%20with%20NI.png)
+
+## CREATE_READINGSEQUENCE_2DA
+This is [Action-Function](https://weidu.org/~thebigg/README-WeiDU.html#DEFINE_ACTION_FUNCTION), this means that it can only be used outside of patching. To call this function outside of patching, use the keyword `LAF`.
+
+**Purpose:**
+
+Creates a Reading Sequence 2DA file. It is basically a simplified "chapter 2da" file with stricter limitations. Refer to [this forum thread](https://www.gibberlings3.net/forums/topic/38904-what-do-the-elements-of-chapterxxx2da-mean/) for a deeper "chapter 2da" explanation.
+
+The abstract 2da format which the function creates is as follows:
+```
+2DA File Format:
+2DA     V1.0
+NONE
+       	 0       1       2       3	....
+SWITCH  DEFAULT DEFAULT DEFAULT DEFAULT ....
+DEFAULT <strref><strref><strref><strref>....
+```
+
+´Parameters:
+
+_2daLocation_ ➡️ Path to create the 2da file. Default is the game's override folder.	
+
+_2daFilename_ ➡️ Name of the 2da file. This has to be a string value with max 8 characters. No file extension is needed(e.g. "myRESQ00" and not "myRESQ00.2da").
+
+_bgImage_ ➡️ Name of the background image. This has to be a string value with max 8 characters. No file extension is needed(e.g. "myBgImg" and not "myBgImg.MOS").
+
+_strrefArray_ ➡️  Array containing all string references (strrefs) in the correct order for the "DEFAULT" row.
+
+### Example 1: Outer
+```javascript
+// Argument for the parameter
+OUTER_SPRINT backgroundImage  ~NONE~
+
+// Defines a regular array of string references
+ACTION_DEFINE_ARRAY strrefsRegular 
+BEGIN
+  10
+  100
+  1000
+  10000
+END
+
+// Creates a reading sequence 2DA file using the regular array of string references
+LAF CREATE_READINGSEQUENCE_2DA 
+	STR_VAR
+		2daFilename	= "Regul2DA"
+		bgImage 	= EVAL "%backgroundImage%"
+		strrefArray 	= "strrefsRegular"
+END
+
+```
+An [associative array](https://weidu.org/~thebigg/README-WeiDU.html#DEFINE_ASSOCIATIVE_ARRAY) can also be used as an array, but for this the keys must be numbered from 0 to x, where x is a non-negative number (see the following link below for an example).
+
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/2daHandling/CreateReadingsequence2daOuter/setup-2daHandling.tp2) for a complete code example.
