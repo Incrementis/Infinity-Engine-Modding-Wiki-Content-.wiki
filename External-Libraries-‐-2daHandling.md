@@ -147,6 +147,17 @@ LAF CREATE_READINGSEQUENCE_2DA
 END
 
 ```
+
+Content of "**Regul2DA.da**" after creation is:
+
+```
+2DA     V1.0
+NONE
+        0       1       2       3
+SWITCH  DEFAULT DEFAULT DEFAULT DEFAULT
+DEFAULT 10      100     1000    10000
+```
+
 An [associative array](https://weidu.org/~thebigg/README-WeiDU.html#DEFINE_ASSOCIATIVE_ARRAY) can also be used as an array, but for this the keys must be numbered from 0 to x, where x is a non-negative number (see the following link below for an example).
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/2daHandling/CreateReadingsequence2daOuter/setup-2daHandling.tp2) for a complete code example.
