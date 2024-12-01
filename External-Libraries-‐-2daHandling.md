@@ -114,7 +114,7 @@ SWITCH  DEFAULT DEFAULT DEFAULT DEFAULT ....
 DEFAULT <strref><strref><strref><strref>....
 ```
 
-´Parameters:
+**Parameters:**
 
 _2daLocation_ ➡️ Path to create the 2da file. Default is the game's override folder.	
 
@@ -161,3 +161,26 @@ DEFAULT 10      100     1000    10000
 An [associative array](https://weidu.org/~thebigg/README-WeiDU.html#DEFINE_ASSOCIATIVE_ARRAY) can also be used as an array, but for this the keys must be numbered from 0 to x, where x is a non-negative number (see the following link below for an example).
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/2daHandling/CreateReadingsequence2daOuter/setup-2daHandling.tp2) for a complete code example.
+
+### Don't use `./`
+
+⚠️ It is recommended not to use ./ within "**2daLocation**" like `~2daLocation~ = ~./override~`. Under certain circumstances, this can also lead to the file being written to the backup folder and an error during uninstallation. The same issue can be found [here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-File-Handling#dont-use-).
+
+**Error output example:**
+```
+Using .\lang\en_us\dialog.tlk
+
+Install Component [Testing 2daHandling lib]?
+[R]e-Install, [N]o Change or [U]ninstall or [Q]uit? u
+
+Removing [Testing 2daHandling lib] (component #0)
+Will uninstall   4 files for [2DAHANDLING/SETUP-2DAHANDLING.TP2] component 0.
+ERROR: error copying [weidu_external\2daHandling\backup\/0/Regul2DA.2da]
+ERROR: error copying [weidu_external\2daHandling\backup\/0/Dict2DA.2da]
+Uninstalled      4 files for [2DAHANDLING/SETUP-2DAHANDLING.TP2] component 0.
+
+
+SUCCESSFULLY REMOVED [Testing 2daHandling lib] (component #0)
+
+Press ENTER to exit.
+```
