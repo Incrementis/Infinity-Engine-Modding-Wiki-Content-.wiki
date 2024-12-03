@@ -106,7 +106,6 @@ Creates a Reading Sequence 2DA file. It is basically a simplified "chapter 2da" 
 
 The abstract 2da format which the function creates is as follows:
 ```
-2DA File Format:
 2DA     V1.0
 <background image>
        	 0       1       2       3	....
