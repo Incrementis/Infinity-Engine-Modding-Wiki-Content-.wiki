@@ -90,3 +90,63 @@ It is possible to use an `OUTER_SET` value to create a file:
 OUTER_SET ~!_filename~ = 2
 LAM CREATE_FILE
 ```
+
+## CHANGE_EXTENSION
+Since it's a dimorphic function, it can be used for outer and patching files. To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+**Purpose:**
+
+Changes the extension of files with a specific extension (e.g., Audio.ogg to Audio.wav).
+The original files are backed up by WeiDU to be restored upon uninstallation.
+
+**Parameters:**
+
+_printBash_ 	➡️ If set to 1, prints debugging information about the current file being processed(optional).
+
+_destructive_	➡️ If set to 1, deletes the original files with the old extension after renaming(optional).
+
+_sourceDir_	➡️ The directory containing the files to be renamed.
+
+_oldExtension_    ➡️ The original file extension to be replaced.
+
+_newExtension_	➡️ The new file extension to be applied.
+
+### Example: Outer
+```javascript
+// This will print bash variables (see printBash) and
+// deletes the files with the extension ogg while 
+// the new files with WAV extensions are retained.
+LAF CHANGE_EXTENSION
+	INT_VAR
+		printBash 	= 1
+		destructive 	= 1
+	STR_VAR
+		sourceDir 	= EVAL ~%MOD_FOLDER%/ogg~
+		oldExtension	= ~ogg~
+		newExtension	= ~wav~
+END
+```
+
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/changeExtensionOuter/fileHandling.tp2) for a complete code example.
+
+### Example: Patch
+```javascript
+// CREATING ITEM FILE(for testing patch version)
+// ----------------------------------------------
+CREATE ~ITM~ ~Testfile~
+COPY_EXISTING ~Testfile.ITM~ override
+
+// This will print bash variables (see printBash) and
+// deletes the files with the extension ogg while 
+// the new files with WAV extensions are retained.
+LPF CHANGE_EXTENSION
+	INT_VAR
+		printBash 	= 1
+		destructive 	= 1
+	STR_VAR
+		sourceDir 	= EVAL ~%MOD_FOLDER%/ogg~
+		oldExtension	= ~ogg~
+		newExtension	= ~wav~
+END
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/changeExtensionPatch/fileHandling.tp2) for a complete code example.
