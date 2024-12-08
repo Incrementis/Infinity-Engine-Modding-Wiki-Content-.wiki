@@ -103,6 +103,26 @@ This is [Action-Function](https://weidu.org/~thebigg/README-WeiDU.html#DEFINE_AC
 The fuction saves file in one location:
 * `./weidu_external/workspace/!_temporaryFile.2da`
 
+👀 **NOTE:**
+After uninstalling, WeiDU gives an error for each read sequence 2da file created. Here is an example of error output:
+```
+Install Component [Testing 2daHandling lib]?
+[R]e-Install, [N]o Change or [U]ninstall or [Q]uit? u
+
+Removing [Testing 2daHandling lib] (component #0)
+Will uninstall   4 files for [2DAHANDLING/SETUP-2DAHANDLING.TP2] component 0.
+ERROR: error copying [weidu_external\2daHandling\backup\/0/Regul2DA.2da]
+ERROR: error copying [weidu_external\2daHandling\backup\/0/Dict2DA.2da]
+Uninstalled      4 files for [2DAHANDLING/SETUP-2DAHANDLING.TP2] component 0.
+
+
+SUCCESSFULLY REMOVED [Testing 2daHandling lib] (component #0)
+
+Press ENTER to exit.
+```
+Despite the errors, the uninstallation is successful and the files are deleted from the backup folder as expected.
+
+
 **Purpose:**
 
 Creates a Reading Sequence 2DA file. It is basically a simplified "chapter 2da" file with stricter limitations. Refer to [this forum thread](https://www.gibberlings3.net/forums/topic/38904-what-do-the-elements-of-chapterxxx2da-mean/) for a deeper "chapter 2da" explanation.
