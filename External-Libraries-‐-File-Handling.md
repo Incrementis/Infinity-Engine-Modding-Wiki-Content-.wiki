@@ -127,6 +127,18 @@ LAF CHANGE_EXTENSION
 END
 ```
 
+```javascript
+// This will not print bash variables and doesn't
+// delete the files with the extension ogg.
+// The new files with WAV extensions will be added in the same folder as the ogg files.
+LAF CHANGE_EXTENSION
+	STR_VAR
+		sourceDir 	= EVAL ~%MOD_FOLDER%/ogg~
+		oldExtension	= ~ogg~
+		newExtension	= ~wav~
+END
+```
+
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/changeExtensionOuter/fileHandling.tp2) for a complete code example.
 
 ### Example: Patch
@@ -149,4 +161,21 @@ LPF CHANGE_EXTENSION
 		newExtension	= ~wav~
 END
 ```
+```javascript
+// CREATING ITEM FILE(for testing patch version)
+// ----------------------------------------------
+CREATE ~ITM~ ~Testfile~
+COPY_EXISTING ~Testfile.ITM~ override
+
+// This will not print bash variables and doesn't
+// delete the files with the extension ogg.
+// The new files with WAV extensions will be added in the same folder as the ogg files.
+LPF CHANGE_EXTENSION
+	STR_VAR
+		sourceDir 	= EVAL ~%MOD_FOLDER%/ogg~
+		oldExtension	= ~ogg~
+		newExtension	= ~wav~
+END
+```
+
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/changeExtensionPatch/fileHandling.tp2) for a complete code example.
