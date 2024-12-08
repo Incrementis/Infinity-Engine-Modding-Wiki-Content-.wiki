@@ -112,6 +112,7 @@ _oldExtension_    ➡️ The original file extension to be replaced.
 _newExtension_	➡️ The new file extension to be applied.
 
 ### Example: Outer
+#### Example 1
 ```javascript
 // This will print bash variables (see printBash) and
 // deletes the files with the extension ogg while 
@@ -127,6 +128,7 @@ LAF CHANGE_EXTENSION
 END
 ```
 
+#### Example 2
 ```javascript
 // This will not print bash variables and doesn't
 // delete the files with the extension ogg.
@@ -142,6 +144,7 @@ END
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/changeExtensionOuter/fileHandling.tp2) for a complete code example.
 
 ### Example: Patch
+#### Example 1
 ```javascript
 // CREATING ITEM FILE(for testing patch version)
 // ----------------------------------------------
@@ -161,6 +164,8 @@ LPF CHANGE_EXTENSION
 		newExtension	= ~wav~
 END
 ```
+
+#### Example 2
 ```javascript
 // CREATING ITEM FILE(for testing patch version)
 // ----------------------------------------------
