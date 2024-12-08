@@ -100,6 +100,9 @@ Testing whether the ITM file has the correct item type can be tested using Near 
 ## CREATE_READINGSEQUENCE_2DA
 This is [Action-Function](https://weidu.org/~thebigg/README-WeiDU.html#DEFINE_ACTION_FUNCTION), this means that it can only be used outside of patching. To call this function outside of patching, use the keyword `LAF`.
 
+The macro saves file in one location:
+* `./weidu_external/workspace/!_temporaryFile.2da`
+
 **Purpose:**
 
 Creates a Reading Sequence 2DA file. It is basically a simplified "chapter 2da" file with stricter limitations. Refer to [this forum thread](https://www.gibberlings3.net/forums/topic/38904-what-do-the-elements-of-chapterxxx2da-mean/) for a deeper "chapter 2da" explanation.
