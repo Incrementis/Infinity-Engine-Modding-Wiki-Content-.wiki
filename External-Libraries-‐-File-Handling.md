@@ -127,6 +127,7 @@ LAF CHANGE_EXTENSION
 		newExtension	= ~wav~
 END
 ```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/changeExtensionOuter/fileHandling.tp2) for a complete code example.
 
 #### Example 2
 ```javascript
@@ -140,7 +141,6 @@ LAF CHANGE_EXTENSION
 		newExtension	= ~wav~
 END
 ```
-
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/changeExtensionOuter/fileHandling.tp2) for a complete code example.
 
 ### Example: Patch
@@ -164,6 +164,7 @@ LPF CHANGE_EXTENSION
 		newExtension	= ~wav~
 END
 ```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/changeExtensionPatch/fileHandling.tp2) for a complete code example.
 
 #### Example 2
 ```javascript
@@ -182,5 +183,4 @@ LPF CHANGE_EXTENSION
 		newExtension	= ~wav~
 END
 ```
-
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/changeExtensionPatch/fileHandling.tp2) for a complete code example.
