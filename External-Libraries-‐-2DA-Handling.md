@@ -211,12 +211,16 @@ Press ENTER to exit.
 Since it's a dimorphic function, it can be used for outer and patching files. To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
 **Purpose:**
+
 Adds a conversable item(such as Lilarcor) into the itemtype.2DA.
 
 **Parameters:**
+
 _strref_ 	➡️  	This is a string reference from dialog.tlk that 
 			references to the text for the button in the item's description windows.
+
 _itemName_ 	➡️ 	This is the filename of the item with which a conversation is possible (Tag is set to Conversable).
+
 _dialogFile_ 	➡️ 	(Optional) The filename of the dialogue file for the item. If not provided, 
                	        the "itemName" will be used as the dialogue filename.
 
