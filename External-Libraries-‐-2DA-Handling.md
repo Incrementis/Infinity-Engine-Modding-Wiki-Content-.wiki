@@ -206,3 +206,67 @@ SUCCESSFULLY REMOVED [Testing 2daHandling lib] (component #0)
 
 Press ENTER to exit.
 ```
+
+## ADD_CONVERSABLE_ITEM_IN_2DA
+Since it's a dimorphic function, it can be used for outer and patching files. To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+**Purpose:**
+Adds a conversable item(such as Lilarcor) into the itemtype.2DA.
+
+**Parameters:**
+_strref_ 	➡️  	This is a string reference from dialog.tlk that 
+			references to the text for the button in the item's description windows.
+_itemName_ 	➡️ 	This is the filename of the item with which a conversation is possible (Tag is set to Conversable).
+_dialogFile_ 	➡️ 	(Optional) The filename of the dialogue file for the item. If not provided, 
+               	        the "itemName" will be used as the dialogue filename.
+
+### Example 1: Outer
+```javascript
+// ---TEST 1
+// This adds itemA as item name and dialog file.
+LAF ADD_CONVERSABLE_ITEM_IN_2DA
+	INT_VAR
+		strref 		= 25931
+	STR_VAR
+		itemName 	= "itemA"
+END
+
+
+// ---TEST 2
+// This will allow to define an individual dialog file.
+LAF ADD_CONVERSABLE_ITEM_IN_2DA
+	INT_VAR
+		strref 		= 25931
+	STR_VAR
+		itemName 	= "itemB"
+		dialogFile	= "myDialog"
+END
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/2daHandling/AddConversableItemIn2daOuter/setup-2daHandling.tp2) for a complete code example.
+
+### Example 1: Patch
+```javascript
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ override
+// ---TEST 1
+// This adds itemA as item name and dialog file.
+LPF ADD_CONVERSABLE_ITEM_IN_2DA
+	INT_VAR
+		strref 		= 25931
+	STR_VAR
+		itemName 	= "itemA"
+END
+
+
+// ---TEST 2
+// This will allow to define an individual dialog file.
+LPF ADD_CONVERSABLE_ITEM_IN_2DA
+	INT_VAR
+		strref 		= 25931
+	STR_VAR
+		itemName 	= "itemB"
+		dialogFile	= "myDialog"
+END
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/2daHandling/AddConversableItemIn2daPatch/setup-2daHandling.tp2) for a complete code example.
