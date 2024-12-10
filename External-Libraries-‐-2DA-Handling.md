@@ -212,7 +212,7 @@ Since it's a dimorphic function, it can be used for outer and patching files. To
 
 **Purpose:**
 
-Adds a conversable item(such as Lilarcor) into the itemtype.2DA.
+Adds a conversable item(such as Lilarcor) into the ITEMDIAL.2DA.
 
 **Parameters:**
 
