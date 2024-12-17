@@ -76,8 +76,8 @@ FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
 	// Gets specific file
 	TEXT_SPRINT file $files(~%index%~)
 
-	// Calls warning 
-	LPF WARN_EVALUATE_FILE_EXISTANCE 
+	// Calls error
+	LPF ERR_EVALUATE_FILE_EXISTANCE 
 		STR_VAR 
 			file 	= EVAL ~%file%~
 			message = EVAL ~%error%~
