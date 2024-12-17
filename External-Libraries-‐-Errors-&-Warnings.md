@@ -40,7 +40,7 @@ OUTER_FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
 	// Gets specific file
 	OUTER_TEXT_SPRINT file $files(~%index%~)
 
-	// Calls warning 
+	// Calls error
 	LAF ERR_EVALUATE_FILE_EXISTANCE 
 		STR_VAR 
 			file 	= EVAL ~%file%~
