@@ -49,7 +49,7 @@ OUTER_FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
 END
 ```
 
-"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @1073741823` which can be used to raise an error in different languages.
 
 
 ### Example 2: Patch
@@ -85,7 +85,7 @@ FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
 END
 ```
 
-"**SPRINT**" allows the use of _@integer_ values, e.g. `SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**SPRINT**" allows the use of _@integer_ values, e.g. `SPRINT error @1073741823` which can be used to raise an error in different languages.
 
 
 ## ERR_EVALUATE_GAME_EXISTANCE
@@ -145,7 +145,7 @@ OUTER_FOR (index = 0; VARIABLE_IS_SET $games_incompatible(~%index%~); ++index) B
 		END
 END
 ```
-"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @1073741823` which can be used to raise an error in different languages.
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-games_incompatible.tp2) for a complete code example.
 
@@ -200,7 +200,7 @@ END
 
 ```
 
-"**SPRINT**" allows the use of _@integer_ values, e.g. `SPRINT error @2147483647` which can be used to raise an error in different languages.
+"**SPRINT**" allows the use of _@integer_ values, e.g. `SPRINT error @1073741823` which can be used to raise an error in different languages.
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-games_incompatible.tp2) for a complete code example.
 
@@ -245,7 +245,7 @@ OUTER_FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
 END
 ```
 
-"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483644` which can be used to raise an warning in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT warning @1073741822` which can be used to raise an warning in different languages.
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-files_existance.tp2) for a complete code example.
 
@@ -279,7 +279,7 @@ FOR (index = 0; VARIABLE_IS_SET $files(~%index%~); ++index) BEGIN
 END
 ```
 
-"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483644` which can be used to raise an warning in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT warning @1073741822` which can be used to raise an warning in different languages.
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-files_existance.tp2) for a complete code example.
 
@@ -333,7 +333,7 @@ OUTER_FOR (index = 0; VARIABLE_IS_SET $games_insecure_compatibility(~%index%~); 
 END
 ```
 
-"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483646` which can be used to raise an warning in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT warning @1073741822` which can be used to raise an warning in different languages.
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-games_insecure_compatibility.tp2) for a complete code example.
 
@@ -384,7 +384,7 @@ FOR (index = 0; VARIABLE_IS_SET $games_insecure_compatibility(~%index%~); ++inde
 END
 ```
 
-"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT error @2147483646` which can be used to raise an warning in different languages.
+"**OUTER_SPRINT**" allows the use of _@integer_ values, e.g. `OUTER_SPRINT warning @1073741822` which can be used to raise an warning in different languages.
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-games_insecure_compatibility.tp2) for a complete code example.
 
