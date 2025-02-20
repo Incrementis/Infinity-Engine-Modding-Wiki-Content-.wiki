@@ -58,13 +58,24 @@ PATCH_PRINT ~Single Identifier: %myIdentifier%~
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/gameInfo/getGameIdentifierPatch/setup-gameInfo.tp2) for a complete code example.
 
 ### Single identifiers
-|Identifier|Full Name                 |
-|----------|--------------------------|
-|bg1       | Baldur's Gate 1          |
-|totsc     | Tales of the Sword Coast |
-|soa       | Shadows of Amn           |
-|tob       | Throne of Bhaal          |
-|iwd       | Icewind Dale 1           |
-|how       | Heart of Winter          |
-|totlm     | Trials of the Lure Master|
-|
+|Identifier|Full Name                           |
+|----------|------------------------------------|
+|bg1       | Baldur's Gate 1                    |
+|totsc     | Tales of the Sword Coast           |
+|soa       | Shadows of Amn                     |
+|tob       | Throne of Bhaal                    |
+|iwd       | Icewind Dale 1                     |
+|how       | Heart of Winter                    |
+|totlm     | Trials of the Lure Master          |
+|iwd2      | Icewind Dale 2                     |
+|pst       | Planescape Torment                 |
+|bgee      | Baldur's Gate Enhanced Edition     |
+|bg2ee     | Baldur's Gate 2 Enhanced Edition   |
+|iwdee     | Icewind Dale Enhanced Edition      |
+|pstee     | Planescape Torment Enhanced Edition|
+|tutu      |????|
+|tutu_totsc|????|
+|bgt       | Baldur's Gate Trilogy              |
+|eet       | Enhanced Edition Trilogy           |
+|ca        |????|
+|iwd-in-bg2|????|
