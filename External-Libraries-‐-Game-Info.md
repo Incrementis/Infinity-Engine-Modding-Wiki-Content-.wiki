@@ -56,3 +56,5 @@ PATCH_PRINT ~Single Identifier: %myIdentifier%~
 ```
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/gameInfo/getGameIdentifierPatch/setup-gameInfo.tp2) for a complete code example.
+
+### Single identifiers
