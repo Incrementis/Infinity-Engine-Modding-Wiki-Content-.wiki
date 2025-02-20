@@ -6,9 +6,34 @@ This library is designed to process specific game information that is not direct
 
 The library has been **tested on Windows 11** and is likely to work on other operating systems, such as Linux and macOS. It may also work on older versions of Windows.
 
-It is important to note that the test results [found here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/gameInfo/getGameIdentifierTestResults.txt) do not contain all possible tests. 
-
 ## GET_GAME_IDENTIFIER
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
+It is important to note that the test results [found here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/gameInfo/getGameIdentifierTestResults.txt) do not contain all possible tests. 
+
+**Purpose:** Retrieves the game identifier or a group identifier as a string.
+
+**Parameters:**
+
+_asGroup_ ➡️ Integer value (default: 0).<br>
+              0: Returns a single game identifier.<br>
+              1: Returns a grouped game identifier (e.g., "iwd" for iwd, how, and totlm).<br>
+              See the code for specific group combinations.  These combinations are based on<br>
+              game checks found in: https://github.com/Gibberlings3/modding-resources/blob/master/code/cam/game_checks.tpa
+
+_identifier_ ➡️  Returns the found identifier as a string.
+
+
+### Example 1: Outer
+```javascript
+```
+
+🧭 [Use this link]() for a complete code example.
+
+
+### Example 2: Patch
+```javascript
+```
+
+🧭 [Use this link]() for a complete code example.
