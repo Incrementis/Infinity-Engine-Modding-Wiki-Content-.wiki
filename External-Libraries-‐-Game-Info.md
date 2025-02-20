@@ -58,3 +58,13 @@ PATCH_PRINT ~Single Identifier: %myIdentifier%~
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/gameInfo/getGameIdentifierPatch/setup-gameInfo.tp2) for a complete code example.
 
 ### Single identifiers
+|Identifier|Full Name                 |
+|----------|--------------------------|
+|bg1       | Baldur's Gate 1          |
+|totsc     | Tales of the Sword Coast |
+|soa       | Shadows of Amn           |
+|tob       | Throne of Bhaal          |
+|iwd       | Icewind Dale 1           |
+|how       | Heart of Winter          |
+|totlm     | Trials of the Lure Master|
+|
