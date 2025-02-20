@@ -79,3 +79,12 @@ PATCH_PRINT ~Single Identifier: %myIdentifier%~
 |eet       | Enhanced Edition Trilogy           |
 |ca        |????|
 |iwd-in-bg2|????|
+
+### Group identifiers
+|Group-Identifier|One or all identifiers for group identifier|
+|----------------|-------------------------------------------|
+|iwd             | iwd, how, totlm                           |
+|bg1             | bg1, totsc                                |
+|bg2             | soa, tob                                  |
+|tutu_gen        | tutu, tutu_totsc                          |
+|EE              | bgee, bg2ee, iwdee, eet, pstee            |
