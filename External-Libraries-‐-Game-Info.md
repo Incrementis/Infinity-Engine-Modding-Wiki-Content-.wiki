@@ -1,4 +1,4 @@
-# GameInfo
+# Game Info
 
 📚 The library **GameInfo.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
 
