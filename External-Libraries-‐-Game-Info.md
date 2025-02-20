@@ -70,6 +70,7 @@ PATCH_PRINT ~Single Identifier: %myIdentifier%~
 |iwd2      | Icewind Dale 2                            |
 |pst       | Planescape Torment                        |
 |bgee      | Baldur's Gate Enhanced Edition            |
+|sod       | Siege of Dragonspear                      |
 |bg2ee     | Baldur's Gate 2 Enhanced Edition          |
 |iwdee     | Icewind Dale Enhanced Edition             |
 |pstee     | Planescape Torment Enhanced Edition       |
