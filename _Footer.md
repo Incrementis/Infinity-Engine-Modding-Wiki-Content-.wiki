@@ -4,3 +4,5 @@ Special Thanks:
 * lynx, kjeron and jmerry on ["the Gibberlings3"](https://www.gibberlings3.net/forums/) forums for providing valuable information: [difficulty understanding some slots in slotids](https://www.gibberlings3.net/forums/topic/38557-difficulty-understanding-some-slots-in-slotids/) and [toss your semi useful weidu macros here](https://www.gibberlings3.net/forums/topic/28835-toss-your-semi-useful-weidu-macros-here/?do=findComment&comment=340825)
 
 * Bubb on ["the Gibberlings3"](https://www.gibberlings3.net/forums/) forums for providing valuable information regarding the [elments and their meaning for chapterxxx2da](https://www.gibberlings3.net/forums/topic/38904-what-do-the-elements-of-chapterxxx2da-mean/#findComment-344129).
+
+* CamDawg on [game checks found in repo Gibberlings3/modding-resources](https://github.com/Gibberlings3/modding-resources/blob/master/code/cam/game_checks.tpa)
