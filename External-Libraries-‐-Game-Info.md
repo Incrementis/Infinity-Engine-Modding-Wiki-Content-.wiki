@@ -27,13 +27,32 @@ _identifier_ ➡️  Returns the found identifier as a string.
 
 ### Example 1: Outer
 ```javascript
+LAF GET_GAME_IDENTIFIER
+	INT_VAR
+		asGroup = 1
+	RET
+		myIdentifier = identifier
+END
+
+PRINT ~Group identifier: %myIdentifier%~
 ```
 
-🧭 [Use this link]() for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/gameInfo/getGameIdentifierOuter/setup-gameInfo.tp2) for a complete code example.
 
 
 ### Example 2: Patch
 ```javascript
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ override
+
+// Default value of asGroup is 0
+LPF GET_GAME_IDENTIFIER
+	RET
+		myIdentifier = identifier
+END
+
+PATCH_PRINT ~Single Identifier: %myIdentifier%~
 ```
 
-🧭 [Use this link]() for a complete code example.
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/gameInfo/getGameIdentifierPatch/setup-gameInfo.tp2) for a complete code example.
