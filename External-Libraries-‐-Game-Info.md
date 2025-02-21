@@ -88,4 +88,4 @@ PATCH_PRINT ~Single Identifier: %myIdentifier%~
 |bg1             | bg1, totsc                                |
 |bg2             | soa, tob                                  |
 |tutu_gen        | tutu, tutu_totsc                          |
-|EE              | bgee, bg2ee, iwdee, eet, pstee            |
+|ee              | bgee, bg2ee, iwdee, eet, pstee            |
