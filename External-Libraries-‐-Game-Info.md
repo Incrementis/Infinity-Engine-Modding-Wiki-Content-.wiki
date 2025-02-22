@@ -1,6 +1,6 @@
 # Game Info
 
-📚 The library **GameInfo.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
+📚 The library **gameInfo.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
 
 This library is designed to process specific game information that is not directly offered by [WeiDU](https://weidu.org/~thebigg/README-WeiDU.html) itself. It has the potential to grow as my personal demand for more features increases.
 
