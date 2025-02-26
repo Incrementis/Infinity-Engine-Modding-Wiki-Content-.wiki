@@ -16,7 +16,7 @@ To call this function outside of patching, use the keyword `LAF`. To call it ins
 
 **Purpose:**
 Adds an item category to the **itemcat.ids** file. 
-This function is useful in conjunction with [ADD_ITEMTYPE_IN_2DA](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-2daHandling#add_itemtype_in_2da) as it adds a calculated new item type number into **itemtype.2da**. The generated item type number can then be used as an argument for the _typeNumber_ parameter.
+This function is useful in conjunction with [ADD_ITEMTYPE_IN_2DA](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-2DA-Handling#add_itemtype_in_2da) as it adds a calculated new item type number into **itemtype.2da**. The generated item type number can then be used as an argument for the _typeNumber_ parameter.
 
 **Parameters:**
 
