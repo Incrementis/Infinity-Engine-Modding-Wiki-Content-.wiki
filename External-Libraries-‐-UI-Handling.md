@@ -10,7 +10,7 @@ This library is designed to handle specific Ids type of files. It has the potent
 The library has been **tested on Windows 11** and is likely to work on other operating systems, such as Linux and macOS. It may also work on older versions of Windows.
 
 
-## ADD_ITEMCATEGORY_IN_IDS
+## IWDEE_SEQUENCE_TEXTPOS_AND_TITLE
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
