@@ -52,4 +52,8 @@ Disabling improves slightly performance but increases the risk of duplicates (ti
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitlePatch/setup-uiManipulation.tp2) for a complete code example.
 
-### 
+### M_!_init.lua
+
+### M_!_sqfn.lua
+
+## Rudimentary Benchmark
