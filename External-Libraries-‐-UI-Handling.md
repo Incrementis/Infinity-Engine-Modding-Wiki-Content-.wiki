@@ -24,7 +24,7 @@ The function creates the following files:
 Customizes `TextScreen(S:TextList*)` sequences in **IWDEE** by setting titles and textarea positions.
 Specifically targets IWDEE's **UI.MENU**, adding **SHA-256 markers** for unique identification.
 Overwrites the `name 'CHAPTER'` menu, potentially conflicting with other mods.
-Also addresses the issue where `TextScreen(S:TextList*)` sequences inherit the last sequence's title.
+Also addresses the issue where `TextScreen(S:TextList*)` [sequences inherit the last sequence's title](https://github.com/Incrementis/Tutorils-Historical-Encyclopedias-/issues/18#issuecomment-2632447772).
 
 **Parameters:**
 
