@@ -30,6 +30,6 @@ Example: `~Fighter 44 700 218 156 161~`.
 Refer to [ACTION_DEFINE_ARRAY in WeiDU](https://weidu.org/~thebigg/README-WeiDU.html#ACTION_DEFINE_ARRAY) for array details.
 
 _deactivateChecks_ ➡️ The default is 0 for not disabled and 1 for disabled. 
-Disabling improves performance but increases the risk of duplicates (title and strref).
+Disabling improves slightly performance but increases the risk of duplicates (title and strref).
 
 
