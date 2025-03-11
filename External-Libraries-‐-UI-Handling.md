@@ -14,6 +14,12 @@ The library has been **tested on Windows 11** and is likely to work on other ope
 Since it's a dimorphic function, it can be used for outer and patching files.
 To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
 
+The function creates the following files:
+* `./weidu_external/workspace/data/temp/M_!_sqfn_!_7d6ded.dat` - This file will be deleted during installation
+* `./weidu_external/workspace/M_!_init.lua` - This file is copied to the override folder
+* `./weidu_external/workspace/M_!_sqfn.lua` - This file is copied to the override folder
+* `./weidu_external/workspace/data/!_uiMenu_!_700d99.dat` - This file will be deleted during installation
+
 **Purpose:**
 Customizes `TextScreen(S:TextList*)` sequences in **IWDEE** by setting titles and textarea positions.
 Specifically targets IWDEE's **UI.MENU**, adding **SHA-256 markers** for unique identification.
@@ -43,3 +49,5 @@ Disabling improves slightly performance but increases the risk of duplicates (ti
 
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitlePatch/setup-uiManipulation.tp2) for a complete code example.
+
+### 
