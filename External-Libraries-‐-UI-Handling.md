@@ -16,3 +16,16 @@ Customizes `TextScreen(S:TextList*)` sequences in **IWDEE** by setting titles an
 Specifically targets IWDEE's **UI.MENU**, adding **SHA-256 markers** for unique identification.
 Overwrites the `name 'CHAPTER'` menu, potentially conflicting with other mods.
 Also addresses the issue where `TextScreen(S:TextList*)` sequences inherit the last sequence's title.
+
+**Parameters:**
+
+_arrayName_ ➡️           Array containing sequence information. Each element should be formatted as:
+~\<title> <strref of text> <x-coordinate> <y-coordinate> <textarea width> <textarea height>\~
+<br>
+Example: `~Fighter 44 700 218 156 161~`.
+Refer to [ACTION_DEFINE_ARRAY in WeiDU](https://weidu.org/~thebigg/README-WeiDU.html#ACTION_DEFINE_ARRAY) for array details.
+
+_deactivateChecks_ ➡️ The default is 0 for not disabled and 1 for disabled. 
+Disabling improves performance but increases the risk of duplicates (title and strref).
+
+
