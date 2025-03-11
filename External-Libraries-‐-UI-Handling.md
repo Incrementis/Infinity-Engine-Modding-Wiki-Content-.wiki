@@ -20,6 +20,7 @@ Also addresses the issue where `TextScreen(S:TextList*)` sequences inherit the l
 **Parameters:**
 
 _arrayName_ ➡️           Array containing sequence information. Each element should be formatted as:
+<br>
 ~\<title> <strref of text> <x-coordinate> <y-coordinate> <textarea width> <textarea height>\~
 <br>
 Example: `~Fighter 44 700 218 156 161~`.
