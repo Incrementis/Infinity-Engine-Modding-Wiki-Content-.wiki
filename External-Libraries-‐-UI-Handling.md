@@ -30,7 +30,7 @@ Also addresses the issue where `TextScreen(S:TextList*)` sequences inherit the l
 
 _arrayName_ ➡️           Array containing sequence information. Each element should be formatted as:
 <br>
-~\<title> <strref of text> <x-coordinate> <y-coordinate> <textarea width> <textarea height>\~
+`~\<title> <strref of text> <x-coordinate> <y-coordinate> <textarea width> <textarea height>\~`
 <br>
 Example: `~Fighter 44 700 218 156 161~`.
 Refer to [ACTION_DEFINE_ARRAY in WeiDU](https://weidu.org/~thebigg/README-WeiDU.html#ACTION_DEFINE_ARRAY) for array details.
