@@ -32,4 +32,14 @@ Refer to [ACTION_DEFINE_ARRAY in WeiDU](https://weidu.org/~thebigg/README-WeiDU.
 _deactivateChecks_ ➡️ The default is 0 for not disabled and 1 for disabled. 
 Disabling improves slightly performance but increases the risk of duplicates (title and strref).
 
+### Example: Outer
+```javascript
 
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitleOuter/setup-uiManipulation.tp2) for a complete code example.
+
+### Example: Patch
+```javascript
+
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitlePatch/setup-uiManipulation.tp2) for a complete code example.
