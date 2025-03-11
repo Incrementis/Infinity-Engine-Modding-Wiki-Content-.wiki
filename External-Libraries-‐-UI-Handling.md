@@ -26,6 +26,8 @@ Specifically targets IWDEE's **UI.MENU**, adding **SHA-256 markers** for unique 
 Overwrites the `name 'CHAPTER'` menu, potentially conflicting with other mods.
 Also addresses the issue where `TextScreen(S:TextList*)` [sequences inherit the last sequence's title](https://github.com/Incrementis/Tutorils-Historical-Encyclopedias-/issues/18#issuecomment-2632447772).
 
+(If you have difficulty understanding the context of the function in general, please check [Chapter Text Screen Tutorial](http://www.shsforums.net/topic/28109-chapter-text-screen-tutorial/). Except for other EE games like BGEE, SoD and BG2EE, IWDEE has titles for its sequences.)
+
 **Parameters:**
 
 _arrayName_ ➡️           Array containing sequence information. Each element should be formatted as:
