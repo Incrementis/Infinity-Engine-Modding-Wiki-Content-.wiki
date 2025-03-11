@@ -1,2 +1,18 @@
 # UIHandling
-Still in works!!
+
+📚 The library **UIHandling.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
+
+This library is designed to handle specific Ids type of files. It has the potential to grow as my personal demand for more features increases.
+
+The library has been **tested on Windows 11** and is likely to work on other operating systems, such as Linux and macOS. It may also work on older versions of Windows.
+
+
+## ADD_ITEMCATEGORY_IN_IDS
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+**Purpose:**
+Customizes `TextScreen(S:TextList*)` sequences in **IWDEE** by setting titles and textarea positions.
+Specifically targets IWDEE's **UI.MENU**, adding **SHA-256 markers** for unique identification.
+Overwrites the `name 'CHAPTER'` menu, potentially conflicting with other mods.
+Also addresses the issue where `TextScreen(S:TextList*)` sequences inherit the last sequence's title.
