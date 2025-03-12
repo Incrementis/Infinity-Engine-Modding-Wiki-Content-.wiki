@@ -109,6 +109,12 @@ bang_sequenceScrollText = {}
 ```
 The code snippet shows what it might look like when using the input array in the [code examples above](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-UI-Handling#example-outer).
 
+The SHA-256 numbers are used as unique markers, eliminating the need for complicated and risky regular expressions.
+A list of the all used SHA-256 markers can be found [here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/SHA-256%20Markers). 
+<br>
+it is structured as follows: `!_<first six digits of the generated number>`
+<br>
+For more information, see the comment in the code line `<<<<<<<<./weidu_external/workspace/data/!_uiMenu_!_700d99.dat`.
 
 
 ### M_!_sqfn.lua
