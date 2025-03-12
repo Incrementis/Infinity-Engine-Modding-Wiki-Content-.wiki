@@ -176,6 +176,17 @@ For more information, see the comment in the code line `<<<<<<<<./weidu_external
 <br>
 The WeiDU DEBUG files containing the time can be found [here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/benchmark/UIHandling/IWDEE_SEQUENCE_TEXTPOS_AND_TITLE), but do not seem to be accurate regarding longer process times, as they (incorrectly) show a lower time taken.
 
+💀 DO **NOT** USE THE [**OUTDATED BENCHMARK**](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/benchmark/UIHandling/IWDEE_SEQUENCE_TEXTPOS_AND_TITLE(outdated)/code) library version!
+
+The results only serve as a superficial guide as to what number of array elements is recommended.
+### System Specs
+
+* **WeiDU:** Version 24900
+* **Operating System:** Microsoft Windows 11 Home
+* **Systemmanufacturer:** Acer
+* **Processor:** 12th Gen Intel(R) Core(TM) i7-12700F, 2100 MHz, 12 Cores, 12 logical processors
+* **RAM:** 80 GB
+
 #### Time Stopwatch
 
 |Deactivated Sanity Checks  | Number of Entries |Activated Sanity Checks| 
