@@ -209,5 +209,5 @@ It is recommended to perform such sanity checks directly on the input array befo
 
 🚨 **Although the time required for the few entries shown in the table seems high, it still seems acceptable**. 
 <br>
-This is because a use case requiring more than 10,000 sequences (e.g., chapter, dream, or other sequences) is unlikely. The memory required for, say, 30,000 sequences would likely be at least 18 GB of RAM, assuming we use 600 KB for a background image (see the size of the compressed file GUICHP6B.MOS). This does not include possible additional files such as sound files or 2DA files.
+This is because a use case requiring more than 10,000 sequences (e.g., chapter, dream, or other sequences) is unlikely. The memory required for, say, 30,000 sequences would likely be at least 18 GB of RAM hard disk space, assuming we use 600 KB for a background image (see the size of the compressed file GUICHP6B.MOS). This does not include possible additional files such as sound files or 2DA files.
 
