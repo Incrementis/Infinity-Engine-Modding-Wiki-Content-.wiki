@@ -205,7 +205,7 @@ The results only serve as a superficial guide as to what number of array element
 
 Comparing the two options "_Deactivated Sanity Checks_" and "_Activated Sanity Checks_", there is no reason to disable the sanity checks. The `deactivateChecks` parameter remains, as the option to reactivate the commented-out code responsible for duplicate checking in the input array is retained. Be warned, This significantly increases performance if reactivated.
 <br>
-📓 **It is recommended to perform such sanity checks directly on the input array before installation using Excel or LibreOffice Calc.**
+It is recommended to perform such sanity checks directly on the input array before installation using Excel or LibreOffice Calc.
 
 🚨 **Although the time required for the few entries shown in the table seems high, it still seems acceptable**. 
 <br>
