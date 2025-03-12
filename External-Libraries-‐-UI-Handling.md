@@ -61,6 +61,21 @@ END
 
 ### Example: Patch
 ```javascript
+COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
+
+PATCH_DEFINE_ARRAY testArray1
+BEGIN
+	~Fighter 	44 	700 218 156 161~
+	~Thief 		45 	600 217 146 151~
+	~Cleric 	792 	500 216 136 141~
+	~Paladin 	2589 	400 215 126 131~
+	~Wizard 	48 	300 214 116 121~
+END
+
+LPF IWDEE_SEQUENCE_TEXTPOS_AND_TITLE 
+	STR_VAR
+		arrayName = "testArray1"
+END
 
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitlePatch/setup-uiManipulation.tp2) for a complete code example.
