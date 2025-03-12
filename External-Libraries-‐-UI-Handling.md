@@ -87,7 +87,10 @@ COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
 ### M_!_init.lua
 ["Drop any .lua file with a prefix of M_ into override, and the engine will load it just like BGEE.lua."](https://forums.beamdog.com/discussion/57210/m-lua-files-and-bgee-lua). 
 <br>
-**M_!_init.lua** serves here as Lua variable initialization in general.  
+**M_!_init.lua** is generally used to initialize Lua variables.
+The prefix "bang_*" symbolizes my mod-dev prefix "!_".
+* "_bang_sequenceTitles_" is an array containing the title of the sequence.
+* "_bang_sequenceScrollText_" is an array containing the strrefs of the texts for the specific sequence being displayed.
 
 ```lua
 bang_sequenceTitles = {}
@@ -95,12 +98,14 @@ bang_sequenceTitles[0] = "Fighter"
 bang_sequenceTitles[1] = "Thief" 
 bang_sequenceTitles[2] = "Cleric" 
 bang_sequenceTitles[3] = "Paladin" 
-bang_sequenceTitles[4] = "Wizard" 
+bang_sequenceTitles[4] = "Wizard"
 --(SHA-256):!_c6f50d
 bang_sequenceScrollText = {}
 --(SHA-256):!_4464af
 ```
-The code snippet shows what it might look like when using the input array in the code examples above.
+The code snippet shows what it might look like when using the input array in the [code examples above](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-UI-Handling#example-outer).
+
+
 
 ### M_!_sqfn.lua
 
