@@ -21,7 +21,7 @@ The function creates the following files:
 * `./weidu_external/workspace/data/!_uiMenu_!_700d99.dat` - This file will be deleted during installation
 
 **Purpose:**
-Customizes `TextScreen(S:TextList*)` sequences in **IWDEE** by setting titles and textarea positions.
+Customizes [`TextScreen(S:TextList*)`](https://gibberlings3.github.io/iesdp/scripting/actions/bg2actions.htm#199) sequences in **IWDEE** by setting titles and textarea positions.
 Specifically targets IWDEE's **UI.MENU**, adding **SHA-256 markers** for unique identification.
 Overwrites the `name 'CHAPTER'` menu, potentially conflicting with other mods.
 Also addresses the issue where `TextScreen(S:TextList*)` [sequences inherit the last sequence's title](https://github.com/Incrementis/Tutorils-Historical-Encyclopedias-/issues/18#issuecomment-2632447772).
@@ -42,6 +42,8 @@ Disabling improves slightly performance but increases the risk of duplicates (ti
 
 ### Example: Outer
 ```js
+// Inputarray: 
+// ~<title> <strref of text> <x-coordinate> <y-coordinate> <textarea width> <textarea height>~
 ACTION_DEFINE_ARRAY testArray1
 BEGIN
 	~Fighter 	44 	700 218 156 161~
@@ -51,6 +53,7 @@ BEGIN
 	~Wizard 	48 	300 214 116 121~
 END
 
+// Function call with default value deactivateChecks=0.
 LAF IWDEE_SEQUENCE_TEXTPOS_AND_TITLE 
 	STR_VAR
 		arrayName = "testArray1"
@@ -62,6 +65,8 @@ END
 ### Example: Patch
 ```javascript
 COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
+	// Inputarray: 
+	// ~<title> <strref of text> <x-coordinate> <y-coordinate> <textarea width> <textarea height>~
 	PATCH_DEFINE_ARRAY testArray1
 	BEGIN
 		~Fighter 	44 	700 218 156 161~
@@ -71,11 +76,11 @@ COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
 		~Wizard 	48 	300 214 116 121~
 	END
 
+	// Function call with default value deactivateChecks=0.
 	LPF IWDEE_SEQUENCE_TEXTPOS_AND_TITLE 
 		STR_VAR
 			arrayName = "testArray1"
 	END
-
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitlePatch/setup-uiManipulation.tp2) for a complete code example.
 
