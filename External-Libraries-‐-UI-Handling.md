@@ -169,4 +169,28 @@ A list of the all used SHA-256 markers can be found [here](https://github.com/In
 it is structured as follows: `!_<first six digits of the generated number>`
 <br>
 For more information, see the comment in the code line `<<<<<<<<./weidu_external/workspace/data/!_uiMenu_!_700d99.dat`.
-## Rudimentary Benchmark
+
+### Rudimentary Benchmark
+
+📓  The "_Time Stopwatch_" column is relevant because it indicates the time actually needed for processing.
+<br>
+The WeiDU DEBUG files containing the time can be found [here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/benchmark/UIHandling/IWDEE_SEQUENCE_TEXTPOS_AND_TITLE), but do not seem to be accurate regarding longer process times, as they (incorrectly) show a lower time taken.
+
+#### Time Stopwatch
+
+|Deactivated Sanity Checks  | Number of Entries |Activated Sanity Checks| 
+|---------------------------|-------------------|-----------------------|
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |1,000              |0.00 sec               |
