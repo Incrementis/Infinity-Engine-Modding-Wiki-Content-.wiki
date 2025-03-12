@@ -1,8 +1,5 @@
 # UIHandling
 
-⚠️ STILL IN WORKS!!!
-
-
 📚 The library **UIHandling.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
 
 This library is designed to handle specific UI manipulations. It has the potential to grow as my personal demand for more features increases.
@@ -206,8 +203,11 @@ The results only serve as a superficial guide as to what number of array element
 |2min 11.80 sec             |20k                |2min 9.00 sec          |
 |5min 12.00 sec             |30k                |5min 15.00 sec         |
 
-Comparing the two options "_Deactivated Sanity Checks_" and "_Activated Sanity Checks_", there is no reason to disable the sanity checks. The `deactivateChecks` parameter remains, as the option to reactivate the commented-out code responsible for duplicate checking in the input array is retained . Be warned, This significantly increases performance if reactivated.
+Comparing the two options "_Deactivated Sanity Checks_" and "_Activated Sanity Checks_", there is no reason to disable the sanity checks. The `deactivateChecks` parameter remains, as the option to reactivate the commented-out code responsible for duplicate checking in the input array is retained. Be warned, This significantly increases performance if reactivated.
 <br>
 📓 **It is recommended to perform such sanity checks directly on the input array before installation using Excel or LibreOffice Calc.**
 
+🚨 **Although the time required for the few entries shown in the table seems high, it still seems acceptable**. 
+<br>
+This is because a use case requiring more than 10,000 sequences (e.g., chapter, dream, or other sequences) is unlikely. The memory required for, say, 30,000 sequences would likely be at least 18 GB of RAM, assuming we use 600 KB for a background image (see the size of the compressed file GUICHP6B.MOS). This does not include possible additional files such as sound files or 2DA files.
 
