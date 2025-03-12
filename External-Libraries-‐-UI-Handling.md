@@ -62,6 +62,8 @@ END
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitleOuter/setup-uiManipulation.tp2) for a complete code example.
 
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitleOuter/2da) for a complete 2da example.
+
 ### Example: Patch
 ```javascript
 COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
@@ -83,6 +85,8 @@ COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
 	END
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitlePatch/setup-uiManipulation.tp2) for a complete code example.
+
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitlePatch/2da) for a complete 2da example.
 
 ### M_!_init.lua
 ["Drop any .lua file with a prefix of M_ into override, and the engine will load it just like BGEE.lua."](https://forums.beamdog.com/discussion/57210/m-lua-files-and-bgee-lua). 
