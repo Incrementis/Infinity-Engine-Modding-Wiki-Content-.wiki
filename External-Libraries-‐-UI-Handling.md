@@ -193,15 +193,21 @@ The results only serve as a superficial guide as to what number of array element
 |---------------------------|-------------------|-----------------------|
 |0.00 sec                   |10                 |0.00 sec               |
 |0.00 sec                   |100                |0.00 sec               |
-|1.00 sec                   |1k                 |0.00 sec               |
-|1.90 sec                   |2k                 |0.00 sec               |
-|5.50 sec                   |3k                 |0.00 sec               |
-|9.38 sec                   |4k                 |0.00 sec               |
-|13.92 sec                  |5k                 |0.00 sec               |
-|20.00 sec                  |6k                 |0.00 sec               |
-|26.30 sec                  |7k                 |0.00 sec               |
-|34.30 sec                  |8k                 |0.00 sec               |
-|42.80 sec                  |9k                 |0.00 sec               |
-|51.44 sec                  |10k                |0.00 sec               |
-|2min 11.80 sec             |20k                |0.00 sec               |
-|5min 12.00 sec             |30k                |0.00 sec               |
+|1.00 sec                   |1k                 |0.50 sec               |
+|1.90 sec                   |2k                 |1.45 sec               |
+|5.50 sec                   |3k                 |4.90 sec               |
+|9.38 sec                   |4k                 |8.40 sec               |
+|13.92 sec                  |5k                 |12.50 sec              |
+|20.00 sec                  |6k                 |18.00 sec              |
+|26.30 sec                  |7k                 |24.50 sec              |
+|34.30 sec                  |8k                 |31.00 sec              |
+|42.80 sec                  |9k                 |42.00 sec              |
+|51.44 sec                  |10k                |48.40 sec              |
+|2min 11.80 sec             |20k                |2min 9.00 sec          |
+|5min 12.00 sec             |30k                |5min 15.00 sec         |
+
+Comparing the two options "_Deactivated Sanity Checks_" and "_Activated Sanity Checks_", there is no reason to disable the sanity checks. The `deactivateChecks` parameter remains, as the option to reactivate the commented-out code responsible for duplicate checking in the input array is retained . Be warned, This significantly increases performance if reactivated.
+<br>
+📓 **It is recommended to perform such sanity checks directly on the input array before installation using Excel or LibreOffice Calc.**
+
+
