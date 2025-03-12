@@ -118,5 +118,55 @@ For more information, see the comment in the code line `<<<<<<<<./weidu_external
 
 
 ### M_!_sqfn.lua
+["Drop any .lua file with a prefix of M_ into override, and the engine will load it just like BGEE.lua."](https://forums.beamdog.com/discussion/57210/m-lua-files-and-bgee-lua). 
+<br>
+**M_!_sqfn.lua** is generally used to initialize Lua sequence functions.
+The prefix "bang_*" symbolizes my mod-dev prefix "!_".
 
+```lua
+--Purpose: Retrieves sequence title for TextScreen(S:TextList*).
+function bang_getSequenceTitle()
+	local text = 0
+	for text=0,#bang_sequenceScrollText,1
+	do
+		if(bang_sequenceScrollText[text] == text_CHAPTERSCROLL) then
+			text_CHAPTERSCROLL_title = bang_sequenceTitles[text]
+			return text_CHAPTERSCROLL_title
+		end
+	end
+end--(SHA-256):!_8719de
+
+
+--Purpose: Dynamically sets sequence text position.
+function bang_setSequenceTextPosition()
+	bang_sequenceScrollText[0] = Infinity_FetchString(44) 
+	if(text_CHAPTERSCROLL == bang_sequenceScrollText[0]) then 
+		Infinity_SetArea('text_CHAPTERSCROLL_item', 700, 218, 156, 161) 
+	end
+	bang_sequenceScrollText[1] = Infinity_FetchString(45) 
+	if(text_CHAPTERSCROLL == bang_sequenceScrollText[1]) then 
+		Infinity_SetArea('text_CHAPTERSCROLL_item', 600, 217, 146, 151) 
+	end
+	bang_sequenceScrollText[2] = Infinity_FetchString(792) 
+	if(text_CHAPTERSCROLL == bang_sequenceScrollText[2]) then 
+		Infinity_SetArea('text_CHAPTERSCROLL_item', 500, 216, 136, 141) 
+	end
+	bang_sequenceScrollText[3] = Infinity_FetchString(2589) 
+	if(text_CHAPTERSCROLL == bang_sequenceScrollText[3]) then 
+		Infinity_SetArea('text_CHAPTERSCROLL_item', 400, 215, 126, 131) 
+	end
+	bang_sequenceScrollText[4] = Infinity_FetchString(48) 
+	if(text_CHAPTERSCROLL == bang_sequenceScrollText[4]) then 
+		Infinity_SetArea('text_CHAPTERSCROLL_item', 300, 214, 116, 121) 
+	end
+end--(SHA-256):!_7d6ded
+```
+The code snippet shows what it might look like when using the input array in the [code examples above](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-UI-Handling#example-outer).
+
+The SHA-256 numbers are used as unique markers, eliminating the need for complicated and risky regular expressions.
+A list of the all used SHA-256 markers can be found [here](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/SHA-256%20Markers). 
+<br>
+it is structured as follows: `!_<first six digits of the generated number>`
+<br>
+For more information, see the comment in the code line `<<<<<<<<./weidu_external/workspace/data/!_uiMenu_!_700d99.dat`.
 ## Rudimentary Benchmark
