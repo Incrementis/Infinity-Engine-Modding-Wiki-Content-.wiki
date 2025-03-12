@@ -203,7 +203,7 @@ The results only serve as a superficial guide as to what number of array element
 |2min 11.80 sec             |20k                |2min 9.00 sec          |
 |5min 12.00 sec             |30k                |5min 15.00 sec         |
 
-Comparing the two options "_Deactivated Sanity Checks_" and "_Activated Sanity Checks_", there is no reason to disable the sanity checks. The `deactivateChecks` parameter remains, as the option to reactivate the commented-out code responsible for duplicate checking in the input array is retained. Be warned, This significantly increases performance if reactivated.
+Comparing the two options "_Deactivated Sanity Checks_" and "_Activated Sanity Checks_", there is no reason to disable the sanity checks. The `deactivateChecks` parameter remains, as the option to reactivate the commented-out code responsible for duplicate checking in the input array is retained. Be warned, This significantly decreases performance if reactivated.
 <br>
 It is recommended to perform such sanity checks directly on the input array before installation using Excel or LibreOffice Calc.
 
