@@ -41,7 +41,7 @@ _deactivateChecks_ ➡️ The default is 0 for not disabled and 1 for disabled.
 Disabling improves slightly performance but increases the risk of duplicates (title and strref).
 
 ### Example: Outer
-```javascript
+```lua
 ACTION_DEFINE_ARRAY testArray1
 BEGIN
 	~Fighter 	44 	700 218 156 161~
