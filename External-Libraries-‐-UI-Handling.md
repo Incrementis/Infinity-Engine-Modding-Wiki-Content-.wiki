@@ -191,17 +191,17 @@ The results only serve as a superficial guide as to what number of array element
 
 |Deactivated Sanity Checks  | Number of Entries |Activated Sanity Checks| 
 |---------------------------|-------------------|-----------------------|
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
-|0.00 sec                   |1,000              |0.00 sec               |
+|0.00 sec                   |10                 |0.00 sec               |
+|0.00 sec                   |100                |0.00 sec               |
+|1.00 sec                   |1k                 |0.00 sec               |
+|1.90 sec                   |2k                 |0.00 sec               |
+|5.50 sec                   |3k                 |0.00 sec               |
+|9.38 sec                   |4k                 |0.00 sec               |
+|13.92 sec                  |5k                 |0.00 sec               |
+|20.00 sec                  |6k                 |0.00 sec               |
+|26.30 sec                  |7k                 |0.00 sec               |
+|34.30 sec                  |8k                 |0.00 sec               |
+|42.80 sec                  |9k                 |0.00 sec               |
+|51.44 sec                  |10k                |0.00 sec               |
+|2min 11.80 sec             |20k                |0.00 sec               |
+|5min 12.00 sec             |30k                |0.00 sec               |
