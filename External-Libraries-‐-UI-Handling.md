@@ -85,6 +85,22 @@ COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/UIHandling/IwdeeSequenceTextposAndTitlePatch/setup-uiManipulation.tp2) for a complete code example.
 
 ### M_!_init.lua
+["Drop any .lua file with a prefix of M_ into override, and the engine will load it just like BGEE.lua."](https://forums.beamdog.com/discussion/57210/m-lua-files-and-bgee-lua). 
+<br>
+**M_!_init.lua** serves here as Lua variable initialization in general.  
+
+```lua
+bang_sequenceTitles = {}
+bang_sequenceTitles[0] = "Fighter" 
+bang_sequenceTitles[1] = "Thief" 
+bang_sequenceTitles[2] = "Cleric" 
+bang_sequenceTitles[3] = "Paladin" 
+bang_sequenceTitles[4] = "Wizard" 
+--(SHA-256):!_c6f50d
+bang_sequenceScrollText = {}
+--(SHA-256):!_4464af
+```
+The code snippet shows what it might look like when using the input array in the code examples above.
 
 ### M_!_sqfn.lua
 
