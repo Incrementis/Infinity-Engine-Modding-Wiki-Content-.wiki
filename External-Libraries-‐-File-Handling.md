@@ -193,7 +193,7 @@ Retrieves the appropriate newline character sequence based on the detected opera
 This function abstracts away the platform-specific newline variations (Windows: WNL, macOS: LNL, Linux: LNL)
 as defined in the WeiDU documentation, providing a consistent way to handle line endings.
 
-**NOTE:** Constant MNL in WeiDU is (possibly) outdated!
+**NOTE:** Constant MNL in WeiDU is (possibly) [outdated](https://en.wikipedia.org/wiki/Newline)!
 
 **Parameters:**
 <br>
