@@ -184,3 +184,34 @@ LPF CHANGE_EXTENSION
 END
 ```
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/changeExtensionPatch/fileHandling.tp2) for a complete code example.
+
+## RETRIEVE_NEWLINE
+Since it's a dimorphic function, it can be used for outer and patching files. To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+**Purpose:**
+Retrieves the appropriate newline character sequence based on the detected operating system.
+This function abstracts away the platform-specific newline variations (Windows: WNL, macOS: MNL, Linux: LNL)
+as defined in the WeiDU documentation, providing a consistent way to handle line endings.
+
+### Example: Outer
+```js
+// Function call
+LAF ~RETRIEVE_NEWLINE~
+	RET
+		NL = newline
+END
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/retrieveNewlineOuter/fileHandlingTest.tp2) for a complete code example.
+
+### Example: Patch
+```js
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ override
+	// Function call
+	LPF ~RETRIEVE_NEWLINE~
+		RET
+			NL = newline
+	END
+```
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/fileHandlingTest/retrieveNewlinePatch/fileHandlingTest.tp2) for a complete code example.
