@@ -83,7 +83,7 @@ _typeNumber_ ➡️ Returns reference number of the specific item type.
 ```javascript
 OUTER_SPRINT myCategoryName ~PoTION~ // Case sensitive is ignored
 
-// Reads from the itemcat.ids and returns the value od that specific category.
+// Reads from the itemcat.ids and returns the value of that specific category.
 LAF READ_ITEMCATEGORY_ID_FROM_IDS
 	STR_VAR
 		categoryName = EVAL ~%myCategoryName%~
@@ -102,7 +102,7 @@ OUTER_SPRINT myCategoryName ~PoTION~ // Case sensitive is ignored
 // PATCHING ITEM TESTFILE
 // ----------------------
 COPY_EXISTING ~Testfile.ITM~ override
-	// Reads from the itemcat.ids and returns the value od that specific category.
+	// Reads from the itemcat.ids and returns the value of that specific category.
 	LPF READ_ITEMCATEGORY_ID_FROM_IDS
 		STR_VAR
 			categoryName	= EVAL ~%myCategoryName%~
