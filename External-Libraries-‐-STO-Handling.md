@@ -15,6 +15,12 @@ Adds a purchasable item type to specified STO files, either by filename or group
 <br>
 Allows for combined selection and inverted selection (exclusion) of STO files.
 
+I use this function in combination with: 
+
+* [ADD_ITEMTYPE_IN_2DA](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-2DA-Handling#add_itemtype_in_2da) creates a new itemtype/category.
+* [ADD_ITEMCATEGORY_IN_IDS](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-IDS-Handling#add_itemcategory_in_ids) adds into the specific IDS so that the itemtype is open for further internal use.
+* [READ_ITEMCATEGORY_ID_FROM_IDS](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/wiki/External-Libraries-%E2%80%90-IDS-Handling#read_itemcategory_id_from_ids) is optional because the item type can be retrieved from ADD_ITEMTYPE_IN_2DA, too.
+
 **Parameters:**
 
 _itemtype_ ➡️The item type (category) as an integer value, used as a purchasable item type in STO.<br>
