@@ -54,3 +54,38 @@ END
 
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/StoHandling/addItemtypesInStoOuter/setup-StoHandling.tp2) for a complete code example.
+
+
+### Example 2: Patch
+```javascript
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ override
+
+	// INIT ARRAYS
+	// -----------
+	PATCH_DEFINE_ARRAY StoTestSingleArray
+	BEGIN
+		~EHPOMAB~
+		~KUOSWALD~
+	END
+
+	PATCH_DEFINE_ARRAY StoTestGroupArray
+	BEGIN
+		36777//~Gem Bag~(IWDEE)
+		10235//~The Evening Shade~(IWDEE)
+	END
+
+	// TEST4: Manipulating group STOs and single STOs(exclusion)
+	// ---------------------------------------------------------
+	LPF ADD_ITEMTYPES_IN_STO
+		INT_VAR
+			itemtype 	= 75
+			invertSelection = 1
+		STR_VAR
+			singleStoArray 	= "StoTestSingleArray"
+			groupStoArray 	= "StoTestGroupArray"
+	END
+```
+
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/StoHandling/addItemtypesInStoPatch/setup-StoHandling.tp2) for a complete code example.
