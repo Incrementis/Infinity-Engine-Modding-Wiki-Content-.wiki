@@ -22,3 +22,35 @@ _invertSelection_ ➡️If set to 1, inverts the selection of STO files in group
                    adding the item type to all STOs EXCEPT those specified in the arrays.<br>
 _groupStoArray_ ➡️An array of STO names (not filenames, but strrefs), used to identify groups of STO files.<br>
 _singleStoArray_ ➡️An array of STO filenames (resrefs), e.g., "KUOSWALD.sto" (without the ".sto" extension).<br>
+
+### Example 1: Outer
+```javascript
+// INIT ARRAYS
+// -----------
+// INIT ARRAYS
+// -----------
+ACTION_DEFINE_ARRAY StoTestSingleArray
+BEGIN
+	~EHPOMAB~
+	~KUOSWALD~
+END
+
+ACTION_DEFINE_ARRAY StoTestGroupArray
+BEGIN
+	36777//~Gem Bag~(IWDEE)
+	10235//~The Evening Shade~(IWDEE)
+END
+
+// TEST1: Manipulating group STOs and single STOs
+// ---------------------------------------------
+LAF ADD_ITEMTYPES_IN_STO
+	INT_VAR
+		itemtype 	= 75
+	STR_VAR
+		singleStoArray 	= "StoTestSingleArray"
+		groupStoArray 	= "StoTestGroupArray"
+END
+```
+
+
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/StoHandling/addItemtypesInStoOuter/setup-StoHandling.tp2) for a complete code example.
