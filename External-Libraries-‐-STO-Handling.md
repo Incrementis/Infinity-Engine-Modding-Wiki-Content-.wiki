@@ -1,4 +1,3 @@
-STILL IN WORK!
 # StoHandling
 
 📚 The library **StoHandling.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
