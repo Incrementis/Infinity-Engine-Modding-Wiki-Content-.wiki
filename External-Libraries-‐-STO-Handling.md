@@ -22,11 +22,14 @@ I use this function in combination with:
 
 **Parameters:**
 
-_itemtype_ ➡️The item type (category) as an integer value, used as a purchasable item type in STO.<br>
+_itemtype_ ➡️The item type (category) as an integer value, used as a purchasable item type in STO.
+
 _invertSelection_ ➡️If set to 1, inverts the selection of STO files in groupStoArray and singleStoArray,
-                   adding the item type to all STOs EXCEPT those specified in the arrays.<br>
-_groupStoArray_ ➡️An array of STO names (not filenames, but strrefs), used to identify groups of STO files.<br>
-_singleStoArray_ ➡️An array of STO filenames (resrefs), e.g., "KUOSWALD.sto" (without the ".sto" extension).<br>
+                   adding the item type to all STOs EXCEPT those specified in the arrays.
+
+_groupStoArray_ ➡️An array of STO names (not filenames, but strrefs), used to identify groups of STO files.
+
+_singleStoArray_ ➡️An array of STO filenames (resrefs), e.g., "KUOSWALD.sto" (without the ".sto" extension).
 
 ### Example 1: Outer
 ```javascript
