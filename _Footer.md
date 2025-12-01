@@ -8,3 +8,5 @@ Special Thanks:
 * CamDawg on [game checks found in repo Gibberlings3/modding-resources](https://github.com/Gibberlings3/modding-resources/blob/master/code/cam/game_checks.tpa)
 
 * szef to support the creation of a proof of concept in [What approach is recommended when editing UI.MENU regarding the chapter heading?](https://www.gibberlings3.net/forums/topic/39176-what-approach-is-recommended-when-editing-uimenu-regarding-the-chapter-heading/)
+
+* skellytz and Argent77 on increasing library stability in the function ["ADD_ITEMTYPE_IN_2DA"](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/2daHandling.tph).
