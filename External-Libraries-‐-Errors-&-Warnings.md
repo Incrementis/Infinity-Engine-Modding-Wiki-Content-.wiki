@@ -388,6 +388,35 @@ END
 
 🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-games_insecure_compatibility.tp2) for a complete code example.
 
+## WARN_EVALUATE_MOD_EXISTANCE
+Since it's a dimorphic function, it can be used for outer and patching files.
+To call this function outside of patching, use the keyword `LAF`. To call it inside patching, use the keyword `LPF`.
+
+**Purpose:** Raises a warning if the specified WeiDU mod and component is detected
+
+**Parameters:**
+_tp2_ ➡️ The WeiDU mod modTp2Name identifier to check for existence
+_component_ ➡️ The WeiDU mod component number to check for existence
+_message_ ➡️ The warning message to display if the specified mod and component is detected
+
+### Example 1: Outer
+```js
+// OUTSIDE OF PATCHING
+// -------------------
+OUTER_SPRINT warning 		@1073741818
+OUTER_SPRINT modTp2 		~hello_world.tp2~
+OUTER_SET modComponent 		= 1
+
+// Calls warning
+LAF WARN_EVALUATE_MOD_EXISTANCE 
+	INT_VAR
+		component = ~%modComponent%~
+	STR_VAR
+		tp2 	= EVAL ~%modTp2%~
+		message = EVAL ~%warning%~
+	END
+```
+
 # List of @integer values
 This is not implemented in the library itself, but [this list](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Error%20and%20Warning%20List/WeiDU_external_TRA_Errors_and_Warnings.pdf) of error and warning messages shows what I use in my mods.
 It is intended for messages that make sense in different languages.
