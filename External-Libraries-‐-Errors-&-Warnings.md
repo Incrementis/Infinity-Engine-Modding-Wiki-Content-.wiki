@@ -396,14 +396,16 @@ To call this function outside of patching, use the keyword `LAF`. To call it ins
 
 **Parameters:**
 _tp2_ ➡️ The WeiDU mod modTp2Name identifier to check for existence
+
 _component_ ➡️ The WeiDU mod component number to check for existence
+
 _message_ ➡️ The warning message to display if the specified mod and component is detected
 
 ### Example 1: Outer
 ```js
 // OUTSIDE OF PATCHING
 // -------------------
-OUTER_SPRINT warning 		@1073741818
+OUTER_SPRINT warning 		~No mod warning!~
 OUTER_SPRINT modTp2 		~hello_world.tp2~
 OUTER_SET modComponent 		= 1
 
@@ -416,6 +418,29 @@ LAF WARN_EVALUATE_MOD_EXISTANCE
 		message = EVAL ~%warning%~
 	END
 ```
+
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-mod_existance.tp2) for a complete code example.
+
+### Example 2: Patch
+```js
+// PATCHING ITEM TESTFILE
+// ----------------------
+COPY_EXISTING ~Testfile.ITM~ ~%MOD_FOLDER%~
+SPRINT warning 		~No mod warning!~
+SPRINT modTp2 		~hello_world.tp2~
+SET modComponent 	= 1
+
+// Calls warning
+LPF WARN_EVALUATE_MOD_EXISTANCE 
+	INT_VAR
+		component = ~%modComponent%~
+	STR_VAR
+		tp2 	= EVAL ~%modTp2%~
+		message = EVAL ~%warning%~
+	END
+```
+
+🧭 [Use this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Libraries/testcode/errors%20and%20warnings/setup-mod_existance.tp2) for a complete code example.
 
 # List of @integer values
 This is not implemented in the library itself, but [this list](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/misc/Error%20and%20Warning%20List/WeiDU_external_TRA_Errors_and_Warnings.pdf) of error and warning messages shows what I use in my mods.
