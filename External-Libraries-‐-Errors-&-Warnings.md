@@ -1,6 +1,8 @@
 # Errors and Warnings
 📚 The libraries **errors.tph** and **warnings.tph** can be [found here.](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/tree/main/misc/Libraries)
 
+The tests were done with WeiDU v249 64-bit. There is no guarantee that the library works on a WeiDU 32-bit version.
+
 Those libraries are designed to handle warnings and errors of different kinds. It has the potential to grow as my personal demand for more features increases.
 
 The libraries have been **tested on Windows 11** and are likely to work on other operating systems, such as Linux and macOS. They may also work on older versions of Windows.
