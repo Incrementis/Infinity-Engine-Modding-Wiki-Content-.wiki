@@ -395,6 +395,7 @@ To call this function outside of patching, use the keyword `LAF`. To call it ins
 **Purpose:** Raises a warning if the specified WeiDU mod and component is detected
 
 **Parameters:**
+
 _tp2_ ➡️ The WeiDU mod modTp2Name identifier to check for existence
 
 _component_ ➡️ The WeiDU mod component number to check for existence
